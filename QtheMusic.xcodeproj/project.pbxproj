@@ -1,0 +1,2782 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 51;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		021B902B29879EF7009CA430 /* RecentPlayed.swift in Sources */ = {isa = PBXBuildFile; fileRef = 021B902A29879EF7009CA430 /* RecentPlayed.swift */; };
+		02EFD112298260DA00365DD2 /* ListeningHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 02EFD111298260DA00365DD2 /* ListeningHistory.swift */; };
+		0414538925AF26E000A97DD2 /* Extentions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414538825AF26E000A97DD2 /* Extentions.swift */; };
+		0414538D25AF273F00A97DD2 /* NotificationExtension.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414538C25AF273F00A97DD2 /* NotificationExtension.swift */; };
+		0414539025AF277700A97DD2 /* CheckBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414538F25AF277700A97DD2 /* CheckBox.swift */; };
+		0414539325AF27E900A97DD2 /* Utils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414539225AF27E900A97DD2 /* Utils.swift */; };
+		0414539625AF281B00A97DD2 /* KeyChainUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414539525AF281B00A97DD2 /* KeyChainUtils.swift */; };
+		0414539925AF285800A97DD2 /* UserDefaultUtils.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414539825AF285800A97DD2 /* UserDefaultUtils.swift */; };
+		0414539C25AF287C00A97DD2 /* CommonKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414539B25AF287C00A97DD2 /* CommonKeys.swift */; };
+		0414539F25AF28B200A97DD2 /* ColorConstrants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0414539E25AF28B200A97DD2 /* ColorConstrants.swift */; };
+		041453A225AF28D500A97DD2 /* FontConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041453A125AF28D500A97DD2 /* FontConstants.swift */; };
+		041453A525AF290400A97DD2 /* SegueConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041453A425AF290400A97DD2 /* SegueConstant.swift */; };
+		041453A825AF293E00A97DD2 /* StringConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041453A725AF293E00A97DD2 /* StringConstant.swift */; };
+		041453AB25AF2A3200A97DD2 /* ImageConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 041453AA25AF2A3200A97DD2 /* ImageConstant.swift */; };
+		049084C125ADCB7500FE8956 /* README.md in Resources */ = {isa = PBXBuildFile; fileRef = 049084C025ADCB7500FE8956 /* README.md */; };
+		04AC2AE929BDBD4000FD384F /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 04AC2AE829BDBD4000FD384F /* StoreKit.framework */; };
+		04C7BC2E299E0C7900138042 /* InAppPurchaseHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04C7BC2D299E0C7900138042 /* InAppPurchaseHandler.swift */; };
+		04D261C42A0BA4EC0049ABF1 /* AppStoreResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04D261C32A0BA4EC0049ABF1 /* AppStoreResponse.swift */; };
+		04D261C62A0BABF10049ABF1 /* AppStoreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04D261C52A0BABF10049ABF1 /* AppStoreViewModel.swift */; };
+		87A6DEC8CABE778D608A6063 /* Pods_QtheMusic.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BCA4A07FC8E820AF824210DB /* Pods_QtheMusic.framework */; };
+		B3283A4D29E735D600B32236 /* SubscriptionPlanViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3283A4C29E735D600B32236 /* SubscriptionPlanViewController.swift */; };
+		B3283A4F29E735F600B32236 /* SubscriptionPlanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3283A4E29E735F600B32236 /* SubscriptionPlanViewModel.swift */; };
+		B3283A5329E73EC000B32236 /* SubsciptionPlanCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3283A5129E73EC000B32236 /* SubsciptionPlanCell.swift */; };
+		B3283A5429E73EC000B32236 /* SubsciptionPlanCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3283A5229E73EC000B32236 /* SubsciptionPlanCell.xib */; };
+		B3283A6B29E941D700B32236 /* PaymentSuccessView.xib in Resources */ = {isa = PBXBuildFile; fileRef = B3283A6A29E941D600B32236 /* PaymentSuccessView.xib */; };
+		B3283A6D29E941F500B32236 /* PaymentSuccessView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3283A6C29E941F500B32236 /* PaymentSuccessView.swift */; };
+		B358CFB429EC0FD20044FE5F /* PaymentFailedView.xib in Resources */ = {isa = PBXBuildFile; fileRef = B358CFB329EC0FD20044FE5F /* PaymentFailedView.xib */; };
+		B358CFB629EC0FF00044FE5F /* PaymentFailedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B358CFB529EC0FF00044FE5F /* PaymentFailedView.swift */; };
+		B38B7CC529F8F870009AEC83 /* payment_failed.json in Resources */ = {isa = PBXBuildFile; fileRef = B38B7CC329F8F86F009AEC83 /* payment_failed.json */; };
+		B38B7CC629F8F870009AEC83 /* paymentSuccess.json in Resources */ = {isa = PBXBuildFile; fileRef = B38B7CC429F8F86F009AEC83 /* paymentSuccess.json */; };
+		B3ABFDB42A1DE1CD00BB4B28 /* PreOrderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3ABFDB32A1DE1C500BB4B28 /* PreOrderModel.swift */; };
+		B3C3E31629FBCFA00043CABA /* SubscribeToPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C3E31529FBCFA00043CABA /* SubscribeToPlan.swift */; };
+		BC20E07928350DFD00A1CA3B /* TermsAndPrivacyPolicyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC20E07828350DFD00A1CA3B /* TermsAndPrivacyPolicyViewController.swift */; };
+		BC20E07B2835136900A1CA3B /* TermsAndPrivacyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC20E07A2835136900A1CA3B /* TermsAndPrivacyViewModel.swift */; };
+		BC20E07D283515B000A1CA3B /* ProfileSettingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC20E07C283515B000A1CA3B /* ProfileSettingViewModel.swift */; };
+		BC4DA80F282E337000411BA5 /* ProfileSettingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4DA80E282E337000411BA5 /* ProfileSettingViewController.swift */; };
+		BC4DA812282E662F00411BA5 /* PhoneNumberView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC4DA811282E662F00411BA5 /* PhoneNumberView.swift */; };
+		BC4DA814282E664600411BA5 /* PhoneNumberView.xib in Resources */ = {isa = PBXBuildFile; fileRef = BC4DA813282E664600411BA5 /* PhoneNumberView.xib */; };
+		BC60D851283220E900EFBA31 /* ChangeUserNameView.xib in Resources */ = {isa = PBXBuildFile; fileRef = BC60D850283220E900EFBA31 /* ChangeUserNameView.xib */; };
+		BC60D853283220FA00EFBA31 /* ChangeUserNameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC60D852283220FA00EFBA31 /* ChangeUserNameView.swift */; };
+		BC651A8F28195B2E0033306F /* Song.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC651A8E28195B2E0033306F /* Song.swift */; };
+		BC651A9128195B370033306F /* Album.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC651A9028195B370033306F /* Album.swift */; };
+		BC651A9328195B440033306F /* Artist.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC651A9228195B430033306F /* Artist.swift */; };
+		BC651A96281A53890033306F /* CategoriesCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC651A94281A53890033306F /* CategoriesCollectionViewCell.swift */; };
+		BC651A97281A53890033306F /* CategoriesCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = BC651A95281A53890033306F /* CategoriesCollectionViewCell.xib */; };
+		BC651A9E281A59920033306F /* Manrope-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BC651A98281A59900033306F /* Manrope-Regular.ttf */; };
+		BC651A9F281A59920033306F /* Manrope-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BC651A99281A59910033306F /* Manrope-ExtraBold.ttf */; };
+		BC651AA0281A59920033306F /* Manrope-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BC651A9A281A59910033306F /* Manrope-Medium.ttf */; };
+		BC651AA1281A59920033306F /* Manrope-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BC651A9B281A59910033306F /* Manrope-Light.ttf */; };
+		BC651AA2281A59920033306F /* Manrope-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BC651A9C281A59910033306F /* Manrope-ExtraLight.ttf */; };
+		BC651AA3281A59920033306F /* Manrope-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = BC651A9D281A59920033306F /* Manrope-SemiBold.ttf */; };
+		BC651AA5281A6A980033306F /* TrendingsSongViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC651AA4281A6A980033306F /* TrendingsSongViewModel.swift */; };
+		BC651AA7281A8A2F0033306F /* RecommendedForYouViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC651AA6281A8A2E0033306F /* RecommendedForYouViewModel.swift */; };
+		BC651AAA281A8F670033306F /* SongsCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC651AA8281A8F670033306F /* SongsCollectionViewCell.swift */; };
+		BC651AAB281A8F670033306F /* SongsCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = BC651AA9281A8F670033306F /* SongsCollectionViewCell.xib */; };
+		BC70BFB5256BEA7300444FA7 /* Helper.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC70BFB4256BEA7300444FA7 /* Helper.swift */; };
+		BC722EAC256D164200961D44 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EA2256D164200961D44 /* Constants.swift */; };
+		BC722EAD256D164200961D44 /* URLModifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EA3256D164200961D44 /* URLModifier.swift */; };
+		BC722EAE256D164200961D44 /* ApiError.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EA4256D164200961D44 /* ApiError.swift */; };
+		BC722EAF256D164200961D44 /* ApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EA5256D164200961D44 /* ApiClient.swift */; };
+		BC722EB0256D164200961D44 /* BaseApiClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EA6256D164200961D44 /* BaseApiClient.swift */; };
+		BC722EB1256D164200961D44 /* ApiRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EA7256D164200961D44 /* ApiRouter.swift */; };
+		BC722EB2256D164200961D44 /* DataManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EA9256D164200961D44 /* DataManager.swift */; };
+		BC722EB3256D164200961D44 /* DataManagerProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC722EAA256D164200961D44 /* DataManagerProtocol.swift */; };
+		BC88DC3B281BA2950011B9DC /* ProfileListTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC88DC39281BA2950011B9DC /* ProfileListTableViewCell.swift */; };
+		BC88DC3C281BA2950011B9DC /* ProfileListTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = BC88DC3A281BA2950011B9DC /* ProfileListTableViewCell.xib */; };
+		BC88DC3E281BD4FD0011B9DC /* ProfileScreenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC88DC3D281BD4FD0011B9DC /* ProfileScreenViewModel.swift */; };
+		BC8E35B22833929900F59386 /* ProfileUpdateViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC8E35B12833929900F59386 /* ProfileUpdateViewModel.swift */; };
+		BC8E35B5283394AB00F59386 /* ChangeAddressView.xib in Resources */ = {isa = PBXBuildFile; fileRef = BC8E35B4283394AB00F59386 /* ChangeAddressView.xib */; };
+		BC8E35B7283394C200F59386 /* ChangeAddressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC8E35B6283394C200F59386 /* ChangeAddressView.swift */; };
+		BC9F3B1B282E322A0008DDAF /* ProfileUpdateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC9F3B1A282E322A0008DDAF /* ProfileUpdateViewController.swift */; };
+		BCA13D2C27B3B5BF00BD2B3D /* Color.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BCA13D2B27B3B5BF00BD2B3D /* Color.xcassets */; };
+		BCA13D3027B3D1EB00BD2B3D /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D2F27B3D1EB00BD2B3D /* Validation.swift */; };
+		BCA13D3227B3D22500BD2B3D /* TextFieldWithImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D3127B3D22500BD2B3D /* TextFieldWithImage.swift */; };
+		BCA13D3427B3D28500BD2B3D /* LandScapeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D3327B3D28400BD2B3D /* LandScapeManager.swift */; };
+		BCA13D3727B3D33F00BD2B3D /* Box.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D3627B3D33F00BD2B3D /* Box.swift */; };
+		BCA13D3D27B3D49900BD2B3D /* ActivityIndicatorView.xib in Resources */ = {isa = PBXBuildFile; fileRef = BCA13D3B27B3D49800BD2B3D /* ActivityIndicatorView.xib */; };
+		BCA13D3E27B3D49900BD2B3D /* ActivityIndicatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D3C27B3D49900BD2B3D /* ActivityIndicatorView.swift */; };
+		BCA13D4327B3ED9300BD2B3D /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D4227B3ED9300BD2B3D /* AuthViewModel.swift */; };
+		BCA13D4527B3EE7100BD2B3D /* BaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D4427B3EE7100BD2B3D /* BaseViewModel.swift */; };
+		BCA13D4727B3EF8B00BD2B3D /* ResponseMain.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D4627B3EF8B00BD2B3D /* ResponseMain.swift */; };
+		BCA13D4927B3EFEB00BD2B3D /* Response.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D4827B3EFEB00BD2B3D /* Response.swift */; };
+		BCA13D4B27B3F01F00BD2B3D /* MyDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D4A27B3F01F00BD2B3D /* MyDataClass.swift */; };
+		BCA13D4D27B3F0BD00BD2B3D /* Meta.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D4C27B3F0BD00BD2B3D /* Meta.swift */; };
+		BCA13D4F27B3F0F700BD2B3D /* Authorization.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCA13D4E27B3F0F700BD2B3D /* Authorization.swift */; };
+		BCA13D5127B3FE4600BD2B3D /* Localize.strings in Resources */ = {isa = PBXBuildFile; fileRef = BCA13D5027B3FE4600BD2B3D /* Localize.strings */; };
+		BCC82283256B9E9E00E0D1BD /* Configuration.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC82282256B9E9E00E0D1BD /* Configuration.swift */; };
+		BCC82285256BA8E100E0D1BD /* ProjectConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCC82284256BA8E100E0D1BD /* ProjectConstants.swift */; };
+		BCCC2B2A280E7AEA005573D9 /* TrendingSongsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCC2B29280E7AEA005573D9 /* TrendingSongsView.swift */; };
+		BCCC2B2C280E7AFA005573D9 /* TrendingSongsView.xib in Resources */ = {isa = PBXBuildFile; fileRef = BCCC2B2B280E7AFA005573D9 /* TrendingSongsView.xib */; };
+		BCCC2B2F280E7E02005573D9 /* YourMoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCC2B2D280E7E02005573D9 /* YourMoodView.swift */; };
+		BCCC2B30280E7E02005573D9 /* YourMoodView.xib in Resources */ = {isa = PBXBuildFile; fileRef = BCCC2B2E280E7E02005573D9 /* YourMoodView.xib */; };
+		BCCC2B33280E81A3005573D9 /* RecommendedForYouView.xib in Resources */ = {isa = PBXBuildFile; fileRef = BCCC2B31280E81A2005573D9 /* RecommendedForYouView.xib */; };
+		BCCC2B34280E81A3005573D9 /* RecommendedForYouView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCC2B32280E81A2005573D9 /* RecommendedForYouView.swift */; };
+		BCCFE5CD2569535A00FC46EB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCFE5CC2569535A00FC46EB /* AppDelegate.swift */; };
+		BCCFE5CF2569535A00FC46EB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCFE5CE2569535A00FC46EB /* SceneDelegate.swift */; };
+		BCCFE5D12569535A00FC46EB /* ServerSettingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCCFE5D02569535A00FC46EB /* ServerSettingViewController.swift */; };
+		BCCFE5D42569535A00FC46EB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BCCFE5D22569535A00FC46EB /* Main.storyboard */; };
+		BCCFE5D62569535E00FC46EB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BCCFE5D52569535E00FC46EB /* Assets.xcassets */; };
+		BCCFE5D92569535E00FC46EB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = BCCFE5D72569535E00FC46EB /* LaunchScreen.storyboard */; };
+		BCDD882C283631A300595E2F /* YourMoodViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCDD882B283631A200595E2F /* YourMoodViewModel.swift */; };
+		BCEF1D9027FC570E00EF1F3D /* HomeScreenViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCEF1D8F27FC570E00EF1F3D /* HomeScreenViewController.swift */; };
+		E206025C28053CE200459133 /* SongsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E206025A28053CE200459133 /* SongsTableViewCell.swift */; };
+		E206025D28053CE200459133 /* SongsTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E206025B28053CE200459133 /* SongsTableViewCell.xib */; };
+		E2060266280549C600459133 /* AlbumCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2060264280549C600459133 /* AlbumCollectionViewCell.swift */; };
+		E2060267280549C600459133 /* AlbumCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2060265280549C600459133 /* AlbumCollectionViewCell.xib */; };
+		E206026B28057A1700459133 /* ArtistCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E206026928057A1700459133 /* ArtistCollectionViewCell.swift */; };
+		E206026C28057A1700459133 /* ArtistCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E206026A28057A1700459133 /* ArtistCollectionViewCell.xib */; };
+		E20A458127E855C8007721BE /* SelectGender.xib in Resources */ = {isa = PBXBuildFile; fileRef = E20A458027E855C8007721BE /* SelectGender.xib */; };
+		E20A458427E855E2007721BE /* SelectGender.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20A458327E855E2007721BE /* SelectGender.swift */; };
+		E20A458727E86688007721BE /* WhyWeAreAsking.xib in Resources */ = {isa = PBXBuildFile; fileRef = E20A458627E86688007721BE /* WhyWeAreAsking.xib */; };
+		E20A458927E86697007721BE /* WhyWeAreAsking.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20A458827E86697007721BE /* WhyWeAreAsking.swift */; };
+		E20A458D27E87E6B007721BE /* CalendarView.xib in Resources */ = {isa = PBXBuildFile; fileRef = E20A458B27E87E6B007721BE /* CalendarView.xib */; };
+		E20A458E27E87E6B007721BE /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E20A458C27E87E6B007721BE /* CalendarView.swift */; };
+		E21BD58227E369E700863183 /* PasswordTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21BD58127E369E700863183 /* PasswordTextField.swift */; };
+		E21D31CF27F4284E0019757C /* SongAndArtistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21D31CE27F4284E0019757C /* SongAndArtistViewModel.swift */; };
+		E21D31D127F47BDF0019757C /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21D31D027F47BDF0019757C /* ProfileViewModel.swift */; };
+		E21D31D427F47EFA0019757C /* Manrope.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E21D31D227F47DCE0019757C /* Manrope.ttf */; };
+		E21D31D627F47F510019757C /* Manrope-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E21D31D527F47F510019757C /* Manrope-Bold.ttf */; };
+		E21E5A5228911BA900802286 /* CustomTabbarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21E5A5128911BA800802286 /* CustomTabbarController.swift */; };
+		E21E5A5528911D4100802286 /* MiniPlayerViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E21E5A5428911D4000802286 /* MiniPlayerViewController.swift */; };
+		E228128927DF259E00BFC94E /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E228128827DF259E00BFC94E /* BaseViewController.swift */; };
+		E228128B27DF261900BFC94E /* UINibConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = E228128A27DF261900BFC94E /* UINibConstant.swift */; };
+		E228128D27DF2FD400BFC94E /* AuthorizationBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E228128C27DF2FD400BFC94E /* AuthorizationBuilder.swift */; };
+		E228128F27DF35FC00BFC94E /* Address.swift in Sources */ = {isa = PBXBuildFile; fileRef = E228128E27DF35FC00BFC94E /* Address.swift */; };
+		E228129127DF360B00BFC94E /* Notifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = E228129027DF360B00BFC94E /* Notifications.swift */; };
+		E228129327DF361B00BFC94E /* Subscription.swift in Sources */ = {isa = PBXBuildFile; fileRef = E228129227DF361B00BFC94E /* Subscription.swift */; };
+		E229AD0027D9D6A9000D9234 /* Auth.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E229ACFF27D9D6A9000D9234 /* Auth.storyboard */; };
+		E23ACBF427D748A700B27420 /* RealmManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23ACBF227D748A700B27420 /* RealmManager.swift */; };
+		E23ACBF527D748A700B27420 /* RealmHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = E23ACBF327D748A700B27420 /* RealmHelper.swift */; };
+		E26358452806A90F00F720A0 /* RecentlyPlayedMenu.swift in Sources */ = {isa = PBXBuildFile; fileRef = E26358442806A90F00F720A0 /* RecentlyPlayedMenu.swift */; };
+		E2706F7628659713003C803C /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2706F7528659712003C803C /* AudioPlayer.swift */; };
+		E27657DB27E078FF000E025C /* Enums.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27657DA27E078FF000E025C /* Enums.swift */; };
+		E2765EFA28730BAD0063851C /* LyricsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2765EF928730BAD0063851C /* LyricsViewController.swift */; };
+		E2765EFC28730BBF0063851C /* LyricsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2765EFB28730BBF0063851C /* LyricsViewModel.swift */; };
+		E27DB63D282D329300D0753A /* PreOrderData.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27DB63C282D329300D0753A /* PreOrderData.swift */; };
+		E28062FB282E317E00A9C834 /* AllAlbumsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28062FA282E317E00A9C834 /* AllAlbumsViewModel.swift */; };
+		E28062FD282E31A000A9C834 /* AllAlbumsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28062FC282E31A000A9C834 /* AllAlbumsViewController.swift */; };
+		E2806301282E752500A9C834 /* PreOrderSongsTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28062FF282E752500A9C834 /* PreOrderSongsTableViewCell.swift */; };
+		E2806302282E752500A9C834 /* PreOrderSongsTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2806300282E752500A9C834 /* PreOrderSongsTableViewCell.xib */; };
+		E280630A282E7B7A00A9C834 /* PreOrderSongViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2806308282E7B7A00A9C834 /* PreOrderSongViewController.swift */; };
+		E280630B282E7B7A00A9C834 /* PreOrderSongViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2806309282E7B7A00A9C834 /* PreOrderSongViewModel.swift */; };
+		E281FDAF28CF2B5900191C8E /* DownloadScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = E281FDAE28CF2B5900191C8E /* DownloadScreen.xib */; };
+		E281FDB128CF2B6C00191C8E /* DownloadScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E281FDB028CF2B6C00191C8E /* DownloadScreen.swift */; };
+		E28C35182817C4BE00322508 /* CategoryCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28C35162817C4BE00322508 /* CategoryCollectionViewCell.swift */; };
+		E28C35192817C4BE00322508 /* CategoryCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E28C35172817C4BE00322508 /* CategoryCollectionViewCell.xib */; };
+		E28C351C2817E38E00322508 /* CategoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28C351B2817E38E00322508 /* CategoryViewController.swift */; };
+		E28C351E2817E39B00322508 /* CategoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28C351D2817E39B00322508 /* CategoryViewModel.swift */; };
+		E28CB07827FAAB4F00FAD6E8 /* StoryBoardConstant.swift in Sources */ = {isa = PBXBuildFile; fileRef = E28CB07727FAAB4F00FAD6E8 /* StoryBoardConstant.swift */; };
+		E29C6CAC2819470F00E9AB7F /* CategoryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E29C6CAB2819470F00E9AB7F /* CategoryDetailViewController.swift */; };
+		E29C6CAE2819471900E9AB7F /* CategoryDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E29C6CAD2819471900E9AB7F /* CategoryDetailViewModel.swift */; };
+		E2A1852727F1B96F001129DC /* SocialSignInandSignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A1852627F1B96F001129DC /* SocialSignInandSignUpViewController.swift */; };
+		E2A8953028C76B9E0008E08E /* ScreenOverlayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A8952F28C76B9E0008E08E /* ScreenOverlayViewController.swift */; };
+		E2A8953228C76BAB0008E08E /* ScreenOverlayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A8953128C76BAB0008E08E /* ScreenOverlayViewModel.swift */; };
+		E2A8953428C775990008E08E /* Playlist.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A8953328C775990008E08E /* Playlist.swift */; };
+		E2A8953728C783A40008E08E /* AllPlaylistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A8953628C783A40008E08E /* AllPlaylistView.swift */; };
+		E2A8953928C783B00008E08E /* AllPlaylistView.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2A8953828C783B00008E08E /* AllPlaylistView.xib */; };
+		E2AB420928CB1FF6001971F9 /* PlayListTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AB420728CB1FF6001971F9 /* PlayListTableViewCell.swift */; };
+		E2AB420A28CB1FF6001971F9 /* PlayListTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2AB420828CB1FF6001971F9 /* PlayListTableViewCell.xib */; };
+		E2AE612D27FC080E009C01BB /* InterestSelectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE612B27FC080E009C01BB /* InterestSelectionViewModel.swift */; };
+		E2AE612E27FC080E009C01BB /* InterestSelectionViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE612C27FC080E009C01BB /* InterestSelectionViewController.swift */; };
+		E2AE613127FC081A009C01BB /* ProfileSignUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE612F27FC081A009C01BB /* ProfileSignUpViewModel.swift */; };
+		E2AE613227FC081A009C01BB /* ProfileSignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE613027FC081A009C01BB /* ProfileSignUpViewController.swift */; };
+		E2AE613727FC082E009C01BB /* OtpVerificationViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE613527FC082E009C01BB /* OtpVerificationViewModel.swift */; };
+		E2AE613827FC082E009C01BB /* OtpVerificationViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE613627FC082E009C01BB /* OtpVerificationViewController.swift */; };
+		E2AE613B27FC083E009C01BB /* ResetPasswordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE613927FC083D009C01BB /* ResetPasswordViewModel.swift */; };
+		E2AE613C27FC083E009C01BB /* ResetPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE613A27FC083E009C01BB /* ResetPasswordViewController.swift */; };
+		E2AE614027FC084F009C01BB /* SignUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE613E27FC084F009C01BB /* SignUpViewModel.swift */; };
+		E2AE614127FC084F009C01BB /* SignUpViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AE613F27FC084F009C01BB /* SignUpViewController.swift */; };
+		E2AE616D27FC2FF4009C01BB /* (null) in Sources */ = {isa = PBXBuildFile; };
+		E2AF20D8289A85BE0060D696 /* MiniPlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2AF20D7289A85BE0060D696 /* MiniPlayerViewModel.swift */; };
+		E2BD7DB027E9DDE30026C77C /* AttachmentHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BD7DAF27E9DDE30026C77C /* AttachmentHandler.swift */; };
+		E2BF082428D0A6E30041B8A0 /* DownloadOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BF082128D0A6E30041B8A0 /* DownloadOperation.swift */; };
+		E2BF082528D0A6E30041B8A0 /* AsynchronousOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BF082228D0A6E30041B8A0 /* AsynchronousOperation.swift */; };
+		E2BF082628D0A6E30041B8A0 /* DownloadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BF082328D0A6E30041B8A0 /* DownloadManager.swift */; };
+		E2BF082828D0A7040041B8A0 /* DownloadManagerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2BF082728D0A7040041B8A0 /* DownloadManagerViewModel.swift */; };
+		E2C5AECB281A673B00628972 /* SongsDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2C5AECA281A673B00628972 /* SongsDetailViewController.swift */; };
+		E2C5AECD281A674400628972 /* SongsDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2C5AECC281A674400628972 /* SongsDetailViewModel.swift */; };
+		E2C5AED0281A677C00628972 /* ArtistDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2C5AECF281A677C00628972 /* ArtistDetailViewController.swift */; };
+		E2C880B428C8655000AC9459 /* SongAndAlbumUnlockingScreen.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2C880B328C8655000AC9459 /* SongAndAlbumUnlockingScreen.xib */; };
+		E2C880B628C8656000AC9459 /* SongAndAlbumUnlockingScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2C880B528C8656000AC9459 /* SongAndAlbumUnlockingScreen.swift */; };
+		E2CD6E2E280D406E00E05B94 /* SearchingScreenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CD6E2C280D406E00E05B94 /* SearchingScreenViewModel.swift */; };
+		E2CD6E2F280D406E00E05B94 /* SearchingScreenViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CD6E2D280D406E00E05B94 /* SearchingScreenViewController.swift */; };
+		E2CD6E32280D407500E05B94 /* SearchTabViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CD6E30280D407500E05B94 /* SearchTabViewController.swift */; };
+		E2CD6E33280D407500E05B94 /* SearchTabViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CD6E31280D407500E05B94 /* SearchTabViewModel.swift */; };
+		E2CD6E37280D412300E05B94 /* AlbumDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CD6E36280D412300E05B94 /* AlbumDetailViewModel.swift */; };
+		E2CD6E39280D415A00E05B94 /* AlbumDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CD6E38280D415A00E05B94 /* AlbumDetailViewController.swift */; };
+		E2CFF01127FD5D9D00F16E88 /* SongAndArtistBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CFF01027FD5D9D00F16E88 /* SongAndArtistBuilder.swift */; };
+		E2CFF01727FD8F3600F16E88 /* SearchingSongTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CFF01527FD8F3600F16E88 /* SearchingSongTableViewCell.swift */; };
+		E2CFF01827FD8F3600F16E88 /* SearchingSongTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2CFF01627FD8F3600F16E88 /* SearchingSongTableViewCell.xib */; };
+		E2CFF01A27FD97C300F16E88 /* Language.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2CFF01927FD97C300F16E88 /* Language.swift */; };
+		E2D17B2D27F3158900ED94D6 /* InterestCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D17B2B27F3158900ED94D6 /* InterestCollectionViewCell.swift */; };
+		E2D17B2E27F3158900ED94D6 /* InterestCollectionViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2D17B2C27F3158900ED94D6 /* InterestCollectionViewCell.xib */; };
+		E2D17B3527F32AB200ED94D6 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2D17B3427F32AB200ED94D6 /* Category.swift */; };
+		E2DDE86D2804415F00AC1FAD /* SplashScreenViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DDE86C2804415F00AC1FAD /* SplashScreenViewController.swift */; };
+		E2DDE86F2804417200AC1FAD /* SplashScreenViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DDE86E2804417200AC1FAD /* SplashScreenViewModel.swift */; };
+		E2DDE872280441C500AC1FAD /* SignInViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DDE870280441C500AC1FAD /* SignInViewController.swift */; };
+		E2DDE873280441C500AC1FAD /* SignInViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DDE871280441C500AC1FAD /* SignInViewModel.swift */; };
+		E2DDE8762804421A00AC1FAD /* ForgotPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DDE8742804421A00AC1FAD /* ForgotPasswordViewController.swift */; };
+		E2DDE8772804421A00AC1FAD /* ForgetPasswordViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2DDE8752804421A00AC1FAD /* ForgetPasswordViewModel.swift */; };
+		E2E0DFA527F57AC000287151 /* no-internet.json in Resources */ = {isa = PBXBuildFile; fileRef = E2E0DFA427F57AC000287151 /* no-internet.json */; };
+		E2E3ABAE282B9AB30061568D /* ArtistDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E3ABAD282B9AB30061568D /* ArtistDetails.swift */; };
+		E2E3ABB0282BA7C80061568D /* ArtistDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2E3ABAF282BA7C80061568D /* ArtistDetailViewModel.swift */; };
+		E2F754AA2837855F00FF5D4C /* UnderDevelopmentViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F754A92837855F00FF5D4C /* UnderDevelopmentViewController.swift */; };
+		E2F9B1E6280EBF3C00198B04 /* RecentlyPlayedView.xib in Resources */ = {isa = PBXBuildFile; fileRef = E2F9B1E5280EBF3C00198B04 /* RecentlyPlayedView.xib */; };
+		E2F9B1E9280EBF6400198B04 /* RecentlyPlayedView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F9B1E8280EBF6400198B04 /* RecentlyPlayedView.swift */; };
+		E2F9B1EB280EC32B00198B04 /* RecentlyPlayViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F9B1EA280EC32A00198B04 /* RecentlyPlayViewModel.swift */; };
+		E2FC3FC52803F9BA0063E702 /* ProfileTabViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2FC3FC42803F9BA0063E702 /* ProfileTabViewController.swift */; };
+		E2FFEF5628993BBA000FC836 /* CustomTabbarViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2FFEF5528993BB9000FC836 /* CustomTabbarViewModel.swift */; };
+		F042749B29718D7D006403C8 /* BuyingHistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F042749A29718D7D006403C8 /* BuyingHistoryViewController.swift */; };
+		F042749D29718DBF006403C8 /* BuyingHistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F042749C29718DBF006403C8 /* BuyingHistoryViewModel.swift */; };
+		F042749F29718DF5006403C8 /* DownloadingSongsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F042749E29718DF5006403C8 /* DownloadingSongsViewModel.swift */; };
+		F045C4342941C0D1004EAEE9 /* PlaylistViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C4332941C0D1004EAEE9 /* PlaylistViewController.swift */; };
+		F045C4362941D408004EAEE9 /* GeneralSongViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C4352941D407004EAEE9 /* GeneralSongViewController.swift */; };
+		F045C43C2941F00A004EAEE9 /* PurchasedSongsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C43B2941F00A004EAEE9 /* PurchasedSongsViewController.swift */; };
+		F045C43E2941F025004EAEE9 /* PurchasedAlbumViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C43D2941F025004EAEE9 /* PurchasedAlbumViewController.swift */; };
+		F045C4402941F044004EAEE9 /* FollowingArtistViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C43F2941F044004EAEE9 /* FollowingArtistViewController.swift */; };
+		F045C4432941F430004EAEE9 /* FavoriteSongsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C4422941F430004EAEE9 /* FavoriteSongsViewController.swift */; };
+		F045C4452941F5C2004EAEE9 /* PurchasedSongViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C4442941F5C2004EAEE9 /* PurchasedSongViewModel.swift */; };
+		F045C4472941F638004EAEE9 /* PurchasedAlbumViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C4462941F638004EAEE9 /* PurchasedAlbumViewModel.swift */; };
+		F045C4492941F67A004EAEE9 /* FollowingArtistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C4482941F67A004EAEE9 /* FollowingArtistViewModel.swift */; };
+		F045C44B2941F6B4004EAEE9 /* FavoriteSongViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C44A2941F6B4004EAEE9 /* FavoriteSongViewModel.swift */; };
+		F045C44E2941F738004EAEE9 /* GeneralSongViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C44D2941F738004EAEE9 /* GeneralSongViewModel.swift */; };
+		F045C4512942104A004EAEE9 /* SonglistTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F045C4502942104A004EAEE9 /* SonglistTableCell.swift */; };
+		F045C4532942110F004EAEE9 /* SonglistTableCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F045C4522942110F004EAEE9 /* SonglistTableCell.xib */; };
+		F0600945297527C00037AB42 /* BuyingHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0600944297527C00037AB42 /* BuyingHistory.swift */; };
+		F0878580294899F800E11055 /* FollowingArtistTableCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F087857F294899F800E11055 /* FollowingArtistTableCell.xib */; };
+		F087858229489BC700E11055 /* FollowingArtistTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F087858129489BC700E11055 /* FollowingArtistTableCell.swift */; };
+		F08785842948AD4700E11055 /* PurchasedAlbumcell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08785832948AD4700E11055 /* PurchasedAlbumcell.swift */; };
+		F08785862948ADD300E11055 /* PurchasedAlbumcell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F08785852948ADD300E11055 /* PurchasedAlbumcell.xib */; };
+		F08D504429703D8200C89749 /* ListeningSongTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F08D504329703D8200C89749 /* ListeningSongTableCell.swift */; };
+		F08D504629703ED300C89749 /* ListeningSongTableCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F08D504529703ED300C89749 /* ListeningSongTableCell.xib */; };
+		F0A06D4B29409651006D8958 /* PlaylistViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A06D4A29409651006D8958 /* PlaylistViewModel.swift */; };
+		F0A06D4E2940A4F8006D8958 /* PlaylistTableCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A06D4D2940A4F8006D8958 /* PlaylistTableCell.swift */; };
+		F0A06D502940A562006D8958 /* PlaylistTableCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0A06D4F2940A562006D8958 /* PlaylistTableCell.xib */; };
+		F0A06D532940ADCB006D8958 /* AddPlaylistView.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0A06D522940ADCA006D8958 /* AddPlaylistView.xib */; };
+		F0A06D552940ADF4006D8958 /* AddPlaylistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A06D542940ADF4006D8958 /* AddPlaylistView.swift */; };
+		F0A1DD852971430C0038EA15 /* ListeningHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A1DD842971430C0038EA15 /* ListeningHistoryView.swift */; };
+		F0A1DD872971432E0038EA15 /* ListeningHistoryviewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A1DD862971432E0038EA15 /* ListeningHistoryviewModel.swift */; };
+		F0A1DD892971467B0038EA15 /* ListeningHistoryView.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0A1DD882971467B0038EA15 /* ListeningHistoryView.xib */; };
+		F0A1DD8C297183B40038EA15 /* DownloadingSongsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A1DD8B297183B30038EA15 /* DownloadingSongsViewController.swift */; };
+		F0A1DD8F2971843D0038EA15 /* DownloadingSongsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A1DD8E2971843D0038EA15 /* DownloadingSongsCell.swift */; };
+		F0A1DD91297184B20038EA15 /* DownloadingSongsCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0A1DD90297184B20038EA15 /* DownloadingSongsCell.xib */; };
+		F0A5B5FB297FF88C0032DF38 /* BuyingAlbumCellViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0A5B5FA297FF88C0032DF38 /* BuyingAlbumCellViewModel.swift */; };
+		F0AFC8122972B71D00F11D20 /* BuyingSongCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0AFC8112972B71D00F11D20 /* BuyingSongCell.swift */; };
+		F0AFC8142972B77100F11D20 /* BuyingAlbumCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0AFC8132972B77100F11D20 /* BuyingAlbumCell.swift */; };
+		F0AFC8162972B88700F11D20 /* BuyingSongCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0AFC8152972B88700F11D20 /* BuyingSongCell.xib */; };
+		F0AFC8182972C04C00F11D20 /* BuyingAlbumCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0AFC8172972C04C00F11D20 /* BuyingAlbumCell.xib */; };
+		F0B43CDF296FD27C007E3534 /* ListeningHistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B43CDE296FD27C007E3534 /* ListeningHistoryViewController.swift */; };
+		F0B43CE1296FD299007E3534 /* ListeningHistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B43CE0296FD299007E3534 /* ListeningHistoryViewModel.swift */; };
+		F0B43CE4296FD390007E3534 /* DownloadedSongViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B43CE3296FD390007E3534 /* DownloadedSongViewController.swift */; };
+		F0B43CE6296FD3B1007E3534 /* DownloadedSongViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B43CE5296FD3B1007E3534 /* DownloadedSongViewModel.swift */; };
+		F0B6F987299E1A8B0057F791 /* DownloadingSongViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0B6F986299E1A8B0057F791 /* DownloadingSongViewModel.swift */; };
+		F0BC466729704BDC00895EEE /* ListeningTitleCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0BC466629704BDC00895EEE /* ListeningTitleCollectionCell.swift */; };
+		F0BC466929704C9D00895EEE /* ListeningTitleCollectionCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0BC466829704C9D00895EEE /* ListeningTitleCollectionCell.xib */; };
+		F0BF7E1A297A6906000A016B /* AlbumSongCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0BF7E19297A6906000A016B /* AlbumSongCell.swift */; };
+		F0BF7E1C297A69C5000A016B /* AlbumSongCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = F0BF7E1B297A69C5000A016B /* AlbumSongCell.xib */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		021B902A29879EF7009CA430 /* RecentPlayed.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RecentPlayed.swift; path = QTheMusic/Model/RecentPlayed.swift; sourceTree = SOURCE_ROOT; };
+		02EFD111298260DA00365DD2 /* ListeningHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ListeningHistory.swift; path = QTheMusic/Model/ListeningHistory.swift; sourceTree = SOURCE_ROOT; };
+		0414538825AF26E000A97DD2 /* Extentions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extentions.swift; sourceTree = "<group>"; };
+		0414538C25AF273F00A97DD2 /* NotificationExtension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationExtension.swift; sourceTree = "<group>"; };
+		0414538F25AF277700A97DD2 /* CheckBox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckBox.swift; sourceTree = "<group>"; };
+		0414539225AF27E900A97DD2 /* Utils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utils.swift; sourceTree = "<group>"; };
+		0414539525AF281B00A97DD2 /* KeyChainUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyChainUtils.swift; sourceTree = "<group>"; };
+		0414539825AF285800A97DD2 /* UserDefaultUtils.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDefaultUtils.swift; sourceTree = "<group>"; };
+		0414539B25AF287C00A97DD2 /* CommonKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonKeys.swift; sourceTree = "<group>"; };
+		0414539E25AF28B200A97DD2 /* ColorConstrants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorConstrants.swift; sourceTree = "<group>"; };
+		041453A125AF28D500A97DD2 /* FontConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontConstants.swift; sourceTree = "<group>"; };
+		041453A425AF290400A97DD2 /* SegueConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegueConstant.swift; sourceTree = "<group>"; };
+		041453A725AF293E00A97DD2 /* StringConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringConstant.swift; sourceTree = "<group>"; };
+		041453AA25AF2A3200A97DD2 /* ImageConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageConstant.swift; sourceTree = "<group>"; };
+		049084C025ADCB7500FE8956 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		04AC2AE829BDBD4000FD384F /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+		04C7BC2D299E0C7900138042 /* InAppPurchaseHandler.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = InAppPurchaseHandler.swift; path = QTheMusic/InAppPurchaseHandler/InAppPurchaseHandler.swift; sourceTree = SOURCE_ROOT; };
+		04D261C32A0BA4EC0049ABF1 /* AppStoreResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppStoreResponse.swift; path = QTheMusic/Model/AppStoreModel/AppStoreResponse.swift; sourceTree = SOURCE_ROOT; };
+		04D261C52A0BABF10049ABF1 /* AppStoreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppStoreViewModel.swift; path = QTheMusic/Data/RemoteRepository/NetworkViewModel/AppStoreViewModel.swift; sourceTree = SOURCE_ROOT; };
+		06F042996FEB5302E5BCC866 /* Pods-QtheMusic.staging.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QtheMusic.staging.xcconfig"; path = "Target Support Files/Pods-QtheMusic/Pods-QtheMusic.staging.xcconfig"; sourceTree = "<group>"; };
+		09859F633A6CAFDE145F3BB0 /* Pods-QtheMusic.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QtheMusic.debug.xcconfig"; path = "Target Support Files/Pods-QtheMusic/Pods-QtheMusic.debug.xcconfig"; sourceTree = "<group>"; };
+		118F5EE24C5470CE375D1BEF /* Pods-QtheMusic.production.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QtheMusic.production.xcconfig"; path = "Target Support Files/Pods-QtheMusic/Pods-QtheMusic.production.xcconfig"; sourceTree = "<group>"; };
+		6C724688A7CDA0491F029344 /* Pods-QtheMusic.development.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QtheMusic.development.xcconfig"; path = "Target Support Files/Pods-QtheMusic/Pods-QtheMusic.development.xcconfig"; sourceTree = "<group>"; };
+		7F78C2FBEDA74539599690B0 /* Pods-QtheMusic.acceptance.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QtheMusic.acceptance.xcconfig"; path = "Target Support Files/Pods-QtheMusic/Pods-QtheMusic.acceptance.xcconfig"; sourceTree = "<group>"; };
+		B3283A4C29E735D600B32236 /* SubscriptionPlanViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubscriptionPlanViewController.swift; path = QTheMusic/UI/SubscriptionPlanController/SubscriptionPlanViewController.swift; sourceTree = SOURCE_ROOT; };
+		B3283A4E29E735F600B32236 /* SubscriptionPlanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubscriptionPlanViewModel.swift; path = QTheMusic/UI/SubscriptionPlanController/SubscriptionPlanViewModel.swift; sourceTree = SOURCE_ROOT; };
+		B3283A5129E73EC000B32236 /* SubsciptionPlanCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubsciptionPlanCell.swift; path = QTheMusic/XIBs/SubscriptionPlanCell/SubsciptionPlanCell.swift; sourceTree = SOURCE_ROOT; };
+		B3283A5229E73EC000B32236 /* SubsciptionPlanCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SubsciptionPlanCell.xib; path = QTheMusic/XIBs/SubscriptionPlanCell/SubsciptionPlanCell.xib; sourceTree = SOURCE_ROOT; };
+		B3283A6A29E941D600B32236 /* PaymentSuccessView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = PaymentSuccessView.xib; path = QTheMusic/XIBs/PaymentSuccessView/PaymentSuccessView.xib; sourceTree = SOURCE_ROOT; };
+		B3283A6C29E941F500B32236 /* PaymentSuccessView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PaymentSuccessView.swift; path = QTheMusic/XIBs/PaymentSuccessView/PaymentSuccessView.swift; sourceTree = SOURCE_ROOT; };
+		B358CFB329EC0FD20044FE5F /* PaymentFailedView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = PaymentFailedView.xib; path = QTheMusic/XIBs/PaymentFailedView/PaymentFailedView.xib; sourceTree = SOURCE_ROOT; };
+		B358CFB529EC0FF00044FE5F /* PaymentFailedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PaymentFailedView.swift; path = QTheMusic/XIBs/PaymentFailedView/PaymentFailedView.swift; sourceTree = SOURCE_ROOT; };
+		B38B7CC329F8F86F009AEC83 /* payment_failed.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; name = payment_failed.json; path = QTheMusic/LottieAnimations/payment_failed.json; sourceTree = SOURCE_ROOT; };
+		B38B7CC429F8F86F009AEC83 /* paymentSuccess.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; name = paymentSuccess.json; path = QTheMusic/LottieAnimations/paymentSuccess.json; sourceTree = SOURCE_ROOT; };
+		B3ABFDB32A1DE1C500BB4B28 /* PreOrderModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreOrderModel.swift; path = QTheMusic/Model/PreOrderModel.swift; sourceTree = SOURCE_ROOT; };
+		B3C3E31529FBCFA00043CABA /* SubscribeToPlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SubscribeToPlan.swift; path = QtheMusic/Model/SubscribeToPlan.swift; sourceTree = SOURCE_ROOT; };
+		BC20E07828350DFD00A1CA3B /* TermsAndPrivacyPolicyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TermsAndPrivacyPolicyViewController.swift; path = QTheMusic/UI/ProfileScreen/TermsAndPrivacyPolicyScreen/TermsAndPrivacyPolicyViewController.swift; sourceTree = SOURCE_ROOT; };
+		BC20E07A2835136900A1CA3B /* TermsAndPrivacyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TermsAndPrivacyViewModel.swift; path = QTheMusic/UI/ProfileScreen/TermsAndPrivacyPolicyScreen/TermsAndPrivacyViewModel.swift; sourceTree = SOURCE_ROOT; };
+		BC20E07C283515B000A1CA3B /* ProfileSettingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileSettingViewModel.swift; path = QTheMusic/UI/ProfileScreen/ProfileSettingScreen/ProfileSettingViewModel.swift; sourceTree = SOURCE_ROOT; };
+		BC4DA80E282E337000411BA5 /* ProfileSettingViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ProfileSettingViewController.swift; path = QTheMusic/UI/ProfileScreen/ProfileSettingScreen/ProfileSettingViewController.swift; sourceTree = SOURCE_ROOT; };
+		BC4DA811282E662F00411BA5 /* PhoneNumberView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PhoneNumberView.swift; path = QTheMusic/XIBs/PhoneNumberView/PhoneNumberView.swift; sourceTree = SOURCE_ROOT; };
+		BC4DA813282E664600411BA5 /* PhoneNumberView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = PhoneNumberView.xib; path = QTheMusic/XIBs/PhoneNumberView/PhoneNumberView.xib; sourceTree = SOURCE_ROOT; };
+		BC60D850283220E900EFBA31 /* ChangeUserNameView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ChangeUserNameView.xib; path = QTheMusic/XIBs/ChangeUserNameView/ChangeUserNameView.xib; sourceTree = SOURCE_ROOT; };
+		BC60D852283220FA00EFBA31 /* ChangeUserNameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChangeUserNameView.swift; path = QTheMusic/XIBs/ChangeUserNameView/ChangeUserNameView.swift; sourceTree = SOURCE_ROOT; };
+		BC651A8E28195B2E0033306F /* Song.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Song.swift; path = QTheMusic/Model/Song.swift; sourceTree = SOURCE_ROOT; };
+		BC651A9028195B370033306F /* Album.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Album.swift; path = QTheMusic/Model/Album.swift; sourceTree = SOURCE_ROOT; };
+		BC651A9228195B430033306F /* Artist.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Artist.swift; path = QTheMusic/Model/Artist.swift; sourceTree = SOURCE_ROOT; };
+		BC651A94281A53890033306F /* CategoriesCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CategoriesCollectionViewCell.swift; path = QTheMusic/XIBs/YourMoodView/CategoriesCollectionViewCell.swift; sourceTree = SOURCE_ROOT; };
+		BC651A95281A53890033306F /* CategoriesCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = CategoriesCollectionViewCell.xib; path = QTheMusic/XIBs/YourMoodView/CategoriesCollectionViewCell.xib; sourceTree = SOURCE_ROOT; };
+		BC651A98281A59900033306F /* Manrope-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Regular.ttf"; sourceTree = "<group>"; };
+		BC651A99281A59910033306F /* Manrope-ExtraBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-ExtraBold.ttf"; sourceTree = "<group>"; };
+		BC651A9A281A59910033306F /* Manrope-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Medium.ttf"; sourceTree = "<group>"; };
+		BC651A9B281A59910033306F /* Manrope-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Light.ttf"; sourceTree = "<group>"; };
+		BC651A9C281A59910033306F /* Manrope-ExtraLight.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-ExtraLight.ttf"; sourceTree = "<group>"; };
+		BC651A9D281A59920033306F /* Manrope-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-SemiBold.ttf"; sourceTree = "<group>"; };
+		BC651AA4281A6A980033306F /* TrendingsSongViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TrendingsSongViewModel.swift; path = QTheMusic/XIBs/TrendingSongsView/TrendingsSongViewModel.swift; sourceTree = SOURCE_ROOT; };
+		BC651AA6281A8A2E0033306F /* RecommendedForYouViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RecommendedForYouViewModel.swift; path = QTheMusic/XIBs/RecommendedForYouView/RecommendedForYouViewModel.swift; sourceTree = SOURCE_ROOT; };
+		BC651AA8281A8F670033306F /* SongsCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SongsCollectionViewCell.swift; path = QTheMusic/XIBs/SongsCell/SongsCollectionViewCell.swift; sourceTree = SOURCE_ROOT; };
+		BC651AA9281A8F670033306F /* SongsCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SongsCollectionViewCell.xib; path = QTheMusic/XIBs/SongsCell/SongsCollectionViewCell.xib; sourceTree = SOURCE_ROOT; };
+		BC70BFB4256BEA7300444FA7 /* Helper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Helper.swift; sourceTree = "<group>"; };
+		BC722EA2256D164200961D44 /* Constants.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		BC722EA3256D164200961D44 /* URLModifier.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = URLModifier.swift; sourceTree = "<group>"; };
+		BC722EA4256D164200961D44 /* ApiError.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ApiError.swift; sourceTree = "<group>"; };
+		BC722EA5256D164200961D44 /* ApiClient.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ApiClient.swift; sourceTree = "<group>"; };
+		BC722EA6256D164200961D44 /* BaseApiClient.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BaseApiClient.swift; sourceTree = "<group>"; };
+		BC722EA7256D164200961D44 /* ApiRouter.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ApiRouter.swift; sourceTree = "<group>"; };
+		BC722EA9256D164200961D44 /* DataManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DataManager.swift; sourceTree = "<group>"; };
+		BC722EAA256D164200961D44 /* DataManagerProtocol.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DataManagerProtocol.swift; sourceTree = "<group>"; };
+		BC88DC39281BA2950011B9DC /* ProfileListTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileListTableViewCell.swift; path = QTheMusic/XIBs/ProfileListCell/ProfileListTableViewCell.swift; sourceTree = SOURCE_ROOT; };
+		BC88DC3A281BA2950011B9DC /* ProfileListTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ProfileListTableViewCell.xib; path = QTheMusic/XIBs/ProfileListCell/ProfileListTableViewCell.xib; sourceTree = SOURCE_ROOT; };
+		BC88DC3D281BD4FD0011B9DC /* ProfileScreenViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileScreenViewModel.swift; path = QTheMusic/UI/ProfileScreen/ProfileScreenViewModel.swift; sourceTree = SOURCE_ROOT; };
+		BC8E35B12833929900F59386 /* ProfileUpdateViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileUpdateViewModel.swift; path = QTheMusic/UI/ProfileScreen/ProfileUpdateScreen/ProfileUpdateViewModel.swift; sourceTree = SOURCE_ROOT; };
+		BC8E35B4283394AB00F59386 /* ChangeAddressView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ChangeAddressView.xib; path = QTheMusic/XIBs/ChangeAddressView/ChangeAddressView.xib; sourceTree = SOURCE_ROOT; };
+		BC8E35B6283394C200F59386 /* ChangeAddressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ChangeAddressView.swift; path = QTheMusic/XIBs/ChangeAddressView/ChangeAddressView.swift; sourceTree = SOURCE_ROOT; };
+		BC9F3B1A282E322A0008DDAF /* ProfileUpdateViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileUpdateViewController.swift; path = QTheMusic/UI/ProfileScreen/ProfileUpdateScreen/ProfileUpdateViewController.swift; sourceTree = SOURCE_ROOT; };
+		BCA13D2B27B3B5BF00BD2B3D /* Color.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Color.xcassets; sourceTree = "<group>"; };
+		BCA13D2F27B3D1EB00BD2B3D /* Validation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validation.swift; sourceTree = "<group>"; };
+		BCA13D3127B3D22500BD2B3D /* TextFieldWithImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextFieldWithImage.swift; sourceTree = "<group>"; };
+		BCA13D3327B3D28400BD2B3D /* LandScapeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LandScapeManager.swift; sourceTree = "<group>"; };
+		BCA13D3627B3D33F00BD2B3D /* Box.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Box.swift; sourceTree = "<group>"; };
+		BCA13D3B27B3D49800BD2B3D /* ActivityIndicatorView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = ActivityIndicatorView.xib; sourceTree = "<group>"; };
+		BCA13D3C27B3D49900BD2B3D /* ActivityIndicatorView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ActivityIndicatorView.swift; sourceTree = "<group>"; };
+		BCA13D4227B3ED9300BD2B3D /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		BCA13D4427B3EE7100BD2B3D /* BaseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewModel.swift; sourceTree = "<group>"; };
+		BCA13D4627B3EF8B00BD2B3D /* ResponseMain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseMain.swift; sourceTree = "<group>"; };
+		BCA13D4827B3EFEB00BD2B3D /* Response.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Response.swift; sourceTree = "<group>"; };
+		BCA13D4A27B3F01F00BD2B3D /* MyDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyDataClass.swift; sourceTree = "<group>"; };
+		BCA13D4C27B3F0BD00BD2B3D /* Meta.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Meta.swift; sourceTree = "<group>"; };
+		BCA13D4E27B3F0F700BD2B3D /* Authorization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Authorization.swift; sourceTree = "<group>"; };
+		BCA13D5027B3FE4600BD2B3D /* Localize.strings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; path = Localize.strings; sourceTree = "<group>"; };
+		BCA4A07FC8E820AF824210DB /* Pods_QtheMusic.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_QtheMusic.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCC82282256B9E9E00E0D1BD /* Configuration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Configuration.swift; sourceTree = "<group>"; };
+		BCC82284256BA8E100E0D1BD /* ProjectConstants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProjectConstants.swift; sourceTree = "<group>"; };
+		BCCC2B29280E7AEA005573D9 /* TrendingSongsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TrendingSongsView.swift; path = QTheMusic/XIBs/TrendingSongsView/TrendingSongsView.swift; sourceTree = SOURCE_ROOT; };
+		BCCC2B2B280E7AFA005573D9 /* TrendingSongsView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = TrendingSongsView.xib; path = QtheMusic/XIBs/YourMoodView/TrendingSongsView.xib; sourceTree = SOURCE_ROOT; };
+		BCCC2B2D280E7E02005573D9 /* YourMoodView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = YourMoodView.swift; path = QTheMusic/XIBs/YourMoodView/YourMoodView.swift; sourceTree = SOURCE_ROOT; };
+		BCCC2B2E280E7E02005573D9 /* YourMoodView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = YourMoodView.xib; path = QTheMusic/XIBs/YourMoodView/YourMoodView.xib; sourceTree = SOURCE_ROOT; };
+		BCCC2B31280E81A2005573D9 /* RecommendedForYouView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = RecommendedForYouView.xib; path = QTheMusic/XIBs/RecommendedForYouView/RecommendedForYouView.xib; sourceTree = SOURCE_ROOT; };
+		BCCC2B32280E81A2005573D9 /* RecommendedForYouView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = RecommendedForYouView.swift; path = QTheMusic/XIBs/RecommendedForYouView/RecommendedForYouView.swift; sourceTree = SOURCE_ROOT; };
+		BCCFE5C92569535A00FC46EB /* QtheMusic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QtheMusic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BCCFE5CC2569535A00FC46EB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		BCCFE5CE2569535A00FC46EB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		BCCFE5D02569535A00FC46EB /* ServerSettingViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerSettingViewController.swift; sourceTree = "<group>"; };
+		BCCFE5D32569535A00FC46EB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		BCCFE5D52569535E00FC46EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BCCFE5D82569535E00FC46EB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		BCCFE5DA2569535E00FC46EB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BCDD882B283631A200595E2F /* YourMoodViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = YourMoodViewModel.swift; path = QTheMusic/XIBs/YourMoodView/YourMoodViewModel.swift; sourceTree = SOURCE_ROOT; };
+		BCEF1D8F27FC570E00EF1F3D /* HomeScreenViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = HomeScreenViewController.swift; path = "QTheMusic/UI/Main/Home Screen/HomeScreenViewController.swift"; sourceTree = SOURCE_ROOT; };
+		CA7307C8302D52F807A35151 /* Pods-QtheMusic.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-QtheMusic.release.xcconfig"; path = "Target Support Files/Pods-QtheMusic/Pods-QtheMusic.release.xcconfig"; sourceTree = "<group>"; };
+		E206025A28053CE200459133 /* SongsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SongsTableViewCell.swift; path = QTheMusic/XIBs/SongsCell/SongsTableViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E206025B28053CE200459133 /* SongsTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SongsTableViewCell.xib; path = QTheMusic/XIBs/SongsCell/SongsTableViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E2060264280549C600459133 /* AlbumCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumCollectionViewCell.swift; path = QTheMusic/XIBs/AlbumCell/AlbumCollectionViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E2060265280549C600459133 /* AlbumCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = AlbumCollectionViewCell.xib; path = QTheMusic/XIBs/AlbumCell/AlbumCollectionViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E206026928057A1700459133 /* ArtistCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ArtistCollectionViewCell.swift; path = QTheMusic/XIBs/ArtistCell/ArtistCollectionViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E206026A28057A1700459133 /* ArtistCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ArtistCollectionViewCell.xib; path = QTheMusic/XIBs/ArtistCell/ArtistCollectionViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E20A458027E855C8007721BE /* SelectGender.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SelectGender.xib; path = QtheMusic/XIBs/SelectGender/SelectGender.xib; sourceTree = SOURCE_ROOT; };
+		E20A458327E855E2007721BE /* SelectGender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SelectGender.swift; path = QTheMusic/XIBs/SelectGender/SelectGender.swift; sourceTree = SOURCE_ROOT; };
+		E20A458627E86688007721BE /* WhyWeAreAsking.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = WhyWeAreAsking.xib; path = QTheMusic/XIBs/WhyWeAreAsking/WhyWeAreAsking.xib; sourceTree = SOURCE_ROOT; };
+		E20A458827E86697007721BE /* WhyWeAreAsking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WhyWeAreAsking.swift; path = QTheMusic/XIBs/WhyWeAreAsking/WhyWeAreAsking.swift; sourceTree = SOURCE_ROOT; };
+		E20A458B27E87E6B007721BE /* CalendarView.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = CalendarView.xib; sourceTree = "<group>"; };
+		E20A458C27E87E6B007721BE /* CalendarView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		E21BD58127E369E700863183 /* PasswordTextField.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PasswordTextField.swift; sourceTree = "<group>"; };
+		E21D31CE27F4284E0019757C /* SongAndArtistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SongAndArtistViewModel.swift; path = QTheMusic/Data/RemoteRepository/NetworkViewModel/SongAndArtistViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E21D31D027F47BDF0019757C /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileViewModel.swift; path = QTheMusic/Data/RemoteRepository/NetworkViewModel/ProfileViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E21D31D227F47DCE0019757C /* Manrope.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Manrope.ttf; sourceTree = "<group>"; };
+		E21D31D527F47F510019757C /* Manrope-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Manrope-Bold.ttf"; sourceTree = "<group>"; };
+		E21E5A5128911BA800802286 /* CustomTabbarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CustomTabbarController.swift; path = QTheMusic/UI/UITabbarController/CustomTabbarController.swift; sourceTree = SOURCE_ROOT; };
+		E21E5A5428911D4000802286 /* MiniPlayerViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MiniPlayerViewController.swift; path = QTheMusic/UI/MiniPlayerController/MiniPlayerViewController.swift; sourceTree = SOURCE_ROOT; };
+		E228128827DF259E00BFC94E /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BaseViewController.swift; path = QTheMusic/Base/BaseViewController.swift; sourceTree = SOURCE_ROOT; };
+		E228128A27DF261900BFC94E /* UINibConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UINibConstant.swift; path = QTheMusic/ProjectConstants/UINibConstant.swift; sourceTree = SOURCE_ROOT; };
+		E228128C27DF2FD400BFC94E /* AuthorizationBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AuthorizationBuilder.swift; path = QTheMusic/Model/Builders/AuthorizationBuilder.swift; sourceTree = SOURCE_ROOT; };
+		E228128E27DF35FC00BFC94E /* Address.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Address.swift; path = QTheMusic/Model/Address.swift; sourceTree = SOURCE_ROOT; };
+		E228129027DF360B00BFC94E /* Notifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Notifications.swift; path = QTheMusic/Model/Notifications.swift; sourceTree = SOURCE_ROOT; };
+		E228129227DF361B00BFC94E /* Subscription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Subscription.swift; path = QTheMusic/Model/Subscription.swift; sourceTree = SOURCE_ROOT; };
+		E229ACFA27D9C50E000D9234 /* QtheMusic.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QtheMusic.entitlements; sourceTree = "<group>"; };
+		E229ACFF27D9D6A9000D9234 /* Auth.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Auth.storyboard; path = QTheMusic/StoryBoard/Auth.storyboard; sourceTree = SOURCE_ROOT; };
+		E22E181C27D7712400A8F28A /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		E22E181E27D7713D00A8F28A /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		E22E182027D7716B00A8F28A /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		E22E182227D7718400A8F28A /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		E23ACBF227D748A700B27420 /* RealmManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RealmManager.swift; sourceTree = "<group>"; };
+		E23ACBF327D748A700B27420 /* RealmHelper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RealmHelper.swift; sourceTree = "<group>"; };
+		E26358442806A90F00F720A0 /* RecentlyPlayedMenu.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RecentlyPlayedMenu.swift; path = QTheMusic/Model/RecentlyPlayedMenu.swift; sourceTree = SOURCE_ROOT; };
+		E2706F7528659712003C803C /* AudioPlayer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		E27657DA27E078FF000E025C /* Enums.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Enums.swift; path = QTheMusic/ProjectConstants/Enums.swift; sourceTree = SOURCE_ROOT; };
+		E2765EF928730BAD0063851C /* LyricsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LyricsViewController.swift; path = QTheMusic/UI/LyricsScreen/LyricsViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2765EFB28730BBF0063851C /* LyricsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LyricsViewModel.swift; path = QTheMusic/UI/LyricsScreen/LyricsViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E27DB63C282D329300D0753A /* PreOrderData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreOrderData.swift; path = QTheMusic/Model/PreOrderData.swift; sourceTree = SOURCE_ROOT; };
+		E28062FA282E317E00A9C834 /* AllAlbumsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AllAlbumsViewModel.swift; path = QTheMusic/UI/AllAlbums/AllAlbumsViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E28062FC282E31A000A9C834 /* AllAlbumsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AllAlbumsViewController.swift; path = QTheMusic/UI/AllAlbums/AllAlbumsViewController.swift; sourceTree = SOURCE_ROOT; };
+		E28062FF282E752500A9C834 /* PreOrderSongsTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PreOrderSongsTableViewCell.swift; path = QTheMusic/XIBs/PreOrderSongs/PreOrderSongsTableViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E2806300282E752500A9C834 /* PreOrderSongsTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = PreOrderSongsTableViewCell.xib; path = QTheMusic/XIBs/PreOrderSongs/PreOrderSongsTableViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E2806308282E7B7A00A9C834 /* PreOrderSongViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = PreOrderSongViewController.swift; path = QTheMusic/UI/PreOrderSong/PreOrderSongViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2806309282E7B7A00A9C834 /* PreOrderSongViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = PreOrderSongViewModel.swift; path = QTheMusic/UI/PreOrderSong/PreOrderSongViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E281FDAE28CF2B5900191C8E /* DownloadScreen.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; path = DownloadScreen.xib; sourceTree = "<group>"; };
+		E281FDB028CF2B6C00191C8E /* DownloadScreen.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownloadScreen.swift; sourceTree = "<group>"; };
+		E28C35162817C4BE00322508 /* CategoryCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CategoryCollectionViewCell.swift; path = QTheMusic/XIBs/CategoryCell/CategoryCollectionViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E28C35172817C4BE00322508 /* CategoryCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = CategoryCollectionViewCell.xib; path = QTheMusic/XIBs/CategoryCell/CategoryCollectionViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E28C351B2817E38E00322508 /* CategoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CategoryViewController.swift; path = QtheMusic/UI/CategoryTab/CategoryTabVC/CategoryViewController.swift; sourceTree = SOURCE_ROOT; };
+		E28C351D2817E39B00322508 /* CategoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CategoryViewModel.swift; path = QtheMusic/UI/CategoryTab/CategoryTabVC/CategoryViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E28CB07727FAAB4F00FAD6E8 /* StoryBoardConstant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = StoryBoardConstant.swift; path = QTheMusic/ProjectConstants/StoryBoardConstant.swift; sourceTree = SOURCE_ROOT; };
+		E29C6CAB2819470F00E9AB7F /* CategoryDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CategoryDetailViewController.swift; path = QTheMusic/UI/CategoryTab/CategoryDetailScreen/CategoryDetailViewController.swift; sourceTree = SOURCE_ROOT; };
+		E29C6CAD2819471900E9AB7F /* CategoryDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CategoryDetailViewModel.swift; path = QTheMusic/UI/CategoryTab/CategoryDetailScreen/CategoryDetailViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2A1852627F1B96F001129DC /* SocialSignInandSignUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SocialSignInandSignUpViewController.swift; sourceTree = "<group>"; };
+		E2A8952F28C76B9E0008E08E /* ScreenOverlayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScreenOverlayViewController.swift; path = QTheMusic/UI/PlayScreenOverLAy/ScreenOverlayViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2A8953128C76BAB0008E08E /* ScreenOverlayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ScreenOverlayViewModel.swift; path = QTheMusic/UI/PlayScreenOverLAy/ScreenOverlayViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2A8953328C775990008E08E /* Playlist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Playlist.swift; path = QTheMusic/Model/Playlist.swift; sourceTree = SOURCE_ROOT; };
+		E2A8953628C783A40008E08E /* AllPlaylistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AllPlaylistView.swift; path = QTheMusic/XIBs/AllPlaylist/AllPlaylistView.swift; sourceTree = SOURCE_ROOT; };
+		E2A8953828C783B00008E08E /* AllPlaylistView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = AllPlaylistView.xib; path = QTheMusic/XIBs/AllPlaylist/AllPlaylistView.xib; sourceTree = SOURCE_ROOT; };
+		E2AB420728CB1FF6001971F9 /* PlayListTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlayListTableViewCell.swift; path = QTheMusic/XIBs/AllPlaylist/PlayListCell/PlayListTableViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E2AB420828CB1FF6001971F9 /* PlayListTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = PlayListTableViewCell.xib; path = QTheMusic/XIBs/AllPlaylist/PlayListCell/PlayListTableViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E2AE612727FC07FB009C01BB /* NoInternetViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = NoInternetViewController.swift; path = QTheMusic/UI/Authentication/NoInternetScreen/NoInternetViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2AE612827FC07FB009C01BB /* NoInternetViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = NoInternetViewModel.swift; path = QTheMusic/UI/Authentication/NoInternetScreen/NoInternetViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2AE612B27FC080E009C01BB /* InterestSelectionViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = InterestSelectionViewModel.swift; path = QTheMusic/UI/Authentication/InterestSelectionScreen/InterestSelectionViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2AE612C27FC080E009C01BB /* InterestSelectionViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = InterestSelectionViewController.swift; path = QTheMusic/UI/Authentication/InterestSelectionScreen/InterestSelectionViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2AE612F27FC081A009C01BB /* ProfileSignUpViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ProfileSignUpViewModel.swift; path = QtheMusic/UI/Authentication/SocialSignInAndSignUp/ProfileSignUpViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2AE613027FC081A009C01BB /* ProfileSignUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ProfileSignUpViewController.swift; path = QTheMusic/UI/Authentication/ProfileSignUpScreen/ProfileSignUpViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2AE613527FC082E009C01BB /* OtpVerificationViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = OtpVerificationViewModel.swift; path = QTheMusic/UI/Authentication/OTPScreen/OtpVerificationViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2AE613627FC082E009C01BB /* OtpVerificationViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = OtpVerificationViewController.swift; path = QTheMusic/UI/Authentication/OTPScreen/OtpVerificationViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2AE613927FC083D009C01BB /* ResetPasswordViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ResetPasswordViewModel.swift; path = QTheMusic/UI/Authentication/ResetPasswordScreen/ResetPasswordViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2AE613A27FC083E009C01BB /* ResetPasswordViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ResetPasswordViewController.swift; path = QTheMusic/UI/Authentication/ResetPasswordScreen/ResetPasswordViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2AE613E27FC084F009C01BB /* SignUpViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SignUpViewModel.swift; path = QTheMusic/UI/Authentication/SignUpScreen/SignUpViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2AE613F27FC084F009C01BB /* SignUpViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SignUpViewController.swift; path = QTheMusic/UI/Authentication/SignUpScreen/SignUpViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2AF20D7289A85BE0060D696 /* MiniPlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = MiniPlayerViewModel.swift; path = QTheMusic/UI/MiniPlayerController/MiniPlayerViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2BD7DAF27E9DDE30026C77C /* AttachmentHandler.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AttachmentHandler.swift; sourceTree = "<group>"; };
+		E2BF082128D0A6E30041B8A0 /* DownloadOperation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownloadOperation.swift; sourceTree = "<group>"; };
+		E2BF082228D0A6E30041B8A0 /* AsynchronousOperation.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AsynchronousOperation.swift; sourceTree = "<group>"; };
+		E2BF082328D0A6E30041B8A0 /* DownloadManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DownloadManager.swift; sourceTree = "<group>"; };
+		E2BF082728D0A7040041B8A0 /* DownloadManagerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadManagerViewModel.swift; path = QTheMusic/Data/DownloadManager/DownloadManagerViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2C5AECA281A673B00628972 /* SongsDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SongsDetailViewController.swift; path = QTheMusic/UI/SongDetailScreen/SongsDetailViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2C5AECC281A674400628972 /* SongsDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SongsDetailViewModel.swift; path = QTheMusic/UI/SongDetailScreen/SongsDetailViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2C5AECF281A677C00628972 /* ArtistDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ArtistDetailViewController.swift; path = QTheMusic/UI/ArtistDetailScreen/ArtistDetailViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2C880B328C8655000AC9459 /* SongAndAlbumUnlockingScreen.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SongAndAlbumUnlockingScreen.xib; path = QTheMusic/XIBs/SongAndAlbumUnloackingScreeen/SongAndAlbumUnlockingScreen.xib; sourceTree = SOURCE_ROOT; };
+		E2C880B528C8656000AC9459 /* SongAndAlbumUnlockingScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SongAndAlbumUnlockingScreen.swift; path = QTheMusic/XIBs/SongAndAlbumUnloackingScreeen/SongAndAlbumUnlockingScreen.swift; sourceTree = SOURCE_ROOT; };
+		E2CD6E2C280D406E00E05B94 /* SearchingScreenViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SearchingScreenViewModel.swift; path = QTheMusic/UI/Search/SearchScreen/SearchingScreen/SearchingScreenViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2CD6E2D280D406E00E05B94 /* SearchingScreenViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SearchingScreenViewController.swift; path = QTheMusic/UI/Search/SearchScreen/SearchingScreen/SearchingScreenViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2CD6E30280D407500E05B94 /* SearchTabViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SearchTabViewController.swift; path = QTheMusic/UI/Search/SearchScreen/SearchTab/SearchTabViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2CD6E31280D407500E05B94 /* SearchTabViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = SearchTabViewModel.swift; path = QTheMusic/UI/Search/SearchScreen/SearchTab/SearchTabViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2CD6E36280D412300E05B94 /* AlbumDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumDetailViewModel.swift; path = QTheMusic/UI/AlbumDetailScreen/AlbumDetailViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2CD6E38280D415A00E05B94 /* AlbumDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumDetailViewController.swift; path = QTheMusic/UI/AlbumDetailScreen/AlbumDetailViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2CFF01027FD5D9D00F16E88 /* SongAndArtistBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SongAndArtistBuilder.swift; path = QTheMusic/Model/Builders/SongAndArtistBuilder.swift; sourceTree = SOURCE_ROOT; };
+		E2CFF01527FD8F3600F16E88 /* SearchingSongTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SearchingSongTableViewCell.swift; path = QTheMusic/XIBs/SearchingSongCell/SearchingSongTableViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E2CFF01627FD8F3600F16E88 /* SearchingSongTableViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SearchingSongTableViewCell.xib; path = QTheMusic/XIBs/SearchingSongCell/SearchingSongTableViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E2CFF01927FD97C300F16E88 /* Language.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Language.swift; path = QTheMusic/Model/Language.swift; sourceTree = SOURCE_ROOT; };
+		E2D17B2B27F3158900ED94D6 /* InterestCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = InterestCollectionViewCell.swift; path = QTheMusic/XIBs/InterestCell/InterestCollectionViewCell.swift; sourceTree = SOURCE_ROOT; };
+		E2D17B2C27F3158900ED94D6 /* InterestCollectionViewCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = InterestCollectionViewCell.xib; path = QTheMusic/XIBs/InterestCell/InterestCollectionViewCell.xib; sourceTree = SOURCE_ROOT; };
+		E2D17B3427F32AB200ED94D6 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Category.swift; path = QTheMusic/Model/Category.swift; sourceTree = SOURCE_ROOT; };
+		E2DDE86C2804415F00AC1FAD /* SplashScreenViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashScreenViewController.swift; sourceTree = "<group>"; };
+		E2DDE86E2804417200AC1FAD /* SplashScreenViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashScreenViewModel.swift; sourceTree = "<group>"; };
+		E2DDE870280441C500AC1FAD /* SignInViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SignInViewController.swift; sourceTree = "<group>"; };
+		E2DDE871280441C500AC1FAD /* SignInViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SignInViewModel.swift; sourceTree = "<group>"; };
+		E2DDE8742804421A00AC1FAD /* ForgotPasswordViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewController.swift; sourceTree = "<group>"; };
+		E2DDE8752804421A00AC1FAD /* ForgetPasswordViewModel.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ForgetPasswordViewModel.swift; sourceTree = "<group>"; };
+		E2E0DFA427F57AC000287151 /* no-internet.json */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.json; path = "no-internet.json"; sourceTree = "<group>"; };
+		E2E3ABAD282B9AB30061568D /* ArtistDetails.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ArtistDetails.swift; path = QTheMusic/Model/ArtistDetails.swift; sourceTree = SOURCE_ROOT; };
+		E2E3ABAF282BA7C80061568D /* ArtistDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ArtistDetailViewModel.swift; path = QTheMusic/UI/ArtistDetailScreen/ArtistDetailViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2F754A92837855F00FF5D4C /* UnderDevelopmentViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = UnderDevelopmentViewController.swift; path = QTheMusic/UI/UnderDevelopment/UnderDevelopmentViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2F9B1E5280EBF3C00198B04 /* RecentlyPlayedView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = RecentlyPlayedView.xib; path = QtheMusic/XIBs/RecentlyPlayedView/RecentlyPlayedView.xib; sourceTree = SOURCE_ROOT; };
+		E2F9B1E8280EBF6400198B04 /* RecentlyPlayedView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RecentlyPlayedView.swift; path = QTheMusic/XIBs/RecentlyPlayedView/RecentlyPlayedView.swift; sourceTree = SOURCE_ROOT; };
+		E2F9B1EA280EC32A00198B04 /* RecentlyPlayViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = RecentlyPlayViewModel.swift; path = QTheMusic/XIBs/RecentlyPlayedView/RecentlyPlayViewModel.swift; sourceTree = SOURCE_ROOT; };
+		E2FC3FC42803F9BA0063E702 /* ProfileTabViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ProfileTabViewController.swift; path = QTheMusic/UI/ProfileScreen/ProfileTabViewController.swift; sourceTree = SOURCE_ROOT; };
+		E2FFEF5528993BB9000FC836 /* CustomTabbarViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = CustomTabbarViewModel.swift; path = QTheMusic/UI/UITabbarController/CustomTabbarViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F042749A29718D7D006403C8 /* BuyingHistoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BuyingHistoryViewController.swift; path = QTheMusic/UI/BuyingHistoryController/BuyingHistoryViewController.swift; sourceTree = SOURCE_ROOT; };
+		F042749C29718DBF006403C8 /* BuyingHistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BuyingHistoryViewModel.swift; path = QTheMusic/UI/BuyingHistoryController/BuyingHistoryViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F042749E29718DF5006403C8 /* DownloadingSongsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadingSongsViewModel.swift; path = QTheMusic/UI/DownloadingSongsController/DownloadingSongsViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F045C4332941C0D1004EAEE9 /* PlaylistViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlaylistViewController.swift; path = QTheMusic/UI/PlaylistController/PlaylistViewController.swift; sourceTree = SOURCE_ROOT; };
+		F045C4352941D407004EAEE9 /* GeneralSongViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GeneralSongViewController.swift; path = QtheMusic/UI/PlaylistController/PlaylistSongsController/GeneralSongViewController.swift; sourceTree = SOURCE_ROOT; };
+		F045C43B2941F00A004EAEE9 /* PurchasedSongsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PurchasedSongsViewController.swift; path = QTheMusic/UI/PurchasedSongsController/PurchasedSongsViewController.swift; sourceTree = SOURCE_ROOT; };
+		F045C43D2941F025004EAEE9 /* PurchasedAlbumViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PurchasedAlbumViewController.swift; path = QTheMusic/UI/PurchasedAlbumsController/PurchasedAlbumViewController.swift; sourceTree = SOURCE_ROOT; };
+		F045C43F2941F044004EAEE9 /* FollowingArtistViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FollowingArtistViewController.swift; path = QTheMusic/UI/FollowingArtistsController/FollowingArtistViewController.swift; sourceTree = SOURCE_ROOT; };
+		F045C4422941F430004EAEE9 /* FavoriteSongsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FavoriteSongsViewController.swift; path = QTheMusic/UI/FavoriteSongsController/FavoriteSongsViewController.swift; sourceTree = SOURCE_ROOT; };
+		F045C4442941F5C2004EAEE9 /* PurchasedSongViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PurchasedSongViewModel.swift; path = QTheMusic/UI/PurchasedSongsController/PurchasedSongViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F045C4462941F638004EAEE9 /* PurchasedAlbumViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PurchasedAlbumViewModel.swift; path = QTheMusic/UI/PurchasedAlbumsController/PurchasedAlbumViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F045C4482941F67A004EAEE9 /* FollowingArtistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FollowingArtistViewModel.swift; path = QTheMusic/UI/FollowingArtistsController/FollowingArtistViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F045C44A2941F6B4004EAEE9 /* FavoriteSongViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FavoriteSongViewModel.swift; path = QTheMusic/UI/FavoriteSongsController/FavoriteSongViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F045C44D2941F738004EAEE9 /* GeneralSongViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GeneralSongViewModel.swift; path = QTheMusic/UI/PlaylistController/PlaylistSongsController/GeneralSongViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F045C4502942104A004EAEE9 /* SonglistTableCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SonglistTableCell.swift; path = QTheMusic/XIBs/SonglistScreen/SonglistTableCell.swift; sourceTree = SOURCE_ROOT; };
+		F045C4522942110F004EAEE9 /* SonglistTableCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SonglistTableCell.xib; path = QTheMusic/XIBs/SonglistScreen/SonglistTableCell.xib; sourceTree = SOURCE_ROOT; };
+		F0600944297527C00037AB42 /* BuyingHistory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BuyingHistory.swift; path = QTheMusic/Model/BuyingHistory.swift; sourceTree = SOURCE_ROOT; };
+		F087857F294899F800E11055 /* FollowingArtistTableCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = FollowingArtistTableCell.xib; path = QTheMusic/XIBs/FollowingArtistCell/FollowingArtistTableCell.xib; sourceTree = SOURCE_ROOT; };
+		F087858129489BC700E11055 /* FollowingArtistTableCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = FollowingArtistTableCell.swift; path = QTheMusic/XIBs/FollowingArtistCell/FollowingArtistTableCell.swift; sourceTree = SOURCE_ROOT; };
+		F08785832948AD4700E11055 /* PurchasedAlbumcell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PurchasedAlbumcell.swift; path = QTheMusic/XIBs/PurchasedAlbumCell/PurchasedAlbumcell.swift; sourceTree = SOURCE_ROOT; };
+		F08785852948ADD300E11055 /* PurchasedAlbumcell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = PurchasedAlbumcell.xib; path = QTheMusic/XIBs/PurchasedAlbumCell/PurchasedAlbumcell.xib; sourceTree = SOURCE_ROOT; };
+		F08D504329703D8200C89749 /* ListeningSongTableCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ListeningSongTableCell.swift; path = QTheMusic/XIBs/ListeningSongTableCell/ListeningSongTableCell.swift; sourceTree = SOURCE_ROOT; };
+		F08D504529703ED300C89749 /* ListeningSongTableCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ListeningSongTableCell.xib; path = QTheMusic/XIBs/ListeningSongTableCell/ListeningSongTableCell.xib; sourceTree = SOURCE_ROOT; };
+		F0A06D4A29409651006D8958 /* PlaylistViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlaylistViewModel.swift; path = QtheMusic/UI/PlaylistController/PlaylistViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F0A06D4D2940A4F8006D8958 /* PlaylistTableCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = PlaylistTableCell.swift; path = QTheMusic/XIBs/PlaylistScreen/PlaylistTableCell.swift; sourceTree = SOURCE_ROOT; };
+		F0A06D4F2940A562006D8958 /* PlaylistTableCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = PlaylistTableCell.xib; path = QTheMusic/XIBs/PlaylistScreen/PlaylistTableCell.xib; sourceTree = SOURCE_ROOT; };
+		F0A06D522940ADCA006D8958 /* AddPlaylistView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = AddPlaylistView.xib; path = QTheMusic/XIBs/PlaylistScreen/AddPlaylist/AddPlaylistView.xib; sourceTree = SOURCE_ROOT; };
+		F0A06D542940ADF4006D8958 /* AddPlaylistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AddPlaylistView.swift; path = QTheMusic/XIBs/PlaylistScreen/AddPlaylist/AddPlaylistView.swift; sourceTree = SOURCE_ROOT; };
+		F0A1DD842971430C0038EA15 /* ListeningHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ListeningHistoryView.swift; path = QTheMusic/XIBs/ListeningHistoryView/ListeningHistoryView.swift; sourceTree = SOURCE_ROOT; };
+		F0A1DD862971432E0038EA15 /* ListeningHistoryviewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ListeningHistoryviewModel.swift; path = QTheMusic/XIBs/ListeningHistoryView/ListeningHistoryviewModel.swift; sourceTree = SOURCE_ROOT; };
+		F0A1DD882971467B0038EA15 /* ListeningHistoryView.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ListeningHistoryView.xib; path = QTheMusic/XIBs/ListeningHistoryView/ListeningHistoryView.xib; sourceTree = SOURCE_ROOT; };
+		F0A1DD8B297183B30038EA15 /* DownloadingSongsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadingSongsViewController.swift; path = QTheMusic/UI/DownloadingSongsController/DownloadingSongsViewController.swift; sourceTree = SOURCE_ROOT; };
+		F0A1DD8E2971843D0038EA15 /* DownloadingSongsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadingSongsCell.swift; path = QTheMusic/XIBs/DownloadingSongsCell/DownloadingSongsCell.swift; sourceTree = SOURCE_ROOT; };
+		F0A1DD90297184B20038EA15 /* DownloadingSongsCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = DownloadingSongsCell.xib; path = QTheMusic/XIBs/DownloadingSongsCell/DownloadingSongsCell.xib; sourceTree = SOURCE_ROOT; };
+		F0A5B5FA297FF88C0032DF38 /* BuyingAlbumCellViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BuyingAlbumCellViewModel.swift; path = QTheMusic/XIBs/BuyingAlbumCell/BuyingAlbumCellViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F0AFC8112972B71D00F11D20 /* BuyingSongCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BuyingSongCell.swift; path = QTheMusic/XIBs/BuyingSongCell/BuyingSongCell.swift; sourceTree = SOURCE_ROOT; };
+		F0AFC8132972B77100F11D20 /* BuyingAlbumCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BuyingAlbumCell.swift; path = QTheMusic/XIBs/BuyingAlbumCell/BuyingAlbumCell.swift; sourceTree = SOURCE_ROOT; };
+		F0AFC8152972B88700F11D20 /* BuyingSongCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = BuyingSongCell.xib; path = QTheMusic/XIBs/BuyingSongCell/BuyingSongCell.xib; sourceTree = SOURCE_ROOT; };
+		F0AFC8172972C04C00F11D20 /* BuyingAlbumCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = BuyingAlbumCell.xib; path = QTheMusic/XIBs/BuyingAlbumCell/BuyingAlbumCell.xib; sourceTree = SOURCE_ROOT; };
+		F0B43CDE296FD27C007E3534 /* ListeningHistoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ListeningHistoryViewController.swift; path = QTheMusic/UI/ListeningHistoryController/ListeningHistoryViewController.swift; sourceTree = SOURCE_ROOT; };
+		F0B43CE0296FD299007E3534 /* ListeningHistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ListeningHistoryViewModel.swift; path = QTheMusic/UI/ListeningHistoryController/ListeningHistoryViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F0B43CE3296FD390007E3534 /* DownloadedSongViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadedSongViewController.swift; path = QTheMusic/UI/DownloadedController/DownloadedSongViewController.swift; sourceTree = SOURCE_ROOT; };
+		F0B43CE5296FD3B1007E3534 /* DownloadedSongViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadedSongViewModel.swift; path = QTheMusic/UI/DownloadedController/DownloadedSongViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F0B6F986299E1A8B0057F791 /* DownloadingSongViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = DownloadingSongViewModel.swift; path = QTheMusic/XIBs/DownloadingSongsCell/DownloadingSongViewModel.swift; sourceTree = SOURCE_ROOT; };
+		F0BC466629704BDC00895EEE /* ListeningTitleCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ListeningTitleCollectionCell.swift; path = QTheMusic/XIBs/ListeningTitleCollectionCell/ListeningTitleCollectionCell.swift; sourceTree = SOURCE_ROOT; };
+		F0BC466829704C9D00895EEE /* ListeningTitleCollectionCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = ListeningTitleCollectionCell.xib; path = QTheMusic/XIBs/ListeningTitleCollectionCell/ListeningTitleCollectionCell.xib; sourceTree = SOURCE_ROOT; };
+		F0BF7E19297A6906000A016B /* AlbumSongCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AlbumSongCell.swift; path = QTheMusic/XIBs/AlbumSongCell/AlbumSongCell.swift; sourceTree = SOURCE_ROOT; };
+		F0BF7E1B297A69C5000A016B /* AlbumSongCell.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = AlbumSongCell.xib; path = QTheMusic/XIBs/AlbumSongCell/AlbumSongCell.xib; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BCCFE5C62569535A00FC46EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				04AC2AE929BDBD4000FD384F /* StoreKit.framework in Frameworks */,
+				87A6DEC8CABE778D608A6063 /* Pods_QtheMusic.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0414538625AF25F500A97DD2 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				0414539225AF27E900A97DD2 /* Utils.swift */,
+				E21BD58127E369E700863183 /* PasswordTextField.swift */,
+				E2BD7DAF27E9DDE30026C77C /* AttachmentHandler.swift */,
+				0414539525AF281B00A97DD2 /* KeyChainUtils.swift */,
+				0414539825AF285800A97DD2 /* UserDefaultUtils.swift */,
+				0414539B25AF287C00A97DD2 /* CommonKeys.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		0414538725AF267C00A97DD2 /* Extentions */ = {
+			isa = PBXGroup;
+			children = (
+				0414538825AF26E000A97DD2 /* Extentions.swift */,
+				0414538C25AF273F00A97DD2 /* NotificationExtension.swift */,
+			);
+			path = Extentions;
+			sourceTree = "<group>";
+		};
+		04C7BC2C299E0C4300138042 /* InAppPurchaseHandler */ = {
+			isa = PBXGroup;
+			children = (
+				04C7BC2D299E0C7900138042 /* InAppPurchaseHandler.swift */,
+			);
+			path = InAppPurchaseHandler;
+			sourceTree = "<group>";
+		};
+		04D261C22A0BA4DB0049ABF1 /* AppStoreModel */ = {
+			isa = PBXGroup;
+			children = (
+				04D261C32A0BA4EC0049ABF1 /* AppStoreResponse.swift */,
+			);
+			path = AppStoreModel;
+			sourceTree = "<group>";
+		};
+		B3283A4829E72EA300B32236 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				04AC2AE829BDBD4000FD384F /* StoreKit.framework */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		B3283A4929E7353100B32236 /* SubscriptionPlanController */ = {
+			isa = PBXGroup;
+			children = (
+				B3283A4C29E735D600B32236 /* SubscriptionPlanViewController.swift */,
+				B3283A4E29E735F600B32236 /* SubscriptionPlanViewModel.swift */,
+			);
+			path = SubscriptionPlanController;
+			sourceTree = "<group>";
+		};
+		B3283A5029E73E9000B32236 /* SubscriptionPlanCell */ = {
+			isa = PBXGroup;
+			children = (
+				B3283A5129E73EC000B32236 /* SubsciptionPlanCell.swift */,
+				B3283A5229E73EC000B32236 /* SubsciptionPlanCell.xib */,
+			);
+			path = SubscriptionPlanCell;
+			sourceTree = "<group>";
+		};
+		B3283A6929E941B700B32236 /* PaymentSuccessView */ = {
+			isa = PBXGroup;
+			children = (
+				B3283A6A29E941D600B32236 /* PaymentSuccessView.xib */,
+				B3283A6C29E941F500B32236 /* PaymentSuccessView.swift */,
+			);
+			path = PaymentSuccessView;
+			sourceTree = "<group>";
+		};
+		B358CFB229EC0FB40044FE5F /* PaymentFailedView */ = {
+			isa = PBXGroup;
+			children = (
+				B358CFB329EC0FD20044FE5F /* PaymentFailedView.xib */,
+				B358CFB529EC0FF00044FE5F /* PaymentFailedView.swift */,
+			);
+			path = PaymentFailedView;
+			sourceTree = "<group>";
+		};
+		BC163C96283E526000C9C833 /* ServerSettingVC */ = {
+			isa = PBXGroup;
+			children = (
+				BCCFE5D02569535A00FC46EB /* ServerSettingViewController.swift */,
+			);
+			path = ServerSettingVC;
+			sourceTree = "<group>";
+		};
+		BC20E07728350CD900A1CA3B /* TermsAndPrivacyPolicyScreen */ = {
+			isa = PBXGroup;
+			children = (
+				BC20E07828350DFD00A1CA3B /* TermsAndPrivacyPolicyViewController.swift */,
+				BC20E07A2835136900A1CA3B /* TermsAndPrivacyViewModel.swift */,
+			);
+			path = TermsAndPrivacyPolicyScreen;
+			sourceTree = "<group>";
+		};
+		BC352B07282A8170009C69D5 /* ProfileSettingScreen */ = {
+			isa = PBXGroup;
+			children = (
+				BC4DA80E282E337000411BA5 /* ProfileSettingViewController.swift */,
+				BC20E07C283515B000A1CA3B /* ProfileSettingViewModel.swift */,
+			);
+			path = ProfileSettingScreen;
+			sourceTree = "<group>";
+		};
+		BC4DA810282E65F600411BA5 /* PhoneNumberView */ = {
+			isa = PBXGroup;
+			children = (
+				BC4DA811282E662F00411BA5 /* PhoneNumberView.swift */,
+				BC4DA813282E664600411BA5 /* PhoneNumberView.xib */,
+			);
+			path = PhoneNumberView;
+			sourceTree = "<group>";
+		};
+		BC60D84F283220C800EFBA31 /* ChangeUserNameView */ = {
+			isa = PBXGroup;
+			children = (
+				BC60D850283220E900EFBA31 /* ChangeUserNameView.xib */,
+				BC60D852283220FA00EFBA31 /* ChangeUserNameView.swift */,
+			);
+			path = ChangeUserNameView;
+			sourceTree = "<group>";
+		};
+		BC722E9D256D164200961D44 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				E2BF082028D0A6E30041B8A0 /* DownloadManager */,
+				E2706F7428659712003C803C /* AudioPlayer */,
+				E23ACBF127D748A700B27420 /* LocalRepository */,
+				BC722E9E256D164200961D44 /* RemoteRepository */,
+				BC722EA8256D164200961D44 /* DataManager */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		BC722E9E256D164200961D44 /* RemoteRepository */ = {
+			isa = PBXGroup;
+			children = (
+				BCA13D4127B3ECEC00BD2B3D /* NetworkViewModel */,
+				BC722EA1256D164200961D44 /* ServerRepository */,
+			);
+			path = RemoteRepository;
+			sourceTree = "<group>";
+		};
+		BC722EA1256D164200961D44 /* ServerRepository */ = {
+			isa = PBXGroup;
+			children = (
+				BC722EA2256D164200961D44 /* Constants.swift */,
+				BC722EA3256D164200961D44 /* URLModifier.swift */,
+				BC722EA4256D164200961D44 /* ApiError.swift */,
+				BC722EA5256D164200961D44 /* ApiClient.swift */,
+				BC722EA6256D164200961D44 /* BaseApiClient.swift */,
+				BC722EA7256D164200961D44 /* ApiRouter.swift */,
+			);
+			path = ServerRepository;
+			sourceTree = "<group>";
+		};
+		BC722EA8256D164200961D44 /* DataManager */ = {
+			isa = PBXGroup;
+			children = (
+				BC722EA9256D164200961D44 /* DataManager.swift */,
+				BC722EAA256D164200961D44 /* DataManagerProtocol.swift */,
+			);
+			path = DataManager;
+			sourceTree = "<group>";
+		};
+		BC722EB5256D1D2000961D44 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				04D261C22A0BA4DB0049ABF1 /* AppStoreModel */,
+				BC651A9228195B430033306F /* Artist.swift */,
+				BC651A9028195B370033306F /* Album.swift */,
+				BC651A8E28195B2E0033306F /* Song.swift */,
+				E229ACFD27D9CBE3000D9234 /* Builders */,
+				BCA13D4627B3EF8B00BD2B3D /* ResponseMain.swift */,
+				BCA13D4827B3EFEB00BD2B3D /* Response.swift */,
+				BCA13D4A27B3F01F00BD2B3D /* MyDataClass.swift */,
+				BCA13D4C27B3F0BD00BD2B3D /* Meta.swift */,
+				BCA13D4E27B3F0F700BD2B3D /* Authorization.swift */,
+				E228128E27DF35FC00BFC94E /* Address.swift */,
+				E228129027DF360B00BFC94E /* Notifications.swift */,
+				E228129227DF361B00BFC94E /* Subscription.swift */,
+				E2D17B3427F32AB200ED94D6 /* Category.swift */,
+				E2CFF01927FD97C300F16E88 /* Language.swift */,
+				E26358442806A90F00F720A0 /* RecentlyPlayedMenu.swift */,
+				E2E3ABAD282B9AB30061568D /* ArtistDetails.swift */,
+				E27DB63C282D329300D0753A /* PreOrderData.swift */,
+				E2A8953328C775990008E08E /* Playlist.swift */,
+				F0600944297527C00037AB42 /* BuyingHistory.swift */,
+				021B902A29879EF7009CA430 /* RecentPlayed.swift */,
+				02EFD111298260DA00365DD2 /* ListeningHistory.swift */,
+				B3C3E31529FBCFA00043CABA /* SubscribeToPlan.swift */,
+				B3ABFDB32A1DE1C500BB4B28 /* PreOrderModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		BC769825256E4E3E00DB6C35 /* ProjectConstants */ = {
+			isa = PBXGroup;
+			children = (
+				BCA13D2B27B3B5BF00BD2B3D /* Color.xcassets */,
+				BCC82284256BA8E100E0D1BD /* ProjectConstants.swift */,
+				0414539E25AF28B200A97DD2 /* ColorConstrants.swift */,
+				041453A125AF28D500A97DD2 /* FontConstants.swift */,
+				041453A425AF290400A97DD2 /* SegueConstant.swift */,
+				041453A725AF293E00A97DD2 /* StringConstant.swift */,
+				041453AA25AF2A3200A97DD2 /* ImageConstant.swift */,
+				BCA13D5027B3FE4600BD2B3D /* Localize.strings */,
+				E228128A27DF261900BFC94E /* UINibConstant.swift */,
+				E27657DA27E078FF000E025C /* Enums.swift */,
+				E28CB07727FAAB4F00FAD6E8 /* StoryBoardConstant.swift */,
+			);
+			path = ProjectConstants;
+			sourceTree = "<group>";
+		};
+		BC769827256E4E5800DB6C35 /* ProjectSchemesConfig */ = {
+			isa = PBXGroup;
+			children = (
+				BCC82282256B9E9E00E0D1BD /* Configuration.swift */,
+			);
+			path = ProjectSchemesConfig;
+			sourceTree = "<group>";
+		};
+		BC769829256E4E7500DB6C35 /* Helper Class */ = {
+			isa = PBXGroup;
+			children = (
+				BC70BFB4256BEA7300444FA7 /* Helper.swift */,
+				0414538F25AF277700A97DD2 /* CheckBox.swift */,
+				BCA13D2F27B3D1EB00BD2B3D /* Validation.swift */,
+				BCA13D3127B3D22500BD2B3D /* TextFieldWithImage.swift */,
+				BCA13D3327B3D28400BD2B3D /* LandScapeManager.swift */,
+			);
+			path = "Helper Class";
+			sourceTree = "<group>";
+		};
+		BC88DC38281BA26A0011B9DC /* ProfileListCell */ = {
+			isa = PBXGroup;
+			children = (
+				BC88DC39281BA2950011B9DC /* ProfileListTableViewCell.swift */,
+				BC88DC3A281BA2950011B9DC /* ProfileListTableViewCell.xib */,
+			);
+			path = ProfileListCell;
+			sourceTree = "<group>";
+		};
+		BC8E35B32833948900F59386 /* ChangeAddressView */ = {
+			isa = PBXGroup;
+			children = (
+				BC8E35B4283394AB00F59386 /* ChangeAddressView.xib */,
+				BC8E35B6283394C200F59386 /* ChangeAddressView.swift */,
+			);
+			path = ChangeAddressView;
+			sourceTree = "<group>";
+		};
+		BC9F3B19282E32020008DDAF /* ProfileUpdateScreen */ = {
+			isa = PBXGroup;
+			children = (
+				BC9F3B1A282E322A0008DDAF /* ProfileUpdateViewController.swift */,
+				BC8E35B12833929900F59386 /* ProfileUpdateViewModel.swift */,
+			);
+			path = ProfileUpdateScreen;
+			sourceTree = "<group>";
+		};
+		BCA13D3527B3D32D00BD2B3D /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				BCA13D3627B3D33F00BD2B3D /* Box.swift */,
+				BCA13D4427B3EE7100BD2B3D /* BaseViewModel.swift */,
+				E228128827DF259E00BFC94E /* BaseViewController.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		BCA13D3827B3D44100BD2B3D /* Generic View */ = {
+			isa = PBXGroup;
+			children = (
+				BCA13D3A27B3D48600BD2B3D /* Activity Indicator */,
+			);
+			path = "Generic View";
+			sourceTree = "<group>";
+		};
+		BCA13D3A27B3D48600BD2B3D /* Activity Indicator */ = {
+			isa = PBXGroup;
+			children = (
+				BCA13D3C27B3D49900BD2B3D /* ActivityIndicatorView.swift */,
+				BCA13D3B27B3D49800BD2B3D /* ActivityIndicatorView.xib */,
+			);
+			path = "Activity Indicator";
+			sourceTree = "<group>";
+		};
+		BCA13D4127B3ECEC00BD2B3D /* NetworkViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				BCA13D4227B3ED9300BD2B3D /* AuthViewModel.swift */,
+				E21D31CE27F4284E0019757C /* SongAndArtistViewModel.swift */,
+				E21D31D027F47BDF0019757C /* ProfileViewModel.swift */,
+				04D261C52A0BABF10049ABF1 /* AppStoreViewModel.swift */,
+			);
+			path = NetworkViewModel;
+			sourceTree = "<group>";
+		};
+		BCCC2B22280E79C9005573D9 /* RecommendedForYouView */ = {
+			isa = PBXGroup;
+			children = (
+				BCCC2B32280E81A2005573D9 /* RecommendedForYouView.swift */,
+				BCCC2B31280E81A2005573D9 /* RecommendedForYouView.xib */,
+				BC651AA6281A8A2E0033306F /* RecommendedForYouViewModel.swift */,
+			);
+			path = RecommendedForYouView;
+			sourceTree = "<group>";
+		};
+		BCCC2B23280E79EE005573D9 /* YourMoodView */ = {
+			isa = PBXGroup;
+			children = (
+				BCCC2B2B280E7AFA005573D9 /* TrendingSongsView.xib */,
+				BCCC2B2D280E7E02005573D9 /* YourMoodView.swift */,
+				BCCC2B2E280E7E02005573D9 /* YourMoodView.xib */,
+				BC651A94281A53890033306F /* CategoriesCollectionViewCell.swift */,
+				BC651A95281A53890033306F /* CategoriesCollectionViewCell.xib */,
+				BCDD882B283631A200595E2F /* YourMoodViewModel.swift */,
+			);
+			path = YourMoodView;
+			sourceTree = "<group>";
+		};
+		BCCC2B28280E7A6A005573D9 /* TrendingSongsView */ = {
+			isa = PBXGroup;
+			children = (
+				BCCC2B29280E7AEA005573D9 /* TrendingSongsView.swift */,
+				BC651AA4281A6A980033306F /* TrendingsSongViewModel.swift */,
+			);
+			path = TrendingSongsView;
+			sourceTree = "<group>";
+		};
+		BCCFE5C02569535A00FC46EB = {
+			isa = PBXGroup;
+			children = (
+				049084C025ADCB7500FE8956 /* README.md */,
+				BCCFE5CB2569535A00FC46EB /* QtheMusic */,
+				BCCFE5CA2569535A00FC46EB /* Products */,
+				ED7C66FC0BE88ACFE07237E6 /* Pods */,
+				E5ECF01BFCC668B74F3035EE /* Frameworks */,
+				B3283A4829E72EA300B32236 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		BCCFE5CA2569535A00FC46EB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BCCFE5C92569535A00FC46EB /* QtheMusic.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BCCFE5CB2569535A00FC46EB /* QtheMusic */ = {
+			isa = PBXGroup;
+			children = (
+				04C7BC2C299E0C4300138042 /* InAppPurchaseHandler */,
+				E2E0DFA327F57AAB00287151 /* LottieAnimations */,
+				E27951E727D9E7B2003C788B /* UI */,
+				E20A457F27E85585007721BE /* XIBs */,
+				E229ACFA27D9C50E000D9234 /* QtheMusic.entitlements */,
+				E229AD0127D9DFD5000D9234 /* Fonts */,
+				BCA13D3827B3D44100BD2B3D /* Generic View */,
+				BCA13D3527B3D32D00BD2B3D /* Base */,
+				0414538725AF267C00A97DD2 /* Extentions */,
+				0414538625AF25F500A97DD2 /* Utils */,
+				BC722E9D256D164200961D44 /* Data */,
+				E23ACBE427D745EC00B27420 /* Firebase */,
+				BC722EB5256D1D2000961D44 /* Model */,
+				E2D17B2727F2CF7400ED94D6 /* AppDelegate */,
+				BCCFE5D52569535E00FC46EB /* Assets.xcassets */,
+				E229ACFE27D9D694000D9234 /* StoryBoard */,
+				BCCFE5D72569535E00FC46EB /* LaunchScreen.storyboard */,
+				BCCFE5DA2569535E00FC46EB /* Info.plist */,
+				BC769827256E4E5800DB6C35 /* ProjectSchemesConfig */,
+				BC769825256E4E3E00DB6C35 /* ProjectConstants */,
+				BC769829256E4E7500DB6C35 /* Helper Class */,
+			);
+			path = QtheMusic;
+			sourceTree = "<group>";
+		};
+		BCEF1D8D27FC56C800EF1F3D /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				BCEF1D8E27FC56EE00EF1F3D /* Home Screen */,
+			);
+			path = Main;
+			sourceTree = "<group>";
+		};
+		BCEF1D8E27FC56EE00EF1F3D /* Home Screen */ = {
+			isa = PBXGroup;
+			children = (
+				BCEF1D8F27FC570E00EF1F3D /* HomeScreenViewController.swift */,
+			);
+			path = "Home Screen";
+			sourceTree = "<group>";
+		};
+		E206025928053CA600459133 /* SongsCell */ = {
+			isa = PBXGroup;
+			children = (
+				E206025A28053CE200459133 /* SongsTableViewCell.swift */,
+				E206025B28053CE200459133 /* SongsTableViewCell.xib */,
+				BC651AA8281A8F670033306F /* SongsCollectionViewCell.swift */,
+				BC651AA9281A8F670033306F /* SongsCollectionViewCell.xib */,
+			);
+			path = SongsCell;
+			sourceTree = "<group>";
+		};
+		E2060263280549A400459133 /* AlbumCell */ = {
+			isa = PBXGroup;
+			children = (
+				E2060264280549C600459133 /* AlbumCollectionViewCell.swift */,
+				E2060265280549C600459133 /* AlbumCollectionViewCell.xib */,
+			);
+			path = AlbumCell;
+			sourceTree = "<group>";
+		};
+		E2060268280579FD00459133 /* ArtistCell */ = {
+			isa = PBXGroup;
+			children = (
+				E206026928057A1700459133 /* ArtistCollectionViewCell.swift */,
+				E206026A28057A1700459133 /* ArtistCollectionViewCell.xib */,
+			);
+			path = ArtistCell;
+			sourceTree = "<group>";
+		};
+		E20A457F27E85585007721BE /* XIBs */ = {
+			isa = PBXGroup;
+			children = (
+				B358CFB229EC0FB40044FE5F /* PaymentFailedView */,
+				B3283A6929E941B700B32236 /* PaymentSuccessView */,
+				B3283A5029E73E9000B32236 /* SubscriptionPlanCell */,
+				F0BF7E18297A68E7000A016B /* AlbumSongCell */,
+				F0AFC8102972B6F000F11D20 /* BuyingAlbumCell */,
+				F0AFC80F2972B6D700F11D20 /* BuyingSongCell */,
+				F0A1DD8D297184140038EA15 /* DownloadingSongsCell */,
+				F0A1DD83297142D50038EA15 /* ListeningHistoryView */,
+				F0BC466529704BB300895EEE /* ListeningTitleCollectionCell */,
+				F08D504229703D3300C89749 /* ListeningSongTableCell */,
+				F00616822942FE5D0084B3B3 /* FollowingArtistCell */,
+				F00616802942FE2B0084B3B3 /* PurchasedAlbumCell */,
+				F045C44F29420FFB004EAEE9 /* SonglistScreen */,
+				F0A06D4C29409751006D8958 /* PlaylistScreen */,
+				E281FDAD28CF2B1E00191C8E /* DownloadScreen */,
+				E2C880B228C8652300AC9459 /* SongAndAlbumUnloackingScreeen */,
+				E2A8953528C783550008E08E /* AllPlaylist */,
+				BC8E35B32833948900F59386 /* ChangeAddressView */,
+				BC60D84F283220C800EFBA31 /* ChangeUserNameView */,
+				BC4DA810282E65F600411BA5 /* PhoneNumberView */,
+				BC88DC38281BA26A0011B9DC /* ProfileListCell */,
+				E28062FE282E750600A9C834 /* PreOrderSongs */,
+				E28C35152817C47E00322508 /* CategoryCell */,
+				E2F9B1E7280EBF4B00198B04 /* RecentlyPlayedView */,
+				E2060268280579FD00459133 /* ArtistCell */,
+				E2060263280549A400459133 /* AlbumCell */,
+				E206025928053CA600459133 /* SongsCell */,
+				E2CFF01227FD8EDD00F16E88 /* SearchingSongCell */,
+				E2D17B2827F3152300ED94D6 /* InterestCell */,
+				E20A458A27E87E6B007721BE /* CalendarView */,
+				E20A458527E86663007721BE /* WhyWeAreAsking */,
+				E20A458227E855CE007721BE /* SelectGender */,
+				BCCC2B22280E79C9005573D9 /* RecommendedForYouView */,
+				BCCC2B23280E79EE005573D9 /* YourMoodView */,
+				BCCC2B28280E7A6A005573D9 /* TrendingSongsView */,
+			);
+			path = XIBs;
+			sourceTree = "<group>";
+		};
+		E20A458227E855CE007721BE /* SelectGender */ = {
+			isa = PBXGroup;
+			children = (
+				E20A458027E855C8007721BE /* SelectGender.xib */,
+				E20A458327E855E2007721BE /* SelectGender.swift */,
+			);
+			path = SelectGender;
+			sourceTree = "<group>";
+		};
+		E20A458527E86663007721BE /* WhyWeAreAsking */ = {
+			isa = PBXGroup;
+			children = (
+				E20A458627E86688007721BE /* WhyWeAreAsking.xib */,
+				E20A458827E86697007721BE /* WhyWeAreAsking.swift */,
+			);
+			path = WhyWeAreAsking;
+			sourceTree = "<group>";
+		};
+		E20A458A27E87E6B007721BE /* CalendarView */ = {
+			isa = PBXGroup;
+			children = (
+				E20A458B27E87E6B007721BE /* CalendarView.xib */,
+				E20A458C27E87E6B007721BE /* CalendarView.swift */,
+			);
+			path = CalendarView;
+			sourceTree = "<group>";
+		};
+		E21E5A5028911B7800802286 /* UITabbarController */ = {
+			isa = PBXGroup;
+			children = (
+				E21E5A5128911BA800802286 /* CustomTabbarController.swift */,
+				E2FFEF5528993BB9000FC836 /* CustomTabbarViewModel.swift */,
+			);
+			path = UITabbarController;
+			sourceTree = "<group>";
+		};
+		E21E5A5328911D1500802286 /* MiniPlayerController */ = {
+			isa = PBXGroup;
+			children = (
+				E21E5A5428911D4000802286 /* MiniPlayerViewController.swift */,
+				E2AF20D7289A85BE0060D696 /* MiniPlayerViewModel.swift */,
+			);
+			path = MiniPlayerController;
+			sourceTree = "<group>";
+		};
+		E228128227DF1E2E00BFC94E /* OTPScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE613627FC082E009C01BB /* OtpVerificationViewController.swift */,
+				E2AE613527FC082E009C01BB /* OtpVerificationViewModel.swift */,
+			);
+			path = OTPScreen;
+			sourceTree = "<group>";
+		};
+		E228128527DF24DA00BFC94E /* SplashScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2DDE86C2804415F00AC1FAD /* SplashScreenViewController.swift */,
+				E2DDE86E2804417200AC1FAD /* SplashScreenViewModel.swift */,
+			);
+			path = SplashScreen;
+			sourceTree = "<group>";
+		};
+		E229ACFD27D9CBE3000D9234 /* Builders */ = {
+			isa = PBXGroup;
+			children = (
+				E228128C27DF2FD400BFC94E /* AuthorizationBuilder.swift */,
+				E2CFF01027FD5D9D00F16E88 /* SongAndArtistBuilder.swift */,
+			);
+			path = Builders;
+			sourceTree = "<group>";
+		};
+		E229ACFE27D9D694000D9234 /* StoryBoard */ = {
+			isa = PBXGroup;
+			children = (
+				BCCFE5D22569535A00FC46EB /* Main.storyboard */,
+				E229ACFF27D9D6A9000D9234 /* Auth.storyboard */,
+			);
+			path = StoryBoard;
+			sourceTree = "<group>";
+		};
+		E229AD0127D9DFD5000D9234 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				BC651A99281A59910033306F /* Manrope-ExtraBold.ttf */,
+				BC651A9C281A59910033306F /* Manrope-ExtraLight.ttf */,
+				BC651A9B281A59910033306F /* Manrope-Light.ttf */,
+				BC651A9A281A59910033306F /* Manrope-Medium.ttf */,
+				BC651A98281A59900033306F /* Manrope-Regular.ttf */,
+				BC651A9D281A59920033306F /* Manrope-SemiBold.ttf */,
+				E21D31D527F47F510019757C /* Manrope-Bold.ttf */,
+				E21D31D227F47DCE0019757C /* Manrope.ttf */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		E22C719127E4665700D94181 /* ProfileSignUpScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE613027FC081A009C01BB /* ProfileSignUpViewController.swift */,
+			);
+			path = ProfileSignUpScreen;
+			sourceTree = "<group>";
+		};
+		E23ACBE427D745EC00B27420 /* Firebase */ = {
+			isa = PBXGroup;
+			children = (
+				E23ACBE527D745EC00B27420 /* Staging */,
+				E23ACBE727D745EC00B27420 /* Development */,
+				E23ACBE927D745ED00B27420 /* Acceptance */,
+				E23ACBEB27D745ED00B27420 /* Production */,
+			);
+			path = Firebase;
+			sourceTree = "<group>";
+		};
+		E23ACBE527D745EC00B27420 /* Staging */ = {
+			isa = PBXGroup;
+			children = (
+				E22E181C27D7712400A8F28A /* GoogleService-Info.plist */,
+			);
+			path = Staging;
+			sourceTree = "<group>";
+		};
+		E23ACBE727D745EC00B27420 /* Development */ = {
+			isa = PBXGroup;
+			children = (
+				E22E181E27D7713D00A8F28A /* GoogleService-Info.plist */,
+			);
+			path = Development;
+			sourceTree = "<group>";
+		};
+		E23ACBE927D745ED00B27420 /* Acceptance */ = {
+			isa = PBXGroup;
+			children = (
+				E22E182027D7716B00A8F28A /* GoogleService-Info.plist */,
+			);
+			path = Acceptance;
+			sourceTree = "<group>";
+		};
+		E23ACBEB27D745ED00B27420 /* Production */ = {
+			isa = PBXGroup;
+			children = (
+				E22E182227D7718400A8F28A /* GoogleService-Info.plist */,
+			);
+			path = Production;
+			sourceTree = "<group>";
+		};
+		E23ACBF127D748A700B27420 /* LocalRepository */ = {
+			isa = PBXGroup;
+			children = (
+				E23ACBF227D748A700B27420 /* RealmManager.swift */,
+				E23ACBF327D748A700B27420 /* RealmHelper.swift */,
+			);
+			path = LocalRepository;
+			sourceTree = "<group>";
+		};
+		E2706F7428659712003C803C /* AudioPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				E2706F7528659712003C803C /* AudioPlayer.swift */,
+			);
+			path = AudioPlayer;
+			sourceTree = "<group>";
+		};
+		E2765EF828730B740063851C /* LyricsScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2765EF928730BAD0063851C /* LyricsViewController.swift */,
+				E2765EFB28730BBF0063851C /* LyricsViewModel.swift */,
+			);
+			path = LyricsScreen;
+			sourceTree = "<group>";
+		};
+		E2773B5C27DB126300A7ED69 /* ForgotPassword */ = {
+			isa = PBXGroup;
+			children = (
+				E2DDE8742804421A00AC1FAD /* ForgotPasswordViewController.swift */,
+				E2DDE8752804421A00AC1FAD /* ForgetPasswordViewModel.swift */,
+			);
+			path = ForgotPassword;
+			sourceTree = "<group>";
+		};
+		E2773B5F27DB31D100A7ED69 /* SignUpScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE613F27FC084F009C01BB /* SignUpViewController.swift */,
+				E2AE613E27FC084F009C01BB /* SignUpViewModel.swift */,
+			);
+			path = SignUpScreen;
+			sourceTree = "<group>";
+		};
+		E27951E727D9E7B2003C788B /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				B3283A4929E7353100B32236 /* SubscriptionPlanController */,
+				F042749929718D4E006403C8 /* BuyingHistoryController */,
+				F0A1DD8A2971836C0038EA15 /* DownloadingSongsController */,
+				F045C4322941C083004EAEE9 /* PlaylistController */,
+				F045C4412941F3FA004EAEE9 /* FavoriteSongsController */,
+				F045C4392941EF9C004EAEE9 /* PurchasedAlbumsController */,
+				F045C4382941EF84004EAEE9 /* PurchasedSongsController */,
+				F045C43A2941EFBA004EAEE9 /* FollowingArtistsController */,
+				F0B43CDD296FD206007E3534 /* ListeningHistoryController */,
+				F0B43CE2296FD361007E3534 /* DownloadedController */,
+				E2A8952E28C76B7C0008E08E /* PlayScreenOverLAy */,
+				E21E5A5328911D1500802286 /* MiniPlayerController */,
+				E21E5A5028911B7800802286 /* UITabbarController */,
+				E2765EF828730B740063851C /* LyricsScreen */,
+				BC163C96283E526000C9C833 /* ServerSettingVC */,
+				BCEF1D8D27FC56C800EF1F3D /* Main */,
+				E28C351A2817E36200322508 /* CategoryTab */,
+				E2F754A82837854800FF5D4C /* UnderDevelopment */,
+				E2806303282E7B1B00A9C834 /* PreOrderSong */,
+				E28062F9282E315F00A9C834 /* AllAlbums */,
+				E2C5AECE281A675A00628972 /* ArtistDetailScreen */,
+				E2C5AEC9281A670900628972 /* SongDetailScreen */,
+				E2CD6E34280D409100E05B94 /* AlbumDetailScreen */,
+				E2AE616E27FC443B009C01BB /* Search */,
+				E2FC3FC32803F98D0063E702 /* ProfileScreen */,
+				E28CB07927FAF6A500FAD6E8 /* Authentication */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		E27951E827D9E7B8003C788B /* SignInScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2DDE870280441C500AC1FAD /* SignInViewController.swift */,
+				E2DDE871280441C500AC1FAD /* SignInViewModel.swift */,
+			);
+			path = SignInScreen;
+			sourceTree = "<group>";
+		};
+		E28062F9282E315F00A9C834 /* AllAlbums */ = {
+			isa = PBXGroup;
+			children = (
+				E28062FC282E31A000A9C834 /* AllAlbumsViewController.swift */,
+				E28062FA282E317E00A9C834 /* AllAlbumsViewModel.swift */,
+			);
+			path = AllAlbums;
+			sourceTree = "<group>";
+		};
+		E28062FE282E750600A9C834 /* PreOrderSongs */ = {
+			isa = PBXGroup;
+			children = (
+				E28062FF282E752500A9C834 /* PreOrderSongsTableViewCell.swift */,
+				E2806300282E752500A9C834 /* PreOrderSongsTableViewCell.xib */,
+			);
+			path = PreOrderSongs;
+			sourceTree = "<group>";
+		};
+		E2806303282E7B1B00A9C834 /* PreOrderSong */ = {
+			isa = PBXGroup;
+			children = (
+				E2806308282E7B7A00A9C834 /* PreOrderSongViewController.swift */,
+				E2806309282E7B7A00A9C834 /* PreOrderSongViewModel.swift */,
+			);
+			path = PreOrderSong;
+			sourceTree = "<group>";
+		};
+		E281FDAD28CF2B1E00191C8E /* DownloadScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E281FDB028CF2B6C00191C8E /* DownloadScreen.swift */,
+				E281FDAE28CF2B5900191C8E /* DownloadScreen.xib */,
+			);
+			path = DownloadScreen;
+			sourceTree = "<group>";
+		};
+		E28C35152817C47E00322508 /* CategoryCell */ = {
+			isa = PBXGroup;
+			children = (
+				E28C35162817C4BE00322508 /* CategoryCollectionViewCell.swift */,
+				E28C35172817C4BE00322508 /* CategoryCollectionViewCell.xib */,
+			);
+			path = CategoryCell;
+			sourceTree = "<group>";
+		};
+		E28C351A2817E36200322508 /* CategoryTab */ = {
+			isa = PBXGroup;
+			children = (
+				E29C6CAF28194A2E00E9AB7F /* CategoryTabVC */,
+				E29C6CAA281946DD00E9AB7F /* CategoryDetailScreen */,
+			);
+			path = CategoryTab;
+			sourceTree = "<group>";
+		};
+		E28CB07927FAF6A500FAD6E8 /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				E2C27CE427F6BC8B00F27225 /* NoInternetScreen */,
+				E2D17B2F27F319B200ED94D6 /* InterestSelectionScreen */,
+				E2A1852527F1B958001129DC /* SocialSignInAndSignUp */,
+				E22C719127E4665700D94181 /* ProfileSignUpScreen */,
+				E228128527DF24DA00BFC94E /* SplashScreen */,
+				E228128227DF1E2E00BFC94E /* OTPScreen */,
+				E29F4EE927DB5EB200F46A42 /* ResetPasswordScreen */,
+				E2773B5F27DB31D100A7ED69 /* SignUpScreen */,
+				E2773B5C27DB126300A7ED69 /* ForgotPassword */,
+				E27951E827D9E7B8003C788B /* SignInScreen */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		E29C6CAA281946DD00E9AB7F /* CategoryDetailScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E29C6CAB2819470F00E9AB7F /* CategoryDetailViewController.swift */,
+				E29C6CAD2819471900E9AB7F /* CategoryDetailViewModel.swift */,
+			);
+			path = CategoryDetailScreen;
+			sourceTree = "<group>";
+		};
+		E29C6CAF28194A2E00E9AB7F /* CategoryTabVC */ = {
+			isa = PBXGroup;
+			children = (
+				E28C351B2817E38E00322508 /* CategoryViewController.swift */,
+				E28C351D2817E39B00322508 /* CategoryViewModel.swift */,
+			);
+			path = CategoryTabVC;
+			sourceTree = "<group>";
+		};
+		E29F4EE927DB5EB200F46A42 /* ResetPasswordScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE613A27FC083E009C01BB /* ResetPasswordViewController.swift */,
+				E2AE613927FC083D009C01BB /* ResetPasswordViewModel.swift */,
+			);
+			path = ResetPasswordScreen;
+			sourceTree = "<group>";
+		};
+		E2A1852527F1B958001129DC /* SocialSignInAndSignUp */ = {
+			isa = PBXGroup;
+			children = (
+				E2A1852627F1B96F001129DC /* SocialSignInandSignUpViewController.swift */,
+				E2AE612F27FC081A009C01BB /* ProfileSignUpViewModel.swift */,
+			);
+			path = SocialSignInAndSignUp;
+			sourceTree = "<group>";
+		};
+		E2A8952E28C76B7C0008E08E /* PlayScreenOverLAy */ = {
+			isa = PBXGroup;
+			children = (
+				E2A8952F28C76B9E0008E08E /* ScreenOverlayViewController.swift */,
+				E2A8953128C76BAB0008E08E /* ScreenOverlayViewModel.swift */,
+			);
+			path = PlayScreenOverLAy;
+			sourceTree = "<group>";
+		};
+		E2A8953528C783550008E08E /* AllPlaylist */ = {
+			isa = PBXGroup;
+			children = (
+				E2AB420628CB1FD7001971F9 /* PlayListCell */,
+				E2A8953628C783A40008E08E /* AllPlaylistView.swift */,
+				E2A8953828C783B00008E08E /* AllPlaylistView.xib */,
+			);
+			path = AllPlaylist;
+			sourceTree = "<group>";
+		};
+		E2AB420628CB1FD7001971F9 /* PlayListCell */ = {
+			isa = PBXGroup;
+			children = (
+				E2AB420728CB1FF6001971F9 /* PlayListTableViewCell.swift */,
+				E2AB420828CB1FF6001971F9 /* PlayListTableViewCell.xib */,
+			);
+			path = PlayListCell;
+			sourceTree = "<group>";
+		};
+		E2AE616E27FC443B009C01BB /* Search */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE616F27FC4447009C01BB /* SearchScreen */,
+			);
+			path = Search;
+			sourceTree = "<group>";
+		};
+		E2AE616F27FC4447009C01BB /* SearchScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE617927FC4CCD009C01BB /* SearchingScreen */,
+				E2AE617827FC4CBF009C01BB /* SearchTab */,
+			);
+			path = SearchScreen;
+			sourceTree = "<group>";
+		};
+		E2AE617827FC4CBF009C01BB /* SearchTab */ = {
+			isa = PBXGroup;
+			children = (
+				E2CD6E30280D407500E05B94 /* SearchTabViewController.swift */,
+				E2CD6E31280D407500E05B94 /* SearchTabViewModel.swift */,
+			);
+			path = SearchTab;
+			sourceTree = "<group>";
+		};
+		E2AE617927FC4CCD009C01BB /* SearchingScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2CD6E2D280D406E00E05B94 /* SearchingScreenViewController.swift */,
+				E2CD6E2C280D406E00E05B94 /* SearchingScreenViewModel.swift */,
+			);
+			path = SearchingScreen;
+			sourceTree = "<group>";
+		};
+		E2BF082028D0A6E30041B8A0 /* DownloadManager */ = {
+			isa = PBXGroup;
+			children = (
+				E2BF082128D0A6E30041B8A0 /* DownloadOperation.swift */,
+				E2BF082228D0A6E30041B8A0 /* AsynchronousOperation.swift */,
+				E2BF082328D0A6E30041B8A0 /* DownloadManager.swift */,
+				E2BF082728D0A7040041B8A0 /* DownloadManagerViewModel.swift */,
+			);
+			path = DownloadManager;
+			sourceTree = "<group>";
+		};
+		E2C27CE427F6BC8B00F27225 /* NoInternetScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE612727FC07FB009C01BB /* NoInternetViewController.swift */,
+				E2AE612827FC07FB009C01BB /* NoInternetViewModel.swift */,
+			);
+			path = NoInternetScreen;
+			sourceTree = "<group>";
+		};
+		E2C5AEC9281A670900628972 /* SongDetailScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2C5AECA281A673B00628972 /* SongsDetailViewController.swift */,
+				E2C5AECC281A674400628972 /* SongsDetailViewModel.swift */,
+			);
+			path = SongDetailScreen;
+			sourceTree = "<group>";
+		};
+		E2C5AECE281A675A00628972 /* ArtistDetailScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2C5AECF281A677C00628972 /* ArtistDetailViewController.swift */,
+				E2E3ABAF282BA7C80061568D /* ArtistDetailViewModel.swift */,
+			);
+			path = ArtistDetailScreen;
+			sourceTree = "<group>";
+		};
+		E2C880B228C8652300AC9459 /* SongAndAlbumUnloackingScreeen */ = {
+			isa = PBXGroup;
+			children = (
+				E2C880B328C8655000AC9459 /* SongAndAlbumUnlockingScreen.xib */,
+				E2C880B528C8656000AC9459 /* SongAndAlbumUnlockingScreen.swift */,
+			);
+			path = SongAndAlbumUnloackingScreeen;
+			sourceTree = "<group>";
+		};
+		E2CD6E34280D409100E05B94 /* AlbumDetailScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2CD6E38280D415A00E05B94 /* AlbumDetailViewController.swift */,
+				E2CD6E36280D412300E05B94 /* AlbumDetailViewModel.swift */,
+			);
+			path = AlbumDetailScreen;
+			sourceTree = "<group>";
+		};
+		E2CFF01227FD8EDD00F16E88 /* SearchingSongCell */ = {
+			isa = PBXGroup;
+			children = (
+				E2CFF01527FD8F3600F16E88 /* SearchingSongTableViewCell.swift */,
+				E2CFF01627FD8F3600F16E88 /* SearchingSongTableViewCell.xib */,
+			);
+			path = SearchingSongCell;
+			sourceTree = "<group>";
+		};
+		E2D17B2727F2CF7400ED94D6 /* AppDelegate */ = {
+			isa = PBXGroup;
+			children = (
+				BCCFE5CC2569535A00FC46EB /* AppDelegate.swift */,
+				BCCFE5CE2569535A00FC46EB /* SceneDelegate.swift */,
+			);
+			path = AppDelegate;
+			sourceTree = "<group>";
+		};
+		E2D17B2827F3152300ED94D6 /* InterestCell */ = {
+			isa = PBXGroup;
+			children = (
+				E2D17B2B27F3158900ED94D6 /* InterestCollectionViewCell.swift */,
+				E2D17B2C27F3158900ED94D6 /* InterestCollectionViewCell.xib */,
+			);
+			path = InterestCell;
+			sourceTree = "<group>";
+		};
+		E2D17B2F27F319B200ED94D6 /* InterestSelectionScreen */ = {
+			isa = PBXGroup;
+			children = (
+				E2AE612C27FC080E009C01BB /* InterestSelectionViewController.swift */,
+				E2AE612B27FC080E009C01BB /* InterestSelectionViewModel.swift */,
+			);
+			path = InterestSelectionScreen;
+			sourceTree = "<group>";
+		};
+		E2E0DFA327F57AAB00287151 /* LottieAnimations */ = {
+			isa = PBXGroup;
+			children = (
+				B38B7CC329F8F86F009AEC83 /* payment_failed.json */,
+				B38B7CC429F8F86F009AEC83 /* paymentSuccess.json */,
+				E2E0DFA427F57AC000287151 /* no-internet.json */,
+			);
+			path = LottieAnimations;
+			sourceTree = "<group>";
+		};
+		E2F754A82837854800FF5D4C /* UnderDevelopment */ = {
+			isa = PBXGroup;
+			children = (
+				E2F754A92837855F00FF5D4C /* UnderDevelopmentViewController.swift */,
+			);
+			path = UnderDevelopment;
+			sourceTree = "<group>";
+		};
+		E2F9B1E7280EBF4B00198B04 /* RecentlyPlayedView */ = {
+			isa = PBXGroup;
+			children = (
+				E2F9B1E5280EBF3C00198B04 /* RecentlyPlayedView.xib */,
+				E2F9B1E8280EBF6400198B04 /* RecentlyPlayedView.swift */,
+				E2F9B1EA280EC32A00198B04 /* RecentlyPlayViewModel.swift */,
+			);
+			path = RecentlyPlayedView;
+			sourceTree = "<group>";
+		};
+		E2FC3FC32803F98D0063E702 /* ProfileScreen */ = {
+			isa = PBXGroup;
+			children = (
+				BC20E07728350CD900A1CA3B /* TermsAndPrivacyPolicyScreen */,
+				BC9F3B19282E32020008DDAF /* ProfileUpdateScreen */,
+				BC352B07282A8170009C69D5 /* ProfileSettingScreen */,
+				E2FC3FC42803F9BA0063E702 /* ProfileTabViewController.swift */,
+				BC88DC3D281BD4FD0011B9DC /* ProfileScreenViewModel.swift */,
+			);
+			path = ProfileScreen;
+			sourceTree = "<group>";
+		};
+		E5ECF01BFCC668B74F3035EE /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BCA4A07FC8E820AF824210DB /* Pods_QtheMusic.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		ED7C66FC0BE88ACFE07237E6 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				09859F633A6CAFDE145F3BB0 /* Pods-QtheMusic.debug.xcconfig */,
+				06F042996FEB5302E5BCC866 /* Pods-QtheMusic.staging.xcconfig */,
+				6C724688A7CDA0491F029344 /* Pods-QtheMusic.development.xcconfig */,
+				CA7307C8302D52F807A35151 /* Pods-QtheMusic.release.xcconfig */,
+				7F78C2FBEDA74539599690B0 /* Pods-QtheMusic.acceptance.xcconfig */,
+				118F5EE24C5470CE375D1BEF /* Pods-QtheMusic.production.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F00616802942FE2B0084B3B3 /* PurchasedAlbumCell */ = {
+			isa = PBXGroup;
+			children = (
+				F08785832948AD4700E11055 /* PurchasedAlbumcell.swift */,
+				F08785852948ADD300E11055 /* PurchasedAlbumcell.xib */,
+			);
+			path = PurchasedAlbumCell;
+			sourceTree = "<group>";
+		};
+		F00616822942FE5D0084B3B3 /* FollowingArtistCell */ = {
+			isa = PBXGroup;
+			children = (
+				F087857F294899F800E11055 /* FollowingArtistTableCell.xib */,
+				F087858129489BC700E11055 /* FollowingArtistTableCell.swift */,
+			);
+			path = FollowingArtistCell;
+			sourceTree = "<group>";
+		};
+		F042749929718D4E006403C8 /* BuyingHistoryController */ = {
+			isa = PBXGroup;
+			children = (
+				F042749A29718D7D006403C8 /* BuyingHistoryViewController.swift */,
+				F042749C29718DBF006403C8 /* BuyingHistoryViewModel.swift */,
+			);
+			path = BuyingHistoryController;
+			sourceTree = "<group>";
+		};
+		F045C4322941C083004EAEE9 /* PlaylistController */ = {
+			isa = PBXGroup;
+			children = (
+				F045C44C2941F6F4004EAEE9 /* PlaylistSongsController */,
+				F045C4332941C0D1004EAEE9 /* PlaylistViewController.swift */,
+				F0A06D4A29409651006D8958 /* PlaylistViewModel.swift */,
+			);
+			path = PlaylistController;
+			sourceTree = "<group>";
+		};
+		F045C4382941EF84004EAEE9 /* PurchasedSongsController */ = {
+			isa = PBXGroup;
+			children = (
+				F045C43B2941F00A004EAEE9 /* PurchasedSongsViewController.swift */,
+				F045C4442941F5C2004EAEE9 /* PurchasedSongViewModel.swift */,
+			);
+			path = PurchasedSongsController;
+			sourceTree = "<group>";
+		};
+		F045C4392941EF9C004EAEE9 /* PurchasedAlbumsController */ = {
+			isa = PBXGroup;
+			children = (
+				F045C43D2941F025004EAEE9 /* PurchasedAlbumViewController.swift */,
+				F045C4462941F638004EAEE9 /* PurchasedAlbumViewModel.swift */,
+			);
+			path = PurchasedAlbumsController;
+			sourceTree = "<group>";
+		};
+		F045C43A2941EFBA004EAEE9 /* FollowingArtistsController */ = {
+			isa = PBXGroup;
+			children = (
+				F045C43F2941F044004EAEE9 /* FollowingArtistViewController.swift */,
+				F045C4482941F67A004EAEE9 /* FollowingArtistViewModel.swift */,
+			);
+			path = FollowingArtistsController;
+			sourceTree = "<group>";
+		};
+		F045C4412941F3FA004EAEE9 /* FavoriteSongsController */ = {
+			isa = PBXGroup;
+			children = (
+				F045C4422941F430004EAEE9 /* FavoriteSongsViewController.swift */,
+				F045C44A2941F6B4004EAEE9 /* FavoriteSongViewModel.swift */,
+			);
+			path = FavoriteSongsController;
+			sourceTree = "<group>";
+		};
+		F045C44C2941F6F4004EAEE9 /* PlaylistSongsController */ = {
+			isa = PBXGroup;
+			children = (
+				F045C4352941D407004EAEE9 /* GeneralSongViewController.swift */,
+				F045C44D2941F738004EAEE9 /* GeneralSongViewModel.swift */,
+			);
+			path = PlaylistSongsController;
+			sourceTree = "<group>";
+		};
+		F045C44F29420FFB004EAEE9 /* SonglistScreen */ = {
+			isa = PBXGroup;
+			children = (
+				F045C4502942104A004EAEE9 /* SonglistTableCell.swift */,
+				F045C4522942110F004EAEE9 /* SonglistTableCell.xib */,
+			);
+			path = SonglistScreen;
+			sourceTree = "<group>";
+		};
+		F08D504229703D3300C89749 /* ListeningSongTableCell */ = {
+			isa = PBXGroup;
+			children = (
+				F08D504329703D8200C89749 /* ListeningSongTableCell.swift */,
+				F08D504529703ED300C89749 /* ListeningSongTableCell.xib */,
+			);
+			path = ListeningSongTableCell;
+			sourceTree = "<group>";
+		};
+		F0A06D4C29409751006D8958 /* PlaylistScreen */ = {
+			isa = PBXGroup;
+			children = (
+				F0A06D512940ADA0006D8958 /* AddPlaylist */,
+				F0A06D4D2940A4F8006D8958 /* PlaylistTableCell.swift */,
+				F0A06D4F2940A562006D8958 /* PlaylistTableCell.xib */,
+			);
+			path = PlaylistScreen;
+			sourceTree = "<group>";
+		};
+		F0A06D512940ADA0006D8958 /* AddPlaylist */ = {
+			isa = PBXGroup;
+			children = (
+				F0A06D522940ADCA006D8958 /* AddPlaylistView.xib */,
+				F0A06D542940ADF4006D8958 /* AddPlaylistView.swift */,
+			);
+			path = AddPlaylist;
+			sourceTree = "<group>";
+		};
+		F0A1DD83297142D50038EA15 /* ListeningHistoryView */ = {
+			isa = PBXGroup;
+			children = (
+				F0A1DD842971430C0038EA15 /* ListeningHistoryView.swift */,
+				F0A1DD862971432E0038EA15 /* ListeningHistoryviewModel.swift */,
+				F0A1DD882971467B0038EA15 /* ListeningHistoryView.xib */,
+			);
+			path = ListeningHistoryView;
+			sourceTree = "<group>";
+		};
+		F0A1DD8A2971836C0038EA15 /* DownloadingSongsController */ = {
+			isa = PBXGroup;
+			children = (
+				F0A1DD8B297183B30038EA15 /* DownloadingSongsViewController.swift */,
+				F042749E29718DF5006403C8 /* DownloadingSongsViewModel.swift */,
+			);
+			path = DownloadingSongsController;
+			sourceTree = "<group>";
+		};
+		F0A1DD8D297184140038EA15 /* DownloadingSongsCell */ = {
+			isa = PBXGroup;
+			children = (
+				F0A1DD8E2971843D0038EA15 /* DownloadingSongsCell.swift */,
+				F0A1DD90297184B20038EA15 /* DownloadingSongsCell.xib */,
+				F0B6F986299E1A8B0057F791 /* DownloadingSongViewModel.swift */,
+			);
+			path = DownloadingSongsCell;
+			sourceTree = "<group>";
+		};
+		F0AFC80F2972B6D700F11D20 /* BuyingSongCell */ = {
+			isa = PBXGroup;
+			children = (
+				F0AFC8112972B71D00F11D20 /* BuyingSongCell.swift */,
+				F0AFC8152972B88700F11D20 /* BuyingSongCell.xib */,
+			);
+			path = BuyingSongCell;
+			sourceTree = "<group>";
+		};
+		F0AFC8102972B6F000F11D20 /* BuyingAlbumCell */ = {
+			isa = PBXGroup;
+			children = (
+				F0AFC8132972B77100F11D20 /* BuyingAlbumCell.swift */,
+				F0AFC8172972C04C00F11D20 /* BuyingAlbumCell.xib */,
+				F0A5B5FA297FF88C0032DF38 /* BuyingAlbumCellViewModel.swift */,
+			);
+			path = BuyingAlbumCell;
+			sourceTree = "<group>";
+		};
+		F0B43CDD296FD206007E3534 /* ListeningHistoryController */ = {
+			isa = PBXGroup;
+			children = (
+				F0B43CDE296FD27C007E3534 /* ListeningHistoryViewController.swift */,
+				F0B43CE0296FD299007E3534 /* ListeningHistoryViewModel.swift */,
+			);
+			path = ListeningHistoryController;
+			sourceTree = "<group>";
+		};
+		F0B43CE2296FD361007E3534 /* DownloadedController */ = {
+			isa = PBXGroup;
+			children = (
+				F0B43CE3296FD390007E3534 /* DownloadedSongViewController.swift */,
+				F0B43CE5296FD3B1007E3534 /* DownloadedSongViewModel.swift */,
+			);
+			path = DownloadedController;
+			sourceTree = "<group>";
+		};
+		F0BC466529704BB300895EEE /* ListeningTitleCollectionCell */ = {
+			isa = PBXGroup;
+			children = (
+				F0BC466629704BDC00895EEE /* ListeningTitleCollectionCell.swift */,
+				F0BC466829704C9D00895EEE /* ListeningTitleCollectionCell.xib */,
+			);
+			path = ListeningTitleCollectionCell;
+			sourceTree = "<group>";
+		};
+		F0BF7E18297A68E7000A016B /* AlbumSongCell */ = {
+			isa = PBXGroup;
+			children = (
+				F0BF7E19297A6906000A016B /* AlbumSongCell.swift */,
+				F0BF7E1B297A69C5000A016B /* AlbumSongCell.xib */,
+			);
+			path = AlbumSongCell;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BCCFE5C82569535A00FC46EB /* QtheMusic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BCCFE5DD2569535E00FC46EB /* Build configuration list for PBXNativeTarget "QtheMusic" */;
+			buildPhases = (
+				E4744AFD279F467BB1C5BA53 /* [CP] Check Pods Manifest.lock */,
+				BCCFE5C52569535A00FC46EB /* Sources */,
+				BCCFE5C62569535A00FC46EB /* Frameworks */,
+				BCCFE5C72569535A00FC46EB /* Resources */,
+				BC70BF96256BE41C00444FA7 /* FireBase plist file Linking Script */,
+				BC76982B256E4F4F00DB6C35 /* Firebase Crashlytics RunScript */,
+				A30F698EBE12D569324D3BD7 /* [CP] Embed Pods Frameworks */,
+				37520B8DE7264ED19FE4A71D /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QtheMusic;
+			productName = "Base iOS Project";
+			productReference = BCCFE5C92569535A00FC46EB /* QtheMusic.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BCCFE5C12569535A00FC46EB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1150;
+				LastUpgradeCheck = 1150;
+				ORGANIZATIONNAME = TechSwivel;
+				TargetAttributes = {
+					BCCFE5C82569535A00FC46EB = {
+						CreatedOnToolsVersion = 11.5;
+					};
+				};
+			};
+			buildConfigurationList = BCCFE5C42569535A00FC46EB /* Build configuration list for PBXProject "QtheMusic" */;
+			compatibilityVersion = "Xcode 9.3";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = BCCFE5C02569535A00FC46EB;
+			productRefGroup = BCCFE5CA2569535A00FC46EB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BCCFE5C82569535A00FC46EB /* QtheMusic */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BCCFE5C72569535A00FC46EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BCCC2B2C280E7AFA005573D9 /* TrendingSongsView.xib in Resources */,
+				BC651A9E281A59920033306F /* Manrope-Regular.ttf in Resources */,
+				E2D17B2E27F3158900ED94D6 /* InterestCollectionViewCell.xib in Resources */,
+				E281FDAF28CF2B5900191C8E /* DownloadScreen.xib in Resources */,
+				B3283A5429E73EC000B32236 /* SubsciptionPlanCell.xib in Resources */,
+				E229AD0027D9D6A9000D9234 /* Auth.storyboard in Resources */,
+				BCCFE5D92569535E00FC46EB /* LaunchScreen.storyboard in Resources */,
+				E2F9B1E6280EBF3C00198B04 /* RecentlyPlayedView.xib in Resources */,
+				BCCFE5D62569535E00FC46EB /* Assets.xcassets in Resources */,
+				F0BC466929704C9D00895EEE /* ListeningTitleCollectionCell.xib in Resources */,
+				E2AB420A28CB1FF6001971F9 /* PlayListTableViewCell.xib in Resources */,
+				F08D504629703ED300C89749 /* ListeningSongTableCell.xib in Resources */,
+				F0878580294899F800E11055 /* FollowingArtistTableCell.xib in Resources */,
+				BCA13D2C27B3B5BF00BD2B3D /* Color.xcassets in Resources */,
+				F0A06D532940ADCB006D8958 /* AddPlaylistView.xib in Resources */,
+				E20A458127E855C8007721BE /* SelectGender.xib in Resources */,
+				BCA13D3D27B3D49900BD2B3D /* ActivityIndicatorView.xib in Resources */,
+				F045C4532942110F004EAEE9 /* SonglistTableCell.xib in Resources */,
+				F0A1DD91297184B20038EA15 /* DownloadingSongsCell.xib in Resources */,
+				BC60D851283220E900EFBA31 /* ChangeUserNameView.xib in Resources */,
+				E2C880B428C8655000AC9459 /* SongAndAlbumUnlockingScreen.xib in Resources */,
+				BC651AA3281A59920033306F /* Manrope-SemiBold.ttf in Resources */,
+				E20A458D27E87E6B007721BE /* CalendarView.xib in Resources */,
+				BC4DA814282E664600411BA5 /* PhoneNumberView.xib in Resources */,
+				BC651AA2281A59920033306F /* Manrope-ExtraLight.ttf in Resources */,
+				BCCC2B30280E7E02005573D9 /* YourMoodView.xib in Resources */,
+				E20A458727E86688007721BE /* WhyWeAreAsking.xib in Resources */,
+				BC651A9F281A59920033306F /* Manrope-ExtraBold.ttf in Resources */,
+				BCCC2B33280E81A3005573D9 /* RecommendedForYouView.xib in Resources */,
+				B38B7CC629F8F870009AEC83 /* paymentSuccess.json in Resources */,
+				BC651AA0281A59920033306F /* Manrope-Medium.ttf in Resources */,
+				F0AFC8162972B88700F11D20 /* BuyingSongCell.xib in Resources */,
+				BC651AA1281A59920033306F /* Manrope-Light.ttf in Resources */,
+				049084C125ADCB7500FE8956 /* README.md in Resources */,
+				E2A8953928C783B00008E08E /* AllPlaylistView.xib in Resources */,
+				BC651AAB281A8F670033306F /* SongsCollectionViewCell.xib in Resources */,
+				F0A1DD892971467B0038EA15 /* ListeningHistoryView.xib in Resources */,
+				E21D31D627F47F510019757C /* Manrope-Bold.ttf in Resources */,
+				E2E0DFA527F57AC000287151 /* no-internet.json in Resources */,
+				BCA13D5127B3FE4600BD2B3D /* Localize.strings in Resources */,
+				F08785862948ADD300E11055 /* PurchasedAlbumcell.xib in Resources */,
+				E206025D28053CE200459133 /* SongsTableViewCell.xib in Resources */,
+				E2806302282E752500A9C834 /* PreOrderSongsTableViewCell.xib in Resources */,
+				F0BF7E1C297A69C5000A016B /* AlbumSongCell.xib in Resources */,
+				E28C35192817C4BE00322508 /* CategoryCollectionViewCell.xib in Resources */,
+				B358CFB429EC0FD20044FE5F /* PaymentFailedView.xib in Resources */,
+				F0A06D502940A562006D8958 /* PlaylistTableCell.xib in Resources */,
+				F0AFC8182972C04C00F11D20 /* BuyingAlbumCell.xib in Resources */,
+				E2CFF01827FD8F3600F16E88 /* SearchingSongTableViewCell.xib in Resources */,
+				BC8E35B5283394AB00F59386 /* ChangeAddressView.xib in Resources */,
+				E21D31D427F47EFA0019757C /* Manrope.ttf in Resources */,
+				B3283A6B29E941D700B32236 /* PaymentSuccessView.xib in Resources */,
+				BC651A97281A53890033306F /* CategoriesCollectionViewCell.xib in Resources */,
+				E2060267280549C600459133 /* AlbumCollectionViewCell.xib in Resources */,
+				BC88DC3C281BA2950011B9DC /* ProfileListTableViewCell.xib in Resources */,
+				BCCFE5D42569535A00FC46EB /* Main.storyboard in Resources */,
+				E206026C28057A1700459133 /* ArtistCollectionViewCell.xib in Resources */,
+				B38B7CC529F8F870009AEC83 /* payment_failed.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		37520B8DE7264ED19FE4A71D /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-QtheMusic/Pods-QtheMusic-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-QtheMusic/Pods-QtheMusic-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-QtheMusic/Pods-QtheMusic-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		A30F698EBE12D569324D3BD7 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-QtheMusic/Pods-QtheMusic-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-QtheMusic/Pods-QtheMusic-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-QtheMusic/Pods-QtheMusic-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BC70BF96256BE41C00444FA7 /* FireBase plist file Linking Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "FireBase plist file Linking Script";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your # Type a script or drag a script file from your workspace to insert its path.\n\n# Type a script or drag a script file from your workspace to insert its path.\n# Name of the resource to copy\nINFO_PLIST_FILE=GoogleService-Info.plist\n\n# Get references to debug and release versions of the plist file\nStaging_INFO_PLIST_FILE=${PROJECT_DIR}/${TARGET_NAME}/Firebase/Staging/${INFO_PLIST_FILE}\nAcceptance_INFO_PLIST_FILE=${PROJECT_DIR}/${TARGET_NAME}/Firebase/Acceptance/${INFO_PLIST_FILE}\nProduction_INFO_PLIST_FILE=${PROJECT_DIR}/${TARGET_NAME}/Firebase/Production/${INFO_PLIST_FILE}\nDevelopment_INFO_PLIST_FILE=${PROJECT_DIR}/${TARGET_NAME}/Firebase/Development/${INFO_PLIST_FILE}\n\n# Make sure the staging version exists\necho \"Looking for ${INFO_PLIST_FILE} in ${Staging_INFO_PLIST_FILE}\"\nif [ ! -f $Staging_INFO_PLIST_FILE ] ; then\necho \"File GoogleService-Info.plist (Staging) not found.\"\nexit 1\nfi\n\n# Make sure the acceptance version exists\necho \"Looking for ${INFO_PLIST_FILE} in ${Acceptance_INFO_PLIST_FILE}\"\nif [ ! -f $Acceptance_INFO_PLIST_FILE ] ; then\necho \"File GoogleService-Info.plist (Acceptance) not found.\"\nexit 1\nfi\n\n# Make sure the production version exists\necho \"Looking for ${INFO_PLIST_FILE} in ${Production_INFO_PLIST_FILE}\"\nif [ ! -f $Production_INFO_PLIST_FILE ] ; then\necho \"File GoogleService-Info.plist (Production) not found.\"\nexit 1\nfi\n\n# Make sure the development version exists\necho \"Looking for ${INFO_PLIST_FILE} in ${Development_INFO_PLIST_FILE}\"\nif [ ! -f $Development_INFO_PLIST_FILE ] ; then\necho \"File GoogleService-Info.plist (Development) not found.\"\nexit 1\nfi\n\n\n# Get a reference to the destination location for the plist file\nPLIST_DESTINATION=${BUILT_PRODUCTS_DIR}/${PRODUCT_NAME}.app\necho \"Copying ${INFO_PLIST_FILE} to final destination: ${PLIST_DESTINATION}\"\n\n\n# Copy the appropiate file to app bundle\nif [ \"${CONFIGURATION}\" == \"Staging\" ] ; then\necho \"File ${Staging_INFO_PLIST_FILE} copied\"\ncp \"${Staging_INFO_PLIST_FILE}\" \"${PLIST_DESTINATION}\"\n\nelif [ \"${CONFIGURATION}\" == \"Acceptance\" ] ; then\necho \"File ${Acceptance_INFO_PLIST_FILE} copied\"\ncp \"${Acceptance_INFO_PLIST_FILE}\" \"${PLIST_DESTINATION}\"\n\nelif [ \"${CONFIGURATION}\" == \"Development\" ] ; then\necho \"File ${Development_INFO_PLIST_FILE} copied\"\ncp \"${Development_INFO_PLIST_FILE}\" \"${PLIST_DESTINATION}\"\n\nelif [ \"${CONFIGURATION}\" == \"Production\" ] ; then\necho \"File ${Production_INFO_PLIST_FILE} copied\"\ncp \"${Production_INFO_PLIST_FILE}\" \"${PLIST_DESTINATION}\"\n\nelif [ \"${CONFIGURATION}\" == \"Debug\" ] ; then\necho \"File ${Staging_INFO_PLIST_FILE} copied\"\ncp \"${Staging_INFO_PLIST_FILE}\" \"${PLIST_DESTINATION}\"\n\nelif [ \"${CONFIGURATION}\" == \"Release\" ] ; then\necho \"File ${Production_INFO_PLIST_FILE} copied\"\ncp \"${Production_INFO_PLIST_FILE}\" \"${PLIST_DESTINATION}\"\nfi\n\n";
+		};
+		BC76982B256E4F4F00DB6C35 /* Firebase Crashlytics RunScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${DWARF_DSYM_FOLDER_PATH}/${DWARF_DSYM_FILE_NAME}/Contents/Resources/DWARF/${TARGET_NAME}",
+				"$(SRCROOT)/$(BUILT_PRODUCTS_DIR)/$(INFOPLIST_PATH)",
+			);
+			name = "Firebase Crashlytics RunScript";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Type a script or drag a script file from your workspace to insert its path.\n\"${PODS_ROOT}/FirebaseCrashlytics/run\"\n";
+		};
+		E4744AFD279F467BB1C5BA53 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-QtheMusic-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BCCFE5C52569535A00FC46EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC651A8F28195B2E0033306F /* Song.swift in Sources */,
+				0414539C25AF287C00A97DD2 /* CommonKeys.swift in Sources */,
+				E2765EFC28730BBF0063851C /* LyricsViewModel.swift in Sources */,
+				BC722EAF256D164200961D44 /* ApiClient.swift in Sources */,
+				F0AFC8122972B71D00F11D20 /* BuyingSongCell.swift in Sources */,
+				E280630B282E7B7A00A9C834 /* PreOrderSongViewModel.swift in Sources */,
+				E28C351C2817E38E00322508 /* CategoryViewController.swift in Sources */,
+				F042749F29718DF5006403C8 /* DownloadingSongsViewModel.swift in Sources */,
+				02EFD112298260DA00365DD2 /* ListeningHistory.swift in Sources */,
+				E2A8953728C783A40008E08E /* AllPlaylistView.swift in Sources */,
+				E2DDE86D2804415F00AC1FAD /* SplashScreenViewController.swift in Sources */,
+				F045C4362941D408004EAEE9 /* GeneralSongViewController.swift in Sources */,
+				0414539F25AF28B200A97DD2 /* ColorConstrants.swift in Sources */,
+				BCCFE5D12569535A00FC46EB /* ServerSettingViewController.swift in Sources */,
+				0414539025AF277700A97DD2 /* CheckBox.swift in Sources */,
+				F045C4472941F638004EAEE9 /* PurchasedAlbumViewModel.swift in Sources */,
+				041453A525AF290400A97DD2 /* SegueConstant.swift in Sources */,
+				E28062FB282E317E00A9C834 /* AllAlbumsViewModel.swift in Sources */,
+				F0A1DD852971430C0038EA15 /* ListeningHistoryView.swift in Sources */,
+				BCA13D3E27B3D49900BD2B3D /* ActivityIndicatorView.swift in Sources */,
+				F0BC466729704BDC00895EEE /* ListeningTitleCollectionCell.swift in Sources */,
+				B3283A6D29E941F500B32236 /* PaymentSuccessView.swift in Sources */,
+				E2D17B2D27F3158900ED94D6 /* InterestCollectionViewCell.swift in Sources */,
+				E2E3ABB0282BA7C80061568D /* ArtistDetailViewModel.swift in Sources */,
+				B3C3E31629FBCFA00043CABA /* SubscribeToPlan.swift in Sources */,
+				E2DDE86F2804417200AC1FAD /* SplashScreenViewModel.swift in Sources */,
+				E2C5AECB281A673B00628972 /* SongsDetailViewController.swift in Sources */,
+				E28062FD282E31A000A9C834 /* AllAlbumsViewController.swift in Sources */,
+				E2AE613C27FC083E009C01BB /* ResetPasswordViewController.swift in Sources */,
+				B3283A4D29E735D600B32236 /* SubscriptionPlanViewController.swift in Sources */,
+				BCCFE5CD2569535A00FC46EB /* AppDelegate.swift in Sources */,
+				F0A06D4E2940A4F8006D8958 /* PlaylistTableCell.swift in Sources */,
+				BC722EB2256D164200961D44 /* DataManager.swift in Sources */,
+				F042749B29718D7D006403C8 /* BuyingHistoryViewController.swift in Sources */,
+				F045C4492941F67A004EAEE9 /* FollowingArtistViewModel.swift in Sources */,
+				F0A06D552940ADF4006D8958 /* AddPlaylistView.swift in Sources */,
+				F0BF7E1A297A6906000A016B /* AlbumSongCell.swift in Sources */,
+				E21D31CF27F4284E0019757C /* SongAndArtistViewModel.swift in Sources */,
+				BCA13D3427B3D28500BD2B3D /* LandScapeManager.swift in Sources */,
+				BC4DA812282E662F00411BA5 /* PhoneNumberView.swift in Sources */,
+				BC88DC3E281BD4FD0011B9DC /* ProfileScreenViewModel.swift in Sources */,
+				BCC82283256B9E9E00E0D1BD /* Configuration.swift in Sources */,
+				BC722EAE256D164200961D44 /* ApiError.swift in Sources */,
+				E2E3ABAE282B9AB30061568D /* ArtistDetails.swift in Sources */,
+				E228128F27DF35FC00BFC94E /* Address.swift in Sources */,
+				E2806301282E752500A9C834 /* PreOrderSongsTableViewCell.swift in Sources */,
+				0414538D25AF273F00A97DD2 /* NotificationExtension.swift in Sources */,
+				BC20E07928350DFD00A1CA3B /* TermsAndPrivacyPolicyViewController.swift in Sources */,
+				E2AE614027FC084F009C01BB /* SignUpViewModel.swift in Sources */,
+				E228129327DF361B00BFC94E /* Subscription.swift in Sources */,
+				B358CFB629EC0FF00044FE5F /* PaymentFailedView.swift in Sources */,
+				F042749D29718DBF006403C8 /* BuyingHistoryViewModel.swift in Sources */,
+				04C7BC2E299E0C7900138042 /* InAppPurchaseHandler.swift in Sources */,
+				BCA13D3727B3D33F00BD2B3D /* Box.swift in Sources */,
+				E2AE614127FC084F009C01BB /* SignUpViewController.swift in Sources */,
+				B3283A5329E73EC000B32236 /* SubsciptionPlanCell.swift in Sources */,
+				E2C5AECD281A674400628972 /* SongsDetailViewModel.swift in Sources */,
+				E2765EFA28730BAD0063851C /* LyricsViewController.swift in Sources */,
+				E280630A282E7B7A00A9C834 /* PreOrderSongViewController.swift in Sources */,
+				E206026B28057A1700459133 /* ArtistCollectionViewCell.swift in Sources */,
+				E28C351E2817E39B00322508 /* CategoryViewModel.swift in Sources */,
+				E27657DB27E078FF000E025C /* Enums.swift in Sources */,
+				BCEF1D9027FC570E00EF1F3D /* HomeScreenViewController.swift in Sources */,
+				F045C4432941F430004EAEE9 /* FavoriteSongsViewController.swift in Sources */,
+				E2A8953228C76BAB0008E08E /* ScreenOverlayViewModel.swift in Sources */,
+				F0A1DD8F2971843D0038EA15 /* DownloadingSongsCell.swift in Sources */,
+				E2FFEF5628993BBA000FC836 /* CustomTabbarViewModel.swift in Sources */,
+				BCC82285256BA8E100E0D1BD /* ProjectConstants.swift in Sources */,
+				F0A1DD8C297183B40038EA15 /* DownloadingSongsViewController.swift in Sources */,
+				E2BF082828D0A7040041B8A0 /* DownloadManagerViewModel.swift in Sources */,
+				E2AE613B27FC083E009C01BB /* ResetPasswordViewModel.swift in Sources */,
+				E2C880B628C8656000AC9459 /* SongAndAlbumUnlockingScreen.swift in Sources */,
+				E2FC3FC52803F9BA0063E702 /* ProfileTabViewController.swift in Sources */,
+				F045C44B2941F6B4004EAEE9 /* FavoriteSongViewModel.swift in Sources */,
+				E2AE612D27FC080E009C01BB /* InterestSelectionViewModel.swift in Sources */,
+				E2CD6E32280D407500E05B94 /* SearchTabViewController.swift in Sources */,
+				E2F9B1EB280EC32B00198B04 /* RecentlyPlayViewModel.swift in Sources */,
+				E2DDE8772804421A00AC1FAD /* ForgetPasswordViewModel.swift in Sources */,
+				E21D31D127F47BDF0019757C /* ProfileViewModel.swift in Sources */,
+				E2CFF01127FD5D9D00F16E88 /* SongAndArtistBuilder.swift in Sources */,
+				041453A825AF293E00A97DD2 /* StringConstant.swift in Sources */,
+				BCA13D3027B3D1EB00BD2B3D /* Validation.swift in Sources */,
+				BC60D853283220FA00EFBA31 /* ChangeUserNameView.swift in Sources */,
+				F0A1DD872971432E0038EA15 /* ListeningHistoryviewModel.swift in Sources */,
+				E20A458927E86697007721BE /* WhyWeAreAsking.swift in Sources */,
+				F0B43CE6296FD3B1007E3534 /* DownloadedSongViewModel.swift in Sources */,
+				F045C4452941F5C2004EAEE9 /* PurchasedSongViewModel.swift in Sources */,
+				E228129127DF360B00BFC94E /* Notifications.swift in Sources */,
+				BC8E35B22833929900F59386 /* ProfileUpdateViewModel.swift in Sources */,
+				BC651A96281A53890033306F /* CategoriesCollectionViewCell.swift in Sources */,
+				E2AF20D8289A85BE0060D696 /* MiniPlayerViewModel.swift in Sources */,
+				E2AE616D27FC2FF4009C01BB /* (null) in Sources */,
+				BC651AA7281A8A2F0033306F /* RecommendedForYouViewModel.swift in Sources */,
+				BC20E07D283515B000A1CA3B /* ProfileSettingViewModel.swift in Sources */,
+				BC651A9128195B370033306F /* Album.swift in Sources */,
+				E228128D27DF2FD400BFC94E /* AuthorizationBuilder.swift in Sources */,
+				BC722EB1256D164200961D44 /* ApiRouter.swift in Sources */,
+				BCA13D4327B3ED9300BD2B3D /* AuthViewModel.swift in Sources */,
+				F0A06D4B29409651006D8958 /* PlaylistViewModel.swift in Sources */,
+				BCCC2B2F280E7E02005573D9 /* YourMoodView.swift in Sources */,
+				E2CD6E2E280D406E00E05B94 /* SearchingScreenViewModel.swift in Sources */,
+				BCCFE5CF2569535A00FC46EB /* SceneDelegate.swift in Sources */,
+				E2CD6E33280D407500E05B94 /* SearchTabViewModel.swift in Sources */,
+				E29C6CAE2819471900E9AB7F /* CategoryDetailViewModel.swift in Sources */,
+				E2CD6E37280D412300E05B94 /* AlbumDetailViewModel.swift in Sources */,
+				E2D17B3527F32AB200ED94D6 /* Category.swift in Sources */,
+				BCCC2B34280E81A3005573D9 /* RecommendedForYouView.swift in Sources */,
+				E2706F7628659713003C803C /* AudioPlayer.swift in Sources */,
+				BC70BFB5256BEA7300444FA7 /* Helper.swift in Sources */,
+				E23ACBF527D748A700B27420 /* RealmHelper.swift in Sources */,
+				F0B6F987299E1A8B0057F791 /* DownloadingSongViewModel.swift in Sources */,
+				E228128B27DF261900BFC94E /* UINibConstant.swift in Sources */,
+				BC651AAA281A8F670033306F /* SongsCollectionViewCell.swift in Sources */,
+				BC722EAC256D164200961D44 /* Constants.swift in Sources */,
+				E2BD7DB027E9DDE30026C77C /* AttachmentHandler.swift in Sources */,
+				E2CD6E2F280D406E00E05B94 /* SearchingScreenViewController.swift in Sources */,
+				E2BF082528D0A6E30041B8A0 /* AsynchronousOperation.swift in Sources */,
+				BC20E07B2835136900A1CA3B /* TermsAndPrivacyViewModel.swift in Sources */,
+				E2AB420928CB1FF6001971F9 /* PlayListTableViewCell.swift in Sources */,
+				E2BF082628D0A6E30041B8A0 /* DownloadManager.swift in Sources */,
+				E2AE612E27FC080E009C01BB /* InterestSelectionViewController.swift in Sources */,
+				F045C44E2941F738004EAEE9 /* GeneralSongViewModel.swift in Sources */,
+				E28CB07827FAAB4F00FAD6E8 /* StoryBoardConstant.swift in Sources */,
+				0414538925AF26E000A97DD2 /* Extentions.swift in Sources */,
+				BCCC2B2A280E7AEA005573D9 /* TrendingSongsView.swift in Sources */,
+				E26358452806A90F00F720A0 /* RecentlyPlayedMenu.swift in Sources */,
+				F0600945297527C00037AB42 /* BuyingHistory.swift in Sources */,
+				E228128927DF259E00BFC94E /* BaseViewController.swift in Sources */,
+				BCA13D4727B3EF8B00BD2B3D /* ResponseMain.swift in Sources */,
+				BC8E35B7283394C200F59386 /* ChangeAddressView.swift in Sources */,
+				E2AE613227FC081A009C01BB /* ProfileSignUpViewController.swift in Sources */,
+				F045C43E2941F025004EAEE9 /* PurchasedAlbumViewController.swift in Sources */,
+				E2BF082428D0A6E30041B8A0 /* DownloadOperation.swift in Sources */,
+				0414539625AF281B00A97DD2 /* KeyChainUtils.swift in Sources */,
+				E2F9B1E9280EBF6400198B04 /* RecentlyPlayedView.swift in Sources */,
+				021B902B29879EF7009CA430 /* RecentPlayed.swift in Sources */,
+				BCA13D4F27B3F0F700BD2B3D /* Authorization.swift in Sources */,
+				04D261C62A0BABF10049ABF1 /* AppStoreViewModel.swift in Sources */,
+				E2CD6E39280D415A00E05B94 /* AlbumDetailViewController.swift in Sources */,
+				E281FDB128CF2B6C00191C8E /* DownloadScreen.swift in Sources */,
+				F0B43CDF296FD27C007E3534 /* ListeningHistoryViewController.swift in Sources */,
+				E2060266280549C600459133 /* AlbumCollectionViewCell.swift in Sources */,
+				E2DDE872280441C500AC1FAD /* SignInViewController.swift in Sources */,
+				E2DDE8762804421A00AC1FAD /* ForgotPasswordViewController.swift in Sources */,
+				E23ACBF427D748A700B27420 /* RealmManager.swift in Sources */,
+				E20A458E27E87E6B007721BE /* CalendarView.swift in Sources */,
+				041453A225AF28D500A97DD2 /* FontConstants.swift in Sources */,
+				BCA13D3227B3D22500BD2B3D /* TextFieldWithImage.swift in Sources */,
+				E27DB63D282D329300D0753A /* PreOrderData.swift in Sources */,
+				BC722EB0256D164200961D44 /* BaseApiClient.swift in Sources */,
+				F087858229489BC700E11055 /* FollowingArtistTableCell.swift in Sources */,
+				F0A5B5FB297FF88C0032DF38 /* BuyingAlbumCellViewModel.swift in Sources */,
+				041453AB25AF2A3200A97DD2 /* ImageConstant.swift in Sources */,
+				BCA13D3227B3D22500BD2B3D /* TextFieldWithImage.swift in Sources */,
+				B3283A4F29E735F600B32236 /* SubscriptionPlanViewModel.swift in Sources */,
+				E21BD58227E369E700863183 /* PasswordTextField.swift in Sources */,
+				E2CFF01727FD8F3600F16E88 /* SearchingSongTableViewCell.swift in Sources */,
+				E2A1852727F1B96F001129DC /* SocialSignInandSignUpViewController.swift in Sources */,
+				F045C4512942104A004EAEE9 /* SonglistTableCell.swift in Sources */,
+				04D261C42A0BA4EC0049ABF1 /* AppStoreResponse.swift in Sources */,
+				E206025C28053CE200459133 /* SongsTableViewCell.swift in Sources */,
+				E21E5A5228911BA900802286 /* CustomTabbarController.swift in Sources */,
+				BCDD882C283631A300595E2F /* YourMoodViewModel.swift in Sources */,
+				BC651AA5281A6A980033306F /* TrendingsSongViewModel.swift in Sources */,
+				E2A8953428C775990008E08E /* Playlist.swift in Sources */,
+				E28C35182817C4BE00322508 /* CategoryCollectionViewCell.swift in Sources */,
+				E21E5A5528911D4100802286 /* MiniPlayerViewController.swift in Sources */,
+				F08D504429703D8200C89749 /* ListeningSongTableCell.swift in Sources */,
+				BC722EAD256D164200961D44 /* URLModifier.swift in Sources */,
+				B3ABFDB42A1DE1CD00BB4B28 /* PreOrderModel.swift in Sources */,
+				BCA13D4B27B3F01F00BD2B3D /* MyDataClass.swift in Sources */,
+				BC9F3B1B282E322A0008DDAF /* ProfileUpdateViewController.swift in Sources */,
+				BCA13D4527B3EE7100BD2B3D /* BaseViewModel.swift in Sources */,
+				F0AFC8142972B77100F11D20 /* BuyingAlbumCell.swift in Sources */,
+				F045C4342941C0D1004EAEE9 /* PlaylistViewController.swift in Sources */,
+				F08785842948AD4700E11055 /* PurchasedAlbumcell.swift in Sources */,
+				E2CFF01A27FD97C300F16E88 /* Language.swift in Sources */,
+				E2A8953028C76B9E0008E08E /* ScreenOverlayViewController.swift in Sources */,
+				F0B43CE4296FD390007E3534 /* DownloadedSongViewController.swift in Sources */,
+				BC88DC3B281BA2950011B9DC /* ProfileListTableViewCell.swift in Sources */,
+				E29C6CAC2819470F00E9AB7F /* CategoryDetailViewController.swift in Sources */,
+				E2AE613727FC082E009C01BB /* OtpVerificationViewModel.swift in Sources */,
+				E2AE613827FC082E009C01BB /* OtpVerificationViewController.swift in Sources */,
+				F0B43CE1296FD299007E3534 /* ListeningHistoryViewModel.swift in Sources */,
+				E2F754AA2837855F00FF5D4C /* UnderDevelopmentViewController.swift in Sources */,
+				E2DDE873280441C500AC1FAD /* SignInViewModel.swift in Sources */,
+				E2C5AED0281A677C00628972 /* ArtistDetailViewController.swift in Sources */,
+				E2AE613127FC081A009C01BB /* ProfileSignUpViewModel.swift in Sources */,
+				0414539925AF285800A97DD2 /* UserDefaultUtils.swift in Sources */,
+				BCA13D4D27B3F0BD00BD2B3D /* Meta.swift in Sources */,
+				F045C43C2941F00A004EAEE9 /* PurchasedSongsViewController.swift in Sources */,
+				F045C4402941F044004EAEE9 /* FollowingArtistViewController.swift in Sources */,
+				0414539325AF27E900A97DD2 /* Utils.swift in Sources */,
+				BC722EB3256D164200961D44 /* DataManagerProtocol.swift in Sources */,
+				E20A458427E855E2007721BE /* SelectGender.swift in Sources */,
+				BC651A9328195B440033306F /* Artist.swift in Sources */,
+				BCA13D4927B3EFEB00BD2B3D /* Response.swift in Sources */,
+				BC4DA80F282E337000411BA5 /* ProfileSettingViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		BCCFE5D22569535A00FC46EB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BCCFE5D32569535A00FC46EB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		BCCFE5D72569535E00FC46EB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				BCCFE5D82569535E00FC46EB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		BCCFE5DB2569535E00FC46EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BCCFE5DC2569535E00FC46EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BCCFE5DE2569535E00FC46EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 09859F633A6CAFDE145F3BB0 /* Pods-QtheMusic.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Staging";
+				CODE_SIGN_ENTITLEMENTS = QtheMusic/QtheMusic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q5LV6C82TT;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q5LV6C82TT;
+				INFOPLIST_FILE = QtheMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techswivel.qthemusic.staging;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "Dev. Q the Music Staging";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Dev. Q the Music Staging";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BCCFE5DF2569535E00FC46EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CA7307C8302D52F807A35151 /* Pods-QtheMusic.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Production";
+				CODE_SIGN_ENTITLEMENTS = QtheMusic/QtheMusic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = Q5LV6C82TT;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q5LV6C82TT;
+				INFOPLIST_FILE = QtheMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techswivel.qthemusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "Dev. Q the Music Production";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Dist. Q the Music Production";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BCCFE5E22569539F00FC46EB /* Development */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Development;
+		};
+		BCCFE5E32569539F00FC46EB /* Development */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C724688A7CDA0491F029344 /* Pods-QtheMusic.development.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Development";
+				CODE_SIGN_ENTITLEMENTS = QtheMusic/QtheMusic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Q5LV6C82TT;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q5LV6C82TT;
+				INFOPLIST_FILE = QtheMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techswivel.qthemusic.development;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "Dev. Q the Music Development";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Dev. Q the Music Development";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Development;
+		};
+		BCCFE5E4256953B500FC46EB /* Staging */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Staging;
+		};
+		BCCFE5E5256953B500FC46EB /* Staging */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 06F042996FEB5302E5BCC866 /* Pods-QtheMusic.staging.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Staging";
+				CODE_SIGN_ENTITLEMENTS = QtheMusic/QtheMusic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Q5LV6C82TT;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q5LV6C82TT;
+				INFOPLIST_FILE = QtheMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techswivel.qthemusic.staging;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "Dev. Q the Music Staging";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Dev. Q the Music Staging";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Staging;
+		};
+		BCCFE5E6256953CD00FC46EB /* Production */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Production;
+		};
+		BCCFE5E7256953CD00FC46EB /* Production */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 118F5EE24C5470CE375D1BEF /* Pods-QtheMusic.production.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Production";
+				CODE_SIGN_ENTITLEMENTS = QtheMusic/QtheMusic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = Q5LV6C82TT;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q5LV6C82TT;
+				INFOPLIST_FILE = QtheMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techswivel.qthemusic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "Dist. Q the Music Production";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Dist. Q the Music Production";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Production;
+		};
+		BCCFE5E8256953DA00FC46EB /* Acceptance */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Acceptance;
+		};
+		BCCFE5E9256953DA00FC46EB /* Acceptance */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7F78C2FBEDA74539599690B0 /* Pods-QtheMusic.acceptance.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon-Acceptance";
+				CODE_SIGN_ENTITLEMENTS = QtheMusic/QtheMusic.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q5LV6C82TT;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = Q5LV6C82TT;
+				INFOPLIST_FILE = QtheMusic/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.techswivel.qthemusic.acceptance;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "Dist. Q the Music Acceptance";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Dev. Q the Music Acceptance";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Acceptance;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BCCFE5C42569535A00FC46EB /* Build configuration list for PBXProject "QtheMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCCFE5DB2569535E00FC46EB /* Debug */,
+				BCCFE5E4256953B500FC46EB /* Staging */,
+				BCCFE5E22569539F00FC46EB /* Development */,
+				BCCFE5DC2569535E00FC46EB /* Release */,
+				BCCFE5E8256953DA00FC46EB /* Acceptance */,
+				BCCFE5E6256953CD00FC46EB /* Production */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BCCFE5DD2569535E00FC46EB /* Build configuration list for PBXNativeTarget "QtheMusic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BCCFE5DE2569535E00FC46EB /* Debug */,
+				BCCFE5E5256953B500FC46EB /* Staging */,
+				BCCFE5E32569539F00FC46EB /* Development */,
+				BCCFE5DF2569535E00FC46EB /* Release */,
+				BCCFE5E9256953DA00FC46EB /* Acceptance */,
+				BCCFE5E7256953CD00FC46EB /* Production */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BCCFE5C12569535A00FC46EB /* Project object */;
+}

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" reuseIdentifier="SongsCollectionViewCellIdentifier" id="gTV-IL-0wX" customClass="SongsCollectionViewCell" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="136" height="161"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="136" height="161"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="aLi-4Z-rbX">
+                        <rect key="frame" x="0.0" y="0.0" width="136" height="126"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Life On Mars" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Syb-v9-MHV">
+                        <rect key="frame" x="0.0" y="132" width="136" height="18"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="blp-zU-yAy">
+                        <rect key="frame" x="58" y="53" width="20" height="20"/>
+                        <color key="color" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="NO"/>
+                        </userDefinedRuntimeAttributes>
+                    </activityIndicatorView>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="aLi-4Z-rbX" secondAttribute="bottom" constant="35" id="1Rl-dE-SMe"/>
+                <constraint firstItem="aLi-4Z-rbX" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="54t-dt-N9G"/>
+                <constraint firstItem="blp-zU-yAy" firstAttribute="centerX" secondItem="aLi-4Z-rbX" secondAttribute="centerX" id="D6W-wM-ySB"/>
+                <constraint firstItem="Syb-v9-MHV" firstAttribute="top" secondItem="aLi-4Z-rbX" secondAttribute="bottom" constant="6" id="VJP-fs-Gd3"/>
+                <constraint firstItem="blp-zU-yAy" firstAttribute="centerY" secondItem="aLi-4Z-rbX" secondAttribute="centerY" id="jIL-rz-HW1"/>
+                <constraint firstItem="aLi-4Z-rbX" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="lM6-rj-Ojc"/>
+                <constraint firstAttribute="trailing" secondItem="aLi-4Z-rbX" secondAttribute="trailing" id="mfA-5g-ezD"/>
+                <constraint firstItem="Syb-v9-MHV" firstAttribute="leading" secondItem="aLi-4Z-rbX" secondAttribute="leading" id="pch-ih-iO8"/>
+                <constraint firstItem="Syb-v9-MHV" firstAttribute="trailing" secondItem="aLi-4Z-rbX" secondAttribute="trailing" id="ztw-0q-pjH"/>
+            </constraints>
+            <size key="customSize" width="136" height="161"/>
+            <connections>
+                <outlet property="activityIndicator" destination="blp-zU-yAy" id="Abh-d2-lvs"/>
+                <outlet property="songImage" destination="aLi-4Z-rbX" id="gZK-Jl-uLo"/>
+                <outlet property="songTitle" destination="Syb-v9-MHV" id="hcx-Tq-Sq5"/>
+            </connections>
+            <point key="canvasLocation" x="194.20289855072465" y="100.78125"/>
+        </collectionViewCell>
+    </objects>
+</document>

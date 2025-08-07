@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="WhyWeAreAsking" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="1I0-o4-UfP">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                </imageView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Bcq-pu-PYe">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <connections>
+                        <action selector="closeBtnPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="BxE-Ql-DXZ"/>
+                    </connections>
+                </button>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Vnk-Oi-AUR">
+                    <rect key="frame" x="20.5" y="359" width="373" height="178"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="KRt-wJ-NJn">
+                            <rect key="frame" x="107" y="40" width="159" height="21"/>
+                            <attributedString key="attributedText">
+                                <fragment content="Why we are asking?">
+                                    <attributes>
+                                        <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <font key="NSFont" metaFont="system" size="18"/>
+                                    </attributes>
+                                </fragment>
+                            </attributedString>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hNp-jx-VvU">
+                            <rect key="frame" x="20" y="71" width="333" height="67"/>
+                            <attributedString key="attributedText">
+                                <fragment>
+                                    <string key="content">We ask for your address to improve your experience within our App and to know where to ship your items purchased within the App. Please read our Terms of Use for more detail.</string>
+                                    <attributes>
+                                        <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <font key="NSFont" metaFont="system" size="14"/>
+                                        <paragraphStyle key="NSParagraphStyle" alignment="center" lineBreakMode="wordWrapping" baseWritingDirection="natural" tighteningFactorForTruncation="0.0"/>
+                                    </attributes>
+                                </fragment>
+                            </attributedString>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="hNp-jx-VvU" firstAttribute="top" secondItem="KRt-wJ-NJn" secondAttribute="bottom" constant="10" id="A76-t3-hiQ"/>
+                        <constraint firstItem="KRt-wJ-NJn" firstAttribute="top" secondItem="Vnk-Oi-AUR" secondAttribute="top" constant="40" id="FtL-hZ-Llj"/>
+                        <constraint firstItem="hNp-jx-VvU" firstAttribute="leading" secondItem="Vnk-Oi-AUR" secondAttribute="leading" constant="20" id="Gme-7x-PtN"/>
+                        <constraint firstAttribute="trailing" secondItem="hNp-jx-VvU" secondAttribute="trailing" constant="20" id="Itl-Ze-qwf"/>
+                        <constraint firstAttribute="height" priority="250" constant="150" id="LmT-MG-oHg"/>
+                        <constraint firstAttribute="bottom" secondItem="hNp-jx-VvU" secondAttribute="bottom" constant="40" id="Sn4-BS-pVD"/>
+                        <constraint firstItem="KRt-wJ-NJn" firstAttribute="centerX" secondItem="Vnk-Oi-AUR" secondAttribute="centerX" id="ik0-nj-Vxt"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="Bcq-pu-PYe" firstAttribute="leading" secondItem="1I0-o4-UfP" secondAttribute="leading" id="4kC-32-Luv"/>
+                <constraint firstItem="Vnk-Oi-AUR" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="Dgb-7u-ofo"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="1I0-o4-UfP" secondAttribute="trailing" id="DpD-EY-hrb"/>
+                <constraint firstItem="Vnk-Oi-AUR" firstAttribute="width" secondItem="iN0-l3-epB" secondAttribute="width" multiplier="0.9" id="HP3-Bh-Zvw"/>
+                <constraint firstItem="Bcq-pu-PYe" firstAttribute="bottom" secondItem="1I0-o4-UfP" secondAttribute="bottom" id="MCa-ZE-q6V"/>
+                <constraint firstAttribute="bottom" secondItem="1I0-o4-UfP" secondAttribute="bottom" id="MZ4-Bx-gO9"/>
+                <constraint firstItem="Bcq-pu-PYe" firstAttribute="trailing" secondItem="1I0-o4-UfP" secondAttribute="trailing" id="a6w-6p-iek"/>
+                <constraint firstItem="Vnk-Oi-AUR" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="agg-49-Slb"/>
+                <constraint firstItem="1I0-o4-UfP" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="cB7-12-Bfw"/>
+                <constraint firstItem="1I0-o4-UfP" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="vD7-9Z-j0l"/>
+                <constraint firstItem="Bcq-pu-PYe" firstAttribute="top" secondItem="1I0-o4-UfP" secondAttribute="top" id="vmj-1q-zyw"/>
+            </constraints>
+            <connections>
+                <outlet property="backgroundView" destination="1I0-o4-UfP" id="Hpf-x0-W2G"/>
+                <outlet property="innerBackgroundView" destination="Vnk-Oi-AUR" id="MZe-dw-Muq"/>
+            </connections>
+            <point key="canvasLocation" x="131.8840579710145" y="113.83928571428571"/>
+        </view>
+    </objects>
+</document>

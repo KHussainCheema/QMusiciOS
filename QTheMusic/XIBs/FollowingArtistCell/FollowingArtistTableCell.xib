@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="65" id="yYM-X1-r0d" customClass="FollowingArtistTableCell" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="65"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="yYM-X1-r0d" id="Co1-He-mli">
+                <rect key="frame" x="0.0" y="0.0" width="393" height="65"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Bt3-Xl-G2l">
+                        <rect key="frame" x="10" y="10" width="73.5" height="50"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="73.5" id="dRm-2d-6KW"/>
+                            <constraint firstAttribute="height" constant="50" id="kPl-v0-YT9"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wRF-JW-4aS">
+                        <rect key="frame" x="93" y="22" width="41.5" height="21"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="aFM-1d-81i">
+                        <rect key="frame" x="302.5" y="10" width="80.5" height="35"/>
+                        <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="35" id="XYM-nr-Sza"/>
+                        </constraints>
+                        <state key="normal" title="Button"/>
+                        <buttonConfiguration key="configuration" style="tinted" title="Unfollow" cornerStyle="small" titleAlignment="automatic">
+                            <color key="baseForegroundColor" systemColor="systemGreenColor"/>
+                            <color key="baseBackgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        </buttonConfiguration>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                        <connections>
+                            <action selector="unfollowBtnWith_sender:" destination="yYM-X1-r0d" eventType="touchUpInside" id="fmf-Ub-v9N"/>
+                        </connections>
+                    </button>
+                    <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="zB8-5C-Y8B">
+                        <rect key="frame" x="37" y="25" width="20" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="20" id="N7P-fA-41x"/>
+                            <constraint firstAttribute="height" constant="20" id="ihk-bf-17n"/>
+                        </constraints>
+                    </activityIndicatorView>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="wRF-JW-4aS" firstAttribute="leading" secondItem="Bt3-Xl-G2l" secondAttribute="trailing" constant="9.5" id="2fL-2a-GKl"/>
+                    <constraint firstItem="zB8-5C-Y8B" firstAttribute="centerX" secondItem="Bt3-Xl-G2l" secondAttribute="centerX" id="7ZP-re-cHZ"/>
+                    <constraint firstItem="zB8-5C-Y8B" firstAttribute="centerY" secondItem="Bt3-Xl-G2l" secondAttribute="centerY" id="NNg-4b-NyL"/>
+                    <constraint firstItem="wRF-JW-4aS" firstAttribute="top" secondItem="Co1-He-mli" secondAttribute="top" constant="22" id="Pbz-4o-anY"/>
+                    <constraint firstAttribute="trailing" secondItem="aFM-1d-81i" secondAttribute="trailing" constant="10" id="XAZ-dI-F0t"/>
+                    <constraint firstAttribute="bottom" secondItem="aFM-1d-81i" secondAttribute="bottom" constant="10" id="bSL-dp-Zyy"/>
+                    <constraint firstItem="Bt3-Xl-G2l" firstAttribute="leading" secondItem="Co1-He-mli" secondAttribute="leading" constant="10" id="dO8-H7-za0"/>
+                    <constraint firstItem="Bt3-Xl-G2l" firstAttribute="top" secondItem="Co1-He-mli" secondAttribute="top" constant="10" id="w7Q-a7-99C"/>
+                    <constraint firstItem="aFM-1d-81i" firstAttribute="top" secondItem="Co1-He-mli" secondAttribute="top" constant="10" id="xgF-ry-NXD"/>
+                </constraints>
+                <userDefinedRuntimeAttributes>
+                    <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                </userDefinedRuntimeAttributes>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="activityIndicator" destination="zB8-5C-Y8B" id="Dde-g2-s3P"/>
+                <outlet property="artistName" destination="wRF-JW-4aS" id="iJl-y5-Xoe"/>
+                <outlet property="artistPicture" destination="Bt3-Xl-G2l" id="bqw-EY-fED"/>
+                <outlet property="unfollowBtn" destination="aFM-1d-81i" id="xbf-fy-H3e"/>
+            </connections>
+            <point key="canvasLocation" x="64.885496183206101" y="51.056338028169016"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156862745098" green="0.7803921568627451" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

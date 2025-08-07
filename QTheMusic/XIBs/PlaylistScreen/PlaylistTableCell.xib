@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="20037" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="20020"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="75" id="odM-12-Z5o" customClass="PlaylistTableCell" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="376" height="75"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="odM-12-Z5o" id="eLL-aL-wz4">
+                <rect key="frame" x="0.0" y="0.0" width="376" height="75"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="PlayListMusic" translatesAutoresizingMaskIntoConstraints="NO" id="IkL-C9-OgH">
+                        <rect key="frame" x="5" y="10" width="60" height="60"/>
+                        <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="60" id="CF9-MC-4K8"/>
+                            <constraint firstAttribute="width" constant="60" id="taY-OJ-5dL"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yud-n0-kOp">
+                        <rect key="frame" x="85" y="10" width="41.5" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="QOZ-xR-6yx"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="uDg-1s-8YZ">
+                        <rect key="frame" x="85" y="38" width="41.5" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="yHD-6T-13m"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" red="0.3294117647" green="0.3294117647" blue="0.3294117647" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="uDg-1s-8YZ" secondAttribute="bottom" constant="10" id="49f-7z-KDc"/>
+                    <constraint firstItem="yud-n0-kOp" firstAttribute="top" secondItem="eLL-aL-wz4" secondAttribute="top" constant="10" id="6Zd-rP-jJ0"/>
+                    <constraint firstItem="IkL-C9-OgH" firstAttribute="leading" secondItem="eLL-aL-wz4" secondAttribute="leading" constant="5" id="Dnw-No-IzP"/>
+                    <constraint firstItem="yud-n0-kOp" firstAttribute="leading" secondItem="IkL-C9-OgH" secondAttribute="trailing" constant="20" id="Dqu-Ut-ni7"/>
+                    <constraint firstItem="IkL-C9-OgH" firstAttribute="top" secondItem="eLL-aL-wz4" secondAttribute="top" constant="10" id="Lxk-xA-Mff"/>
+                    <constraint firstItem="uDg-1s-8YZ" firstAttribute="top" secondItem="yud-n0-kOp" secondAttribute="bottom" constant="8" id="hAw-4e-nQL"/>
+                    <constraint firstItem="uDg-1s-8YZ" firstAttribute="top" secondItem="yud-n0-kOp" secondAttribute="bottom" constant="8" id="pdz-Vj-fpX"/>
+                    <constraint firstItem="uDg-1s-8YZ" firstAttribute="leading" secondItem="yud-n0-kOp" secondAttribute="leading" id="sbY-Sb-Pow"/>
+                </constraints>
+                <userDefinedRuntimeAttributes>
+                    <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                </userDefinedRuntimeAttributes>
+            </tableViewCellContentView>
+            <userDefinedRuntimeAttributes>
+                <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+            </userDefinedRuntimeAttributes>
+            <connections>
+                <outlet property="noofSong" destination="uDg-1s-8YZ" id="WQ1-BW-KdY"/>
+                <outlet property="playlistTitle" destination="yud-n0-kOp" id="P39-lN-lsR"/>
+                <outlet property="songsImage" destination="IkL-C9-OgH" id="Djr-ix-crp"/>
+            </connections>
+            <point key="canvasLocation" x="181.15942028985509" y="-5.0223214285714279"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="PlayListMusic" width="60" height="60"/>
+    </resources>
+</document>

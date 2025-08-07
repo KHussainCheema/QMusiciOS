@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell clipsSubviews="YES" contentMode="scaleToFill" preservesSuperviewLayoutMargins="YES" selectionStyle="default" indentationWidth="10" rowHeight="68" id="lKN-sA-iH7" customClass="ListeningSongTableCell" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="321" height="68"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" preservesSuperviewLayoutMargins="YES" insetsLayoutMarginsFromSafeArea="NO" tableViewCell="lKN-sA-iH7" id="X5x-Bg-TGb">
+                <rect key="frame" x="0.0" y="0.0" width="321" height="68"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="knt-F5-UZ7">
+                        <rect key="frame" x="0.0" y="13" width="40" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="40" id="QJf-UI-Zfh"/>
+                            <constraint firstAttribute="width" constant="40" id="ggb-5A-zUU"/>
+                        </constraints>
+                    </imageView>
+                    <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="Bp8-0m-Bir">
+                        <rect key="frame" x="10" y="23" width="20" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="20" id="jbe-79-Whv"/>
+                            <constraint firstAttribute="height" constant="20" id="wdk-Lv-Usz"/>
+                        </constraints>
+                        <color key="color" red="1" green="0.14913141730000001" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </activityIndicatorView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="K45-UY-bnG">
+                        <rect key="frame" x="49" y="15" width="262" height="17"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="HAP-S0-TYO">
+                        <rect key="frame" x="49" y="34" width="262" height="17"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                        <color key="textColor" red="0.48424856700000002" green="0.5" blue="0.48785558179999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="K45-UY-bnG" firstAttribute="leading" secondItem="Bp8-0m-Bir" secondAttribute="trailing" constant="19" id="7Ua-BL-4v3"/>
+                    <constraint firstItem="Bp8-0m-Bir" firstAttribute="top" secondItem="X5x-Bg-TGb" secondAttribute="top" constant="23" id="918-tK-qh4"/>
+                    <constraint firstAttribute="trailing" secondItem="K45-UY-bnG" secondAttribute="trailing" constant="10" id="BEd-PP-Qlu"/>
+                    <constraint firstAttribute="trailing" secondItem="HAP-S0-TYO" secondAttribute="trailing" constant="10" id="CRg-4Z-JRi"/>
+                    <constraint firstItem="knt-F5-UZ7" firstAttribute="top" secondItem="X5x-Bg-TGb" secondAttribute="top" constant="13" id="QVn-iS-Unj"/>
+                    <constraint firstItem="HAP-S0-TYO" firstAttribute="top" secondItem="K45-UY-bnG" secondAttribute="bottom" constant="2" id="Tcc-jQ-W9U"/>
+                    <constraint firstItem="HAP-S0-TYO" firstAttribute="leading" secondItem="knt-F5-UZ7" secondAttribute="trailing" constant="9" id="W5r-uq-7n3"/>
+                    <constraint firstAttribute="bottom" secondItem="knt-F5-UZ7" secondAttribute="bottom" constant="15" id="Yxg-uC-Del"/>
+                    <constraint firstItem="K45-UY-bnG" firstAttribute="leading" secondItem="knt-F5-UZ7" secondAttribute="trailing" constant="9" id="ZhM-Si-PvJ"/>
+                    <constraint firstItem="K45-UY-bnG" firstAttribute="leading" secondItem="knt-F5-UZ7" secondAttribute="trailing" constant="9" id="fsr-iV-29z"/>
+                    <constraint firstAttribute="bottom" secondItem="Bp8-0m-Bir" secondAttribute="bottom" constant="25" id="pjF-Ci-6Tr"/>
+                    <constraint firstItem="HAP-S0-TYO" firstAttribute="top" secondItem="K45-UY-bnG" secondAttribute="bottom" constant="2" id="qlL-dd-FIP"/>
+                    <constraint firstItem="K45-UY-bnG" firstAttribute="top" secondItem="X5x-Bg-TGb" secondAttribute="top" constant="15" id="tAE-zo-rMD"/>
+                    <constraint firstItem="Bp8-0m-Bir" firstAttribute="leading" secondItem="X5x-Bg-TGb" secondAttribute="leading" constant="10" id="uQe-Pr-CsU"/>
+                    <constraint firstItem="knt-F5-UZ7" firstAttribute="leading" secondItem="X5x-Bg-TGb" secondAttribute="leading" id="una-BF-guh"/>
+                    <constraint firstAttribute="bottom" secondItem="HAP-S0-TYO" secondAttribute="bottom" constant="17" id="vXL-ph-X1q"/>
+                </constraints>
+                <userDefinedRuntimeAttributes>
+                    <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                </userDefinedRuntimeAttributes>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <connections>
+                <outlet property="activityLoader" destination="Bp8-0m-Bir" id="Elz-0D-VPR"/>
+                <outlet property="descriptionlbl" destination="HAP-S0-TYO" id="1Xs-j8-6ZH"/>
+                <outlet property="photoImage" destination="knt-F5-UZ7" id="vjD-Es-ng7"/>
+                <outlet property="titleLabel" destination="K45-UY-bnG" id="GCy-r3-h7D"/>
+            </connections>
+            <point key="canvasLocation" x="28.244274809160306" y="38.732394366197184"/>
+        </tableViewCell>
+    </objects>
+</document>

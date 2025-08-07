@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" ambiguous="YES" id="XVH-fE-vdc" customClass="ListeningHistoryView" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <subviews>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" ambiguous="YES" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="mUd-rN-y1u">
+                    <rect key="frame" x="25" y="69" width="343" height="50"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="364" id="1Ay-ux-Aiq"/>
+                        <constraint firstAttribute="height" constant="50" id="B0t-BT-RKo"/>
+                        <constraint firstAttribute="width" constant="343" id="uNU-j8-fue"/>
+                    </constraints>
+                    <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="wJb-eE-B5M">
+                        <size key="itemSize" width="128" height="128"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                </collectionView>
+                <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" ambiguous="YES" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="LiR-ts-307">
+                    <rect key="frame" x="25" y="139" width="343" height="679"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <collectionViewFlowLayout key="collectionViewLayout" minimumLineSpacing="10" minimumInteritemSpacing="10" id="nwq-I5-QsX">
+                        <size key="itemSize" width="128" height="128"/>
+                        <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                        <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                        <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                    </collectionViewFlowLayout>
+                </collectionView>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" ambiguous="YES" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="YMY-qh-0af">
+                    <rect key="frame" x="25" y="139" width="343" height="679"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="343" id="RPG-wf-37E"/>
+                    </constraints>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="TDB-Hk-uLY"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="YMY-qh-0af" secondAttribute="trailing" constant="25" id="1s4-0V-ToF"/>
+                <constraint firstItem="YMY-qh-0af" firstAttribute="bottom" secondItem="LiR-ts-307" secondAttribute="bottom" id="2xM-jy-DGA"/>
+                <constraint firstItem="YMY-qh-0af" firstAttribute="leading" secondItem="TDB-Hk-uLY" secondAttribute="leading" constant="25" id="9Ng-yw-mi3"/>
+                <constraint firstItem="YMY-qh-0af" firstAttribute="top" secondItem="mUd-rN-y1u" secondAttribute="bottom" constant="20" id="A6K-6R-Jec"/>
+                <constraint firstItem="LiR-ts-307" firstAttribute="leading" secondItem="TDB-Hk-uLY" secondAttribute="leading" constant="25" id="RIh-4D-x5A"/>
+                <constraint firstItem="LiR-ts-307" firstAttribute="top" secondItem="mUd-rN-y1u" secondAttribute="bottom" constant="20" id="XCy-FV-vv9"/>
+                <constraint firstItem="mUd-rN-y1u" firstAttribute="leading" secondItem="TDB-Hk-uLY" secondAttribute="leading" constant="25" id="Ypf-pI-HPA"/>
+                <constraint firstItem="TDB-Hk-uLY" firstAttribute="trailing" secondItem="mUd-rN-y1u" secondAttribute="trailing" constant="25" id="hes-kX-RYZ"/>
+                <constraint firstItem="mUd-rN-y1u" firstAttribute="top" secondItem="TDB-Hk-uLY" secondAttribute="top" constant="10" id="iyY-WB-J8X"/>
+                <constraint firstAttribute="trailing" secondItem="LiR-ts-307" secondAttribute="trailing" constant="25" id="ktM-jQ-9sS"/>
+                <constraint firstItem="TDB-Hk-uLY" firstAttribute="bottom" secondItem="YMY-qh-0af" secondAttribute="bottom" id="rZF-fH-sf7"/>
+            </constraints>
+            <connections>
+                <outlet property="albumsArtistCollectionView" destination="LiR-ts-307" id="Udu-yr-7ZD"/>
+                <outlet property="recentlyPlayedCategoryCollectionView" destination="mUd-rN-y1u" id="X4h-xn-9ud"/>
+                <outlet property="songsTableView" destination="YMY-qh-0af" id="SkS-bk-ysB"/>
+            </connections>
+            <point key="canvasLocation" x="-83.206106870229007" y="-20.422535211267608"/>
+        </view>
+    </objects>
+</document>

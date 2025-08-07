@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="SongAndAlbumUnlockingScreen" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="9Db-Dm-FHh">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.39662665562913907" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="8AF-g1-qhB">
+                    <rect key="frame" x="20.5" y="193" width="373" height="510"/>
+                    <subviews>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Xmd-ez-3Tc">
+                            <rect key="frame" x="136.5" y="27" width="100" height="100"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="100" id="LXw-jo-VEy"/>
+                                <constraint firstAttribute="height" constant="100" id="Pqb-uU-BJU"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Master Blaster (Jammin’)" textAlignment="natural" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qmG-It-Kec">
+                            <rect key="frame" x="104.5" y="135" width="164.5" height="16"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="13"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="This is a Premium Album." textAlignment="natural" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="1NX-Pq-MaL">
+                            <rect key="frame" x="58" y="195" width="257" height="27"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="22"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="characterWrap" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YQg-nX-HGC">
+                            <rect key="frame" x="48.5" y="233" width="276.5" height="36"/>
+                            <string key="text">Unlock this song by paying the album 
+creator.</string>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="15"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SXN-I2-lDG">
+                            <rect key="frame" x="102.5" y="311" width="168" height="40"/>
+                            <color key="backgroundColor" red="0.72941176470588232" green="0.0039215686274509803" blue="0.10196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="AIn-EL-LHL"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal">
+                                <color key="titleColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="payNowBtnPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="fan-1J-f5K"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Terms &amp; Conditions applies." textAlignment="natural" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="924-t4-4l6">
+                            <rect key="frame" x="102" y="373" width="169" height="15"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="If you want to get discount then" textAlignment="natural" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="dnr-64-TkM">
+                            <rect key="frame" x="91" y="396" width="191" height="14.5"/>
+                            <fontDescription key="fontDescription" type="boldSystem" pointSize="12"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iYF-XI-ahr">
+                            <rect key="frame" x="102.5" y="445.5" width="168" height="40"/>
+                            <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="15"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Buy a Plan">
+                                <color key="titleColor" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="buyAPlanBtnPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="2jC-5Y-LEP"/>
+                            </connections>
+                        </button>
+                        <activityIndicatorView opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="Rv9-Th-z2x">
+                            <rect key="frame" x="176.5" y="67" width="20" height="20"/>
+                        </activityIndicatorView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="GgZ-y1-yjX">
+                            <rect key="frame" x="343" y="10" width="20" height="20"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="20" id="QWt-uy-2i2"/>
+                                <constraint firstAttribute="width" constant="20" id="o2U-FT-e3n"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="close"/>
+                            <connections>
+                                <action selector="closeBtnPRessed:" destination="iN0-l3-epB" eventType="touchUpInside" id="rmj-xM-2N9"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" red="0.99607843137254903" green="0.80000000000000004" blue="0.34901960784313724" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                    <constraints>
+                        <constraint firstItem="GgZ-y1-yjX" firstAttribute="top" secondItem="8AF-g1-qhB" secondAttribute="top" constant="10" id="05k-w1-xvz"/>
+                        <constraint firstItem="iYF-XI-ahr" firstAttribute="trailing" secondItem="SXN-I2-lDG" secondAttribute="trailing" id="0Te-qH-1KQ"/>
+                        <constraint firstItem="Rv9-Th-z2x" firstAttribute="centerY" secondItem="Xmd-ez-3Tc" secondAttribute="centerY" id="1Fr-0K-oOw"/>
+                        <constraint firstItem="iYF-XI-ahr" firstAttribute="leading" secondItem="SXN-I2-lDG" secondAttribute="leading" id="1vI-iK-PD3"/>
+                        <constraint firstItem="SXN-I2-lDG" firstAttribute="width" secondItem="8AF-g1-qhB" secondAttribute="width" multiplier="0.45" id="4OR-x5-8XI"/>
+                        <constraint firstItem="qmG-It-Kec" firstAttribute="top" secondItem="Xmd-ez-3Tc" secondAttribute="bottom" constant="8" symbolic="YES" id="4x8-vw-BWV"/>
+                        <constraint firstItem="1NX-Pq-MaL" firstAttribute="centerX" secondItem="qmG-It-Kec" secondAttribute="centerX" id="6Ec-B8-Hf1"/>
+                        <constraint firstItem="1NX-Pq-MaL" firstAttribute="top" secondItem="qmG-It-Kec" secondAttribute="bottom" constant="44" id="83T-0y-Eq5"/>
+                        <constraint firstItem="iYF-XI-ahr" firstAttribute="height" secondItem="SXN-I2-lDG" secondAttribute="height" id="8HY-B8-Unm"/>
+                        <constraint firstItem="924-t4-4l6" firstAttribute="top" secondItem="SXN-I2-lDG" secondAttribute="bottom" constant="22" id="DNE-nj-G6u"/>
+                        <constraint firstItem="SXN-I2-lDG" firstAttribute="centerX" secondItem="YQg-nX-HGC" secondAttribute="centerX" id="FMn-4g-dLZ"/>
+                        <constraint firstAttribute="height" constant="510" id="FSK-W1-Aa9"/>
+                        <constraint firstItem="Xmd-ez-3Tc" firstAttribute="centerX" secondItem="8AF-g1-qhB" secondAttribute="centerX" id="Hmd-SA-piv"/>
+                        <constraint firstItem="YQg-nX-HGC" firstAttribute="centerX" secondItem="1NX-Pq-MaL" secondAttribute="centerX" id="JAb-E1-TsF"/>
+                        <constraint firstItem="Xmd-ez-3Tc" firstAttribute="top" secondItem="8AF-g1-qhB" secondAttribute="top" constant="27" id="Qvn-Qg-bi3"/>
+                        <constraint firstAttribute="trailing" secondItem="GgZ-y1-yjX" secondAttribute="trailing" constant="10" id="VUY-fw-gP7"/>
+                        <constraint firstItem="iYF-XI-ahr" firstAttribute="top" secondItem="dnr-64-TkM" secondAttribute="bottom" constant="35" id="VpE-gy-adR"/>
+                        <constraint firstItem="924-t4-4l6" firstAttribute="centerX" secondItem="SXN-I2-lDG" secondAttribute="centerX" id="XVg-1z-Akp"/>
+                        <constraint firstItem="dnr-64-TkM" firstAttribute="top" secondItem="924-t4-4l6" secondAttribute="bottom" constant="8" symbolic="YES" id="h4r-WN-vf2"/>
+                        <constraint firstItem="Rv9-Th-z2x" firstAttribute="centerX" secondItem="Xmd-ez-3Tc" secondAttribute="centerX" id="hvi-cg-yXY"/>
+                        <constraint firstItem="SXN-I2-lDG" firstAttribute="top" secondItem="YQg-nX-HGC" secondAttribute="bottom" constant="42" id="mjg-tH-lQE"/>
+                        <constraint firstItem="YQg-nX-HGC" firstAttribute="top" secondItem="1NX-Pq-MaL" secondAttribute="bottom" constant="11" id="p2B-b5-iid"/>
+                        <constraint firstItem="iYF-XI-ahr" firstAttribute="width" secondItem="SXN-I2-lDG" secondAttribute="width" id="tU3-QU-NBJ"/>
+                        <constraint firstItem="dnr-64-TkM" firstAttribute="centerX" secondItem="924-t4-4l6" secondAttribute="centerX" id="tt5-mh-fW3"/>
+                        <constraint firstItem="qmG-It-Kec" firstAttribute="centerX" secondItem="Xmd-ez-3Tc" secondAttribute="centerX" id="xsL-HU-6Ma"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="9Db-Dm-FHh" secondAttribute="bottom" id="FHc-cy-daB"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="9Db-Dm-FHh" secondAttribute="trailing" id="JF8-9d-hsH"/>
+                <constraint firstItem="9Db-Dm-FHh" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="X6O-oz-cCW"/>
+                <constraint firstItem="8AF-g1-qhB" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="ed0-A0-vlF"/>
+                <constraint firstItem="8AF-g1-qhB" firstAttribute="width" secondItem="iN0-l3-epB" secondAttribute="width" multiplier="0.9" id="ggN-WI-Wwb"/>
+                <constraint firstItem="8AF-g1-qhB" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="i0a-Fq-sl7"/>
+                <constraint firstItem="9Db-Dm-FHh" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="otb-FX-uhj"/>
+            </constraints>
+            <connections>
+                <outlet property="buyAPlanBtn" destination="iYF-XI-ahr" id="NsP-ZZ-pCc"/>
+                <outlet property="containerView" destination="8AF-g1-qhB" id="NFK-qZ-skx"/>
+                <outlet property="isPremiumLabel" destination="1NX-Pq-MaL" id="P6x-Xs-TQ5"/>
+                <outlet property="outerView" destination="9Db-Dm-FHh" id="FJc-6T-wJe"/>
+                <outlet property="payNowBtn" destination="SXN-I2-lDG" id="3gc-UA-aim"/>
+                <outlet property="premiumDetailLabel" destination="YQg-nX-HGC" id="Yyh-SZ-GGr"/>
+                <outlet property="songCoverImageView" destination="Xmd-ez-3Tc" id="Gn3-NZ-dIK"/>
+                <outlet property="songImageActivityIndicator" destination="Rv9-Th-z2x" id="833-ao-dUq"/>
+                <outlet property="songName" destination="qmG-It-Kec" id="Y3W-sf-gJt"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="113.83928571428571"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="close" width="15" height="15.5"/>
+    </resources>
+</document>

@@ -1,0 +1,15 @@
+/* 
+  Localize.strings
+  Base iOS Project
+
+  Created by Hammad Hassan on 09/02/2022.
+  Copyright © 2022 TechSwivel. All rights reserved.
+*/
+
+/* Reference Link for Localization String:
+ https://blog.devgenius.io/how-to-easily-localize-your-app-strings-in-swift-fa28a380217b
+ */
+
+"ViewController_Label_Hello" = "Hello";
+
+

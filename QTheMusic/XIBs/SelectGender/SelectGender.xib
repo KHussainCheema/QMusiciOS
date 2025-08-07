@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19455" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19454"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="SelectGender" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView opaque="NO" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="xeZ-G7-OAa">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </imageView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="yyq-Kw-aG6">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <connections>
+                        <action selector="closeBtnPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="A4o-eX-w4R"/>
+                    </connections>
+                </button>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="kAJ-jf-QzT">
+                    <rect key="frame" x="41.5" y="290.5" width="331" height="315"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="W8S-bV-Gi1">
+                            <rect key="frame" x="20" y="95" width="139" height="50"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="587-Zr-YoL">
+                                    <rect key="frame" x="39" y="16.5" width="61" height="17"/>
+                                    <attributedString key="attributedText">
+                                        <fragment content="Male">
+                                            <attributes>
+                                                <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <font key="NSFont" metaFont="system" size="14"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="x85-bv-3NA" customClass="CheckBox" customModule="QtheMusic" customModuleProvider="target">
+                                    <rect key="frame" x="11" y="12.5" width="25" height="25"/>
+                                    <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                    <color key="tintColor" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <constraints>
+                                        <constraint firstAttribute="width" constant="25" id="Yp7-Ma-m4L"/>
+                                        <constraint firstAttribute="height" constant="25" id="pba-bT-PLu"/>
+                                    </constraints>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="uncheckedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkmarkColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="maleCheckMarkPressed:" destination="iN0-l3-epB" eventType="valueChanged" id="Em8-uR-o3s"/>
+                                    </connections>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="587-Zr-YoL" firstAttribute="centerX" secondItem="W8S-bV-Gi1" secondAttribute="centerX" id="56u-py-USe"/>
+                                <constraint firstItem="x85-bv-3NA" firstAttribute="leading" secondItem="W8S-bV-Gi1" secondAttribute="leading" constant="11" id="AHV-BJ-5rJ"/>
+                                <constraint firstItem="587-Zr-YoL" firstAttribute="centerY" secondItem="x85-bv-3NA" secondAttribute="centerY" id="ROB-d8-4kG"/>
+                                <constraint firstItem="587-Zr-YoL" firstAttribute="leading" secondItem="x85-bv-3NA" secondAttribute="trailing" constant="3" id="bvF-yJ-sZe"/>
+                                <constraint firstItem="x85-bv-3NA" firstAttribute="centerY" secondItem="W8S-bV-Gi1" secondAttribute="centerY" id="hZW-fn-otB"/>
+                            </constraints>
+                        </view>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="y6S-eC-wRB">
+                            <rect key="frame" x="173" y="95" width="139" height="50"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3P3-Er-5SL">
+                                    <rect key="frame" x="39" y="16.5" width="47" height="17"/>
+                                    <attributedString key="attributedText">
+                                        <fragment content="Female">
+                                            <attributes>
+                                                <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <font key="NSFont" metaFont="system" size="14"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sA3-g9-5uL" customClass="CheckBox" customModule="QtheMusic" customModuleProvider="target">
+                                    <rect key="frame" x="11" y="12.5" width="25" height="25"/>
+                                    <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                    <color key="tintColor" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="uncheckedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkmarkColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="femaleCheckMarkPressed:" destination="iN0-l3-epB" eventType="valueChanged" id="FjQ-L0-51z"/>
+                                    </connections>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="3P3-Er-5SL" firstAttribute="centerY" secondItem="sA3-g9-5uL" secondAttribute="centerY" id="C2Y-X1-2Wu"/>
+                                <constraint firstItem="sA3-g9-5uL" firstAttribute="centerY" secondItem="y6S-eC-wRB" secondAttribute="centerY" id="GON-3a-9F0"/>
+                                <constraint firstItem="3P3-Er-5SL" firstAttribute="leading" secondItem="sA3-g9-5uL" secondAttribute="trailing" constant="3" id="OzN-Yc-BV4"/>
+                                <constraint firstAttribute="height" constant="50" id="Y0r-4L-hex"/>
+                                <constraint firstItem="sA3-g9-5uL" firstAttribute="leading" secondItem="y6S-eC-wRB" secondAttribute="leading" constant="11" id="dn2-Hb-tu0"/>
+                            </constraints>
+                        </view>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bqv-Fa-D2f">
+                            <rect key="frame" x="173" y="156" width="139" height="50"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="GZ9-aR-sBv">
+                                    <rect key="frame" x="39" y="16.5" width="68.5" height="17"/>
+                                    <attributedString key="attributedText">
+                                        <fragment content="No answer">
+                                            <attributes>
+                                                <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <font key="NSFont" metaFont="system" size="14"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="DZL-Am-9tG" customClass="CheckBox" customModule="QtheMusic" customModuleProvider="target">
+                                    <rect key="frame" x="11" y="12.5" width="25" height="25"/>
+                                    <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                    <color key="tintColor" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="uncheckedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkmarkColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="noanswerCheckMarkPressed:" destination="iN0-l3-epB" eventType="valueChanged" id="b4O-cM-Zye"/>
+                                    </connections>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="DZL-Am-9tG" firstAttribute="leading" secondItem="bqv-Fa-D2f" secondAttribute="leading" constant="11" id="01e-4Z-YWN"/>
+                                <constraint firstItem="GZ9-aR-sBv" firstAttribute="leading" secondItem="DZL-Am-9tG" secondAttribute="trailing" constant="3" id="2gX-uX-ZKN"/>
+                                <constraint firstItem="DZL-Am-9tG" firstAttribute="centerY" secondItem="bqv-Fa-D2f" secondAttribute="centerY" id="9oq-ni-K7g"/>
+                                <constraint firstItem="GZ9-aR-sBv" firstAttribute="centerY" secondItem="DZL-Am-9tG" secondAttribute="centerY" id="UhB-ZU-ZQ8"/>
+                            </constraints>
+                        </view>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Yp2-Ze-el4">
+                            <rect key="frame" x="20" y="236" width="292" height="50"/>
+                            <color key="backgroundColor" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="50" id="FbL-VL-iDl"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Update">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="updateBtnPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="FPY-Qc-F5T"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qGX-Lp-xXG">
+                            <rect key="frame" x="20" y="40" width="115" height="21"/>
+                            <attributedString key="attributedText">
+                                <fragment content="Select Gender">
+                                    <attributes>
+                                        <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                        <font key="NSFont" metaFont="system" size="18"/>
+                                    </attributes>
+                                </fragment>
+                            </attributedString>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Z8k-0D-znP">
+                            <rect key="frame" x="303" y="8" width="20" height="20"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="20" id="OI1-tS-gHs"/>
+                                <constraint firstAttribute="width" constant="20" id="dJ1-3A-gBJ"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" backgroundImage="close"/>
+                            <connections>
+                                <action selector="closeBtnPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="ZBX-XD-dAV"/>
+                            </connections>
+                        </button>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="SCB-y1-VG9">
+                            <rect key="frame" x="20" y="156" width="139" height="50"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="characterWrap" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Qsc-ux-454">
+                                    <rect key="frame" x="39" y="16.5" width="73" height="17"/>
+                                    <attributedString key="attributedText">
+                                        <fragment content="Non-binary">
+                                            <attributes>
+                                                <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <font key="NSFont" metaFont="system" size="14"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="EvR-F4-wOd" customClass="CheckBox" customModule="QtheMusic" customModuleProvider="target">
+                                    <rect key="frame" x="11" y="12.5" width="25" height="25"/>
+                                    <color key="backgroundColor" systemColor="systemBlueColor"/>
+                                    <color key="tintColor" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="uncheckedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkedBorderColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="checkmarkColor">
+                                            <color key="value" red="0.72941176470000002" green="0.0039215686269999999" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                    <connections>
+                                        <action selector="nonbinaryCheckMarkPressed:" destination="iN0-l3-epB" eventType="valueChanged" id="MnT-81-t4Z"/>
+                                    </connections>
+                                </view>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="Qsc-ux-454" firstAttribute="centerY" secondItem="EvR-F4-wOd" secondAttribute="centerY" id="5q6-nh-dI0"/>
+                                <constraint firstItem="EvR-F4-wOd" firstAttribute="leading" secondItem="SCB-y1-VG9" secondAttribute="leading" constant="11" id="7V8-u4-vaf"/>
+                                <constraint firstItem="EvR-F4-wOd" firstAttribute="centerY" secondItem="SCB-y1-VG9" secondAttribute="centerY" id="Qil-Gl-FrI"/>
+                                <constraint firstItem="Qsc-ux-454" firstAttribute="leading" secondItem="EvR-F4-wOd" secondAttribute="trailing" constant="3" id="i8V-kv-cBn"/>
+                            </constraints>
+                        </view>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="sA3-g9-5uL" firstAttribute="width" secondItem="x85-bv-3NA" secondAttribute="width" id="02T-g8-k0n"/>
+                        <constraint firstItem="SCB-y1-VG9" firstAttribute="leading" secondItem="W8S-bV-Gi1" secondAttribute="leading" id="0CM-4q-14r"/>
+                        <constraint firstItem="SCB-y1-VG9" firstAttribute="top" secondItem="W8S-bV-Gi1" secondAttribute="bottom" constant="11" id="0jS-8P-Nts"/>
+                        <constraint firstItem="sA3-g9-5uL" firstAttribute="height" secondItem="x85-bv-3NA" secondAttribute="height" id="3kb-6B-P1N"/>
+                        <constraint firstItem="Yp2-Ze-el4" firstAttribute="leading" secondItem="SCB-y1-VG9" secondAttribute="leading" id="4qb-DN-tr6"/>
+                        <constraint firstItem="EvR-F4-wOd" firstAttribute="height" secondItem="x85-bv-3NA" secondAttribute="height" id="5KJ-x1-Zca"/>
+                        <constraint firstItem="y6S-eC-wRB" firstAttribute="width" secondItem="W8S-bV-Gi1" secondAttribute="width" id="6Ge-ID-ugr"/>
+                        <constraint firstItem="DZL-Am-9tG" firstAttribute="width" secondItem="x85-bv-3NA" secondAttribute="width" id="7SM-Zd-NGH"/>
+                        <constraint firstItem="Yp2-Ze-el4" firstAttribute="top" secondItem="SCB-y1-VG9" secondAttribute="bottom" constant="30" id="BsN-0C-XCi"/>
+                        <constraint firstItem="bqv-Fa-D2f" firstAttribute="top" secondItem="y6S-eC-wRB" secondAttribute="bottom" constant="11" id="CF2-0y-jNF"/>
+                        <constraint firstItem="EvR-F4-wOd" firstAttribute="width" secondItem="x85-bv-3NA" secondAttribute="width" id="EmG-M0-KUb"/>
+                        <constraint firstItem="y6S-eC-wRB" firstAttribute="width" secondItem="kAJ-jf-QzT" secondAttribute="width" multiplier="0.42" id="G2D-hI-2Sr"/>
+                        <constraint firstItem="W8S-bV-Gi1" firstAttribute="top" secondItem="qGX-Lp-xXG" secondAttribute="bottom" constant="34" id="L2a-IP-voy"/>
+                        <constraint firstItem="y6S-eC-wRB" firstAttribute="height" secondItem="W8S-bV-Gi1" secondAttribute="height" id="Mfp-D0-Nf9"/>
+                        <constraint firstAttribute="trailing" secondItem="y6S-eC-wRB" secondAttribute="trailing" constant="19" id="Psp-H9-rui"/>
+                        <constraint firstItem="DZL-Am-9tG" firstAttribute="height" secondItem="x85-bv-3NA" secondAttribute="height" id="Q8V-0S-Sd8"/>
+                        <constraint firstItem="qGX-Lp-xXG" firstAttribute="leading" secondItem="kAJ-jf-QzT" secondAttribute="leading" constant="20" symbolic="YES" id="TxP-AG-B4Y"/>
+                        <constraint firstItem="Z8k-0D-znP" firstAttribute="top" secondItem="kAJ-jf-QzT" secondAttribute="top" constant="8" id="V7Z-v5-sYY"/>
+                        <constraint firstItem="qGX-Lp-xXG" firstAttribute="top" secondItem="kAJ-jf-QzT" secondAttribute="top" constant="40" id="WC9-LR-Bda"/>
+                        <constraint firstAttribute="trailing" secondItem="Z8k-0D-znP" secondAttribute="trailing" constant="8" id="XP6-R8-A4R"/>
+                        <constraint firstItem="y6S-eC-wRB" firstAttribute="centerY" secondItem="W8S-bV-Gi1" secondAttribute="centerY" id="ZmY-C2-Crm"/>
+                        <constraint firstItem="bqv-Fa-D2f" firstAttribute="height" secondItem="W8S-bV-Gi1" secondAttribute="height" id="a8u-Cj-VV9"/>
+                        <constraint firstItem="bqv-Fa-D2f" firstAttribute="width" secondItem="W8S-bV-Gi1" secondAttribute="width" id="aa2-Vr-5dB"/>
+                        <constraint firstAttribute="height" constant="315" id="asy-fL-3UB"/>
+                        <constraint firstItem="SCB-y1-VG9" firstAttribute="height" secondItem="W8S-bV-Gi1" secondAttribute="height" id="elA-tB-oSZ"/>
+                        <constraint firstItem="bqv-Fa-D2f" firstAttribute="trailing" secondItem="y6S-eC-wRB" secondAttribute="trailing" id="mf4-0A-xgU"/>
+                        <constraint firstItem="SCB-y1-VG9" firstAttribute="width" secondItem="W8S-bV-Gi1" secondAttribute="width" id="uLY-Gf-66G"/>
+                        <constraint firstItem="W8S-bV-Gi1" firstAttribute="leading" secondItem="qGX-Lp-xXG" secondAttribute="leading" id="v3g-7e-amB"/>
+                        <constraint firstItem="Yp2-Ze-el4" firstAttribute="trailing" secondItem="bqv-Fa-D2f" secondAttribute="trailing" id="zj2-We-nrU"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="yyq-Kw-aG6" firstAttribute="trailing" secondItem="xeZ-G7-OAa" secondAttribute="trailing" id="0va-yR-095"/>
+                <constraint firstItem="kAJ-jf-QzT" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="3RU-Ap-PiT"/>
+                <constraint firstItem="yyq-Kw-aG6" firstAttribute="bottom" secondItem="xeZ-G7-OAa" secondAttribute="bottom" id="F1q-l4-3T4"/>
+                <constraint firstItem="xeZ-G7-OAa" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="J0b-1g-PBh"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="xeZ-G7-OAa" secondAttribute="trailing" id="N67-91-6XZ"/>
+                <constraint firstAttribute="bottom" secondItem="xeZ-G7-OAa" secondAttribute="bottom" id="VcJ-B0-cgn"/>
+                <constraint firstItem="kAJ-jf-QzT" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="Vw9-hl-UrV"/>
+                <constraint firstItem="xeZ-G7-OAa" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="bxf-Av-Bpi"/>
+                <constraint firstItem="yyq-Kw-aG6" firstAttribute="top" secondItem="xeZ-G7-OAa" secondAttribute="top" id="scg-Z2-RTF"/>
+                <constraint firstItem="yyq-Kw-aG6" firstAttribute="leading" secondItem="xeZ-G7-OAa" secondAttribute="leading" id="vWD-jt-0AE"/>
+                <constraint firstItem="kAJ-jf-QzT" firstAttribute="width" secondItem="xeZ-G7-OAa" secondAttribute="width" multiplier="0.8" id="y8G-Ta-tEP"/>
+            </constraints>
+            <connections>
+                <outlet property="backgroundView" destination="xeZ-G7-OAa" id="E7B-Wk-1gT"/>
+                <outlet property="closeBtn" destination="Z8k-0D-znP" id="Tc7-Rl-v2p"/>
+                <outlet property="femaleBackgroundView" destination="y6S-eC-wRB" id="fjM-2t-Jgr"/>
+                <outlet property="femaleChecmMark" destination="sA3-g9-5uL" id="Oqg-p4-6ur"/>
+                <outlet property="innerBackgroundView" destination="kAJ-jf-QzT" id="cJm-GT-8M2"/>
+                <outlet property="maleBackgroundView" destination="W8S-bV-Gi1" id="3VB-4b-lvq"/>
+                <outlet property="maleChecmMark" destination="x85-bv-3NA" id="qAU-al-RfI"/>
+                <outlet property="noanswerBackgroundView" destination="bqv-Fa-D2f" id="sTN-Kk-fDC"/>
+                <outlet property="noanswerChecmMark" destination="DZL-Am-9tG" id="8fN-QQ-DNH"/>
+                <outlet property="nonbinaryBackgroundView" destination="SCB-y1-VG9" id="mNx-EK-5sb"/>
+                <outlet property="nonbinaryChecmMark" destination="EvR-F4-wOd" id="Lkf-tH-uCn"/>
+                <outlet property="updateBtn" destination="Yp2-Ze-el4" id="YeI-uk-kKE"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="113.83928571428571"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="close" width="15" height="15.5"/>
+        <systemColor name="systemBlueColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

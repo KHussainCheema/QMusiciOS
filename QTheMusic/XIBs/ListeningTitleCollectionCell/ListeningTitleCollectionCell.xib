@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="collection view cell content view" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" id="qWQ-ru-Ny6" customClass="ListeningTitleCollectionCell" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="104" height="54"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <collectionViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" insetsLayoutMarginsFromSafeArea="NO" id="uoC-Tn-TLW">
+                <rect key="frame" x="0.0" y="0.0" width="104" height="54"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="sXI-92-YIc">
+                        <rect key="frame" x="12" y="21" width="80" height="14"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="14" id="9b3-bN-Jo5"/>
+                            <constraint firstAttribute="width" constant="80" id="ZSx-tE-j5E"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="sXI-92-YIc" secondAttribute="bottom" constant="21" id="6pH-F8-PWz"/>
+                    <constraint firstAttribute="trailing" secondItem="sXI-92-YIc" secondAttribute="trailing" constant="12" id="bnl-9Q-Gds"/>
+                    <constraint firstItem="sXI-92-YIc" firstAttribute="leading" secondItem="uoC-Tn-TLW" secondAttribute="leading" constant="12" id="qUt-H2-Mho"/>
+                    <constraint firstItem="sXI-92-YIc" firstAttribute="top" secondItem="uoC-Tn-TLW" secondAttribute="top" constant="21" id="uN6-1y-LND"/>
+                </constraints>
+            </collectionViewCellContentView>
+            <size key="customSize" width="68" height="54"/>
+            <connections>
+                <outlet property="backgroundContainerView" destination="uoC-Tn-TLW" id="SpW-I6-wAO"/>
+                <outlet property="titleLabel" destination="sXI-92-YIc" id="bSf-yK-gzK"/>
+            </connections>
+            <point key="canvasLocation" x="-73.282442748091597" y="19.014084507042256"/>
+        </collectionViewCell>
+    </objects>
+</document>

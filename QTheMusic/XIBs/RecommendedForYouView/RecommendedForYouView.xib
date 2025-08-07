@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="iN0-l3-epB" customClass="RecommendedForYouView" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="344"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="0ik-NN-Obg">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="344"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Recommended for you" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ehc-MS-aVa">
+                            <rect key="frame" x="15" y="15" width="227.5" height="22"/>
+                            <fontDescription key="fontDescription" name="Verdana-Bold" family="Verdana" pointSize="18"/>
+                            <color key="textColor" systemColor="systemBackgroundColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="gWz-ZU-PzV">
+                            <rect key="frame" x="15" y="52" width="383" height="48"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="48" id="uYb-Op-rCV"/>
+                            </constraints>
+                            <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="6tX-Rh-lrh">
+                                <size key="itemSize" width="128" height="128"/>
+                                <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                            </collectionViewFlowLayout>
+                        </collectionView>
+                        <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" showsHorizontalScrollIndicator="NO" showsVerticalScrollIndicator="NO" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="gMH-gb-lGc">
+                            <rect key="frame" x="0.0" y="115" width="414" height="224"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="fdc-nm-gFf">
+                                <size key="itemSize" width="128" height="128"/>
+                                <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                            </collectionViewFlowLayout>
+                        </collectionView>
+                    </subviews>
+                    <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="gWz-ZU-PzV" firstAttribute="leading" secondItem="Ehc-MS-aVa" secondAttribute="leading" id="9B0-7g-6RM"/>
+                        <constraint firstItem="gWz-ZU-PzV" firstAttribute="top" secondItem="Ehc-MS-aVa" secondAttribute="bottom" constant="15" id="9tc-oo-pJl"/>
+                        <constraint firstItem="gMH-gb-lGc" firstAttribute="leading" secondItem="0ik-NN-Obg" secondAttribute="leading" id="Ja6-m7-KW5"/>
+                        <constraint firstAttribute="trailing" secondItem="gWz-ZU-PzV" secondAttribute="trailing" constant="16" id="OQo-9h-iLm"/>
+                        <constraint firstItem="Ehc-MS-aVa" firstAttribute="leading" secondItem="0ik-NN-Obg" secondAttribute="leading" constant="15" id="QDG-J0-wa2"/>
+                        <constraint firstAttribute="bottom" secondItem="gMH-gb-lGc" secondAttribute="bottom" constant="5" id="Sg8-Ji-eFX"/>
+                        <constraint firstAttribute="trailing" secondItem="gMH-gb-lGc" secondAttribute="trailing" id="cqG-kC-3ai"/>
+                        <constraint firstItem="Ehc-MS-aVa" firstAttribute="top" secondItem="0ik-NN-Obg" secondAttribute="top" constant="15" id="gbI-t9-xpm"/>
+                        <constraint firstItem="gMH-gb-lGc" firstAttribute="top" secondItem="gWz-ZU-PzV" secondAttribute="bottom" constant="15" id="oTI-1r-EAp"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="0ik-NN-Obg" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="6YP-Tc-BOm"/>
+                <constraint firstAttribute="trailing" secondItem="0ik-NN-Obg" secondAttribute="trailing" id="JJz-Es-3Jw"/>
+                <constraint firstAttribute="bottom" secondItem="0ik-NN-Obg" secondAttribute="bottom" id="RGb-JZ-W2x"/>
+                <constraint firstItem="0ik-NN-Obg" firstAttribute="leading" secondItem="iN0-l3-epB" secondAttribute="leading" id="Z96-br-1bO"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="categoryCollectionView" destination="gWz-ZU-PzV" id="uBF-fz-Afy"/>
+                <outlet property="musicCollectionView" destination="gMH-gb-lGc" id="gUZ-JV-PnP"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="-121.20535714285714"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="Segoe UI.ttf">
+            <string>SegoeUI</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="iN0-l3-epB" customClass="CalendarView" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="Jcy-nS-ewM">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                </imageView>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="b1V-wG-ZEc">
+                    <rect key="frame" x="19" y="143.5" width="337.5" height="380"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="PJa-Aa-40p" userLabel="TopContainer">
+                            <rect key="frame" x="0.0" y="0.0" width="337.5" height="60"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" alpha="0.69999999999999996" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AfM-HN-ZOa">
+                                    <rect key="frame" x="20" y="8" width="40" height="21"/>
+                                    <attributedString key="attributedText">
+                                        <fragment content="2021">
+                                            <attributes>
+                                                <color key="NSColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <font key="NSFont" metaFont="system" size="18"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6eG-2W-AIe">
+                                    <rect key="frame" x="20" y="29" width="108" height="24"/>
+                                    <attributedString key="attributedText">
+                                        <fragment content="Mon,20 Apr ">
+                                            <attributes>
+                                                <color key="NSColor" red="0.96470588239999999" green="0.95686274510000002" blue="0.95686274510000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                                <font key="NSFont" metaFont="system" size="20"/>
+                                            </attributes>
+                                        </fragment>
+                                    </attributedString>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="6eG-2W-AIe" firstAttribute="leading" secondItem="AfM-HN-ZOa" secondAttribute="leading" id="5KF-kP-agH"/>
+                                <constraint firstItem="6eG-2W-AIe" firstAttribute="top" secondItem="AfM-HN-ZOa" secondAttribute="bottom" id="Jfg-b7-8kJ"/>
+                                <constraint firstItem="AfM-HN-ZOa" firstAttribute="leading" secondItem="PJa-Aa-40p" secondAttribute="leading" constant="20" id="LID-X1-ZmN"/>
+                                <constraint firstAttribute="height" constant="60" id="bqY-FC-Hoh"/>
+                                <constraint firstItem="AfM-HN-ZOa" firstAttribute="top" secondItem="PJa-Aa-40p" secondAttribute="top" constant="8" id="kBC-lx-DWt"/>
+                            </constraints>
+                        </view>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="VKN-K4-6au">
+                            <rect key="frame" x="193.5" y="334" width="60" height="30"/>
+                            <fontDescription key="fontDescription" name="SegoeUI" family="Segoe UI" pointSize="15"/>
+                            <state key="normal" title="CANCEL">
+                                <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="cancelButtonPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="ldI-uZ-DZq"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rZi-S1-6pJ">
+                            <rect key="frame" x="278.5" y="334" width="30" height="30"/>
+                            <fontDescription key="fontDescription" name="SegoeUI" family="Segoe UI" pointSize="15"/>
+                            <state key="normal" title="OK">
+                                <color key="titleColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="okButtonPressed:" destination="iN0-l3-epB" eventType="touchUpInside" id="jUw-gL-w0l"/>
+                            </connections>
+                        </button>
+                        <datePicker contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" datePickerMode="date" style="wheels" translatesAutoresizingMaskIntoConstraints="NO" id="yPN-Vo-RJT">
+                            <rect key="frame" x="25" y="82" width="287" height="216"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="216" id="9Uu-sq-Iez"/>
+                            </constraints>
+                            <connections>
+                                <action selector="datePicker:" destination="iN0-l3-epB" eventType="valueChanged" id="TEG-EV-qUd"/>
+                            </connections>
+                        </datePicker>
+                    </subviews>
+                    <color key="backgroundColor" name="WhiteIntoCategoriesBackground"/>
+                    <constraints>
+                        <constraint firstItem="VKN-K4-6au" firstAttribute="centerY" secondItem="rZi-S1-6pJ" secondAttribute="centerY" id="1Q3-EK-5Pn"/>
+                        <constraint firstAttribute="trailing" secondItem="rZi-S1-6pJ" secondAttribute="trailing" constant="29" id="BQD-zq-1jm"/>
+                        <constraint firstItem="yPN-Vo-RJT" firstAttribute="centerY" secondItem="b1V-wG-ZEc" secondAttribute="centerY" id="E8a-4h-cTa"/>
+                        <constraint firstItem="PJa-Aa-40p" firstAttribute="leading" secondItem="b1V-wG-ZEc" secondAttribute="leading" id="KPU-vH-MQ0"/>
+                        <constraint firstAttribute="trailing" secondItem="PJa-Aa-40p" secondAttribute="trailing" id="L61-6j-bq0"/>
+                        <constraint firstAttribute="bottom" secondItem="rZi-S1-6pJ" secondAttribute="bottom" constant="16" id="U7z-a9-eU4"/>
+                        <constraint firstItem="rZi-S1-6pJ" firstAttribute="leading" secondItem="VKN-K4-6au" secondAttribute="trailing" constant="25" id="eqf-0m-fP5"/>
+                        <constraint firstItem="PJa-Aa-40p" firstAttribute="top" secondItem="b1V-wG-ZEc" secondAttribute="top" id="nNl-Zk-YLb"/>
+                        <constraint firstAttribute="height" constant="380" id="ogf-aB-8uL"/>
+                        <constraint firstItem="yPN-Vo-RJT" firstAttribute="width" secondItem="b1V-wG-ZEc" secondAttribute="width" multiplier="0.85" id="scd-Eo-XG7"/>
+                        <constraint firstItem="yPN-Vo-RJT" firstAttribute="centerX" secondItem="b1V-wG-ZEc" secondAttribute="centerX" id="v0j-sf-Wk5"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="vUN-kp-3ea"/>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="Jcy-nS-ewM" secondAttribute="bottom" id="9TN-KQ-DMm"/>
+                <constraint firstItem="b1V-wG-ZEc" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="AfS-Ga-BVh"/>
+                <constraint firstItem="b1V-wG-ZEc" firstAttribute="centerY" secondItem="iN0-l3-epB" secondAttribute="centerY" id="Fcr-hY-n8k"/>
+                <constraint firstItem="Jcy-nS-ewM" firstAttribute="leading" secondItem="vUN-kp-3ea" secondAttribute="leading" id="SkH-5c-324"/>
+                <constraint firstItem="b1V-wG-ZEc" firstAttribute="width" secondItem="Jcy-nS-ewM" secondAttribute="width" multiplier="0.9" id="foQ-K7-9Qq"/>
+                <constraint firstItem="vUN-kp-3ea" firstAttribute="trailing" secondItem="Jcy-nS-ewM" secondAttribute="trailing" id="on2-I5-cSZ"/>
+                <constraint firstItem="Jcy-nS-ewM" firstAttribute="top" secondItem="iN0-l3-epB" secondAttribute="top" id="uOR-6s-bI6"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="blurView" destination="Jcy-nS-ewM" id="rY4-jO-9Dj"/>
+                <outlet property="datePicker" destination="yPN-Vo-RJT" id="geP-i8-G8c"/>
+                <outlet property="topContainerFormatedDate" destination="6eG-2W-AIe" id="PcO-bs-wP5"/>
+                <outlet property="topContainerYear" destination="AfM-HN-ZOa" id="lgh-mz-56G"/>
+            </connections>
+            <point key="canvasLocation" x="53.600000000000001" y="258.17091454272867"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="WhiteIntoCategoriesBackground">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

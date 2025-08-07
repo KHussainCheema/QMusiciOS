@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="19529" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="19519"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" insetsLayoutMarginsFromSafeArea="NO" reuseIdentifier="categoriesCell" id="gTV-IL-0wX" customClass="CategoriesCollectionViewCell" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="156" height="157"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="156" height="157"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="hipHopCat" translatesAutoresizingMaskIntoConstraints="NO" id="EOU-c0-kuI">
+                        <rect key="frame" x="0.0" y="0.0" width="156" height="157"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <view alpha="0.59999999999999998" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="xwv-kt-c0I" userLabel="layer">
+                        <rect key="frame" x="0.0" y="0.0" width="156" height="157"/>
+                        <color key="backgroundColor" red="0.72941176470588232" green="0.0039215686274509803" blue="0.10196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="HIP-HOP" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="bf1-FZ-xwL">
+                        <rect key="frame" x="10" y="71" width="136" height="15"/>
+                        <fontDescription key="fontDescription" name="Farah" family="Farah" pointSize="15"/>
+                        <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="8Ho-95-tDb">
+                        <rect key="frame" x="68" y="91" width="20" height="20"/>
+                        <color key="color" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                    </activityIndicatorView>
+                </subviews>
+            </view>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="xwv-kt-c0I" secondAttribute="bottom" id="37d-uy-aUe"/>
+                <constraint firstItem="bf1-FZ-xwL" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="10" id="6eG-XU-YhQ"/>
+                <constraint firstItem="bf1-FZ-xwL" firstAttribute="centerY" secondItem="gTV-IL-0wX" secondAttribute="centerY" id="DfA-jB-rlN"/>
+                <constraint firstItem="xwv-kt-c0I" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="GWX-Li-hQD"/>
+                <constraint firstItem="EOU-c0-kuI" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="Gd4-gE-b33"/>
+                <constraint firstAttribute="trailing" secondItem="EOU-c0-kuI" secondAttribute="trailing" id="IO7-Ln-MWv"/>
+                <constraint firstAttribute="trailing" secondItem="bf1-FZ-xwL" secondAttribute="trailing" constant="10" id="aji-zX-FoS"/>
+                <constraint firstItem="EOU-c0-kuI" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="jQM-WP-vbD"/>
+                <constraint firstItem="8Ho-95-tDb" firstAttribute="top" secondItem="bf1-FZ-xwL" secondAttribute="bottom" constant="5" id="jaV-ma-Vuz"/>
+                <constraint firstItem="8Ho-95-tDb" firstAttribute="centerX" secondItem="bf1-FZ-xwL" secondAttribute="centerX" id="lsn-ko-9zr"/>
+                <constraint firstAttribute="trailing" secondItem="xwv-kt-c0I" secondAttribute="trailing" id="spK-TH-J8C"/>
+                <constraint firstItem="xwv-kt-c0I" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="wu5-qB-r1m"/>
+                <constraint firstAttribute="bottom" secondItem="EOU-c0-kuI" secondAttribute="bottom" id="zV3-sk-pVr"/>
+            </constraints>
+            <size key="customSize" width="156" height="157"/>
+            <userDefinedRuntimeAttributes>
+                <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="NO"/>
+            </userDefinedRuntimeAttributes>
+            <connections>
+                <outlet property="activityIndicator" destination="8Ho-95-tDb" id="ZU6-7a-ZAM"/>
+                <outlet property="catBG" destination="EOU-c0-kuI" id="7Sm-b5-VGx"/>
+                <outlet property="catTitle" destination="bf1-FZ-xwL" id="WOS-DA-3Vw"/>
+                <outlet property="redShadowLayer" destination="xwv-kt-c0I" id="Fl5-uF-pVw"/>
+            </connections>
+            <point key="canvasLocation" x="214.49275362318843" y="99.441964285714278"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="hipHopCat" width="151" height="85"/>
+    </resources>
+</document>

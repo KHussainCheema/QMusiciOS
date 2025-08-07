@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="SearchSongsCellIdentifier" rowHeight="68" id="KGk-i7-Jjw" customClass="SearchingSongTableViewCell" customModule="QtheMusic" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="68"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" ambiguous="YES" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="68"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="vfa-Sn-Rg3">
+                        <rect key="frame" x="0.0" y="13" width="40" height="40"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="40" id="JYV-wW-gfV"/>
+                            <constraint firstAttribute="width" constant="40" id="UDL-eJ-JXe"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gz4-rN-3rm">
+                        <rect key="frame" x="49" y="15" width="261" height="17"/>
+                        <attributedString key="attributedText">
+                            <fragment content="Label">
+                                <attributes>
+                                    <color key="NSColor" red="0.99999600649999998" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <font key="NSFont" metaFont="system" size="14"/>
+                                </attributes>
+                            </fragment>
+                        </attributedString>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" usesAttributedText="YES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Wy9-n7-OBV">
+                        <rect key="frame" x="49" y="34" width="261" height="17"/>
+                        <attributedString key="attributedText">
+                            <fragment content="Label">
+                                <attributes>
+                                    <color key="NSColor" red="0.59999999999999998" green="0.59999999999999998" blue="0.62352941176470589" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    <font key="NSFont" metaFont="system" size="14"/>
+                                </attributes>
+                            </fragment>
+                        </attributedString>
+                        <nil key="highlightedColor"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </label>
+                    <activityIndicatorView hidden="YES" opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" hidesWhenStopped="YES" style="medium" translatesAutoresizingMaskIntoConstraints="NO" id="oAw-2o-QnB">
+                        <rect key="frame" x="10" y="23" width="20" height="20"/>
+                        <color key="color" red="1" green="0.14913141730000001" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                        </userDefinedRuntimeAttributes>
+                    </activityIndicatorView>
+                </subviews>
+                <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                <constraints>
+                    <constraint firstItem="Wy9-n7-OBV" firstAttribute="trailing" secondItem="gz4-rN-3rm" secondAttribute="trailing" id="82K-te-z57"/>
+                    <constraint firstItem="vfa-Sn-Rg3" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="13" id="9li-2B-g5a"/>
+                    <constraint firstItem="Wy9-n7-OBV" firstAttribute="top" secondItem="gz4-rN-3rm" secondAttribute="bottom" constant="2" id="B7U-tO-dBh"/>
+                    <constraint firstAttribute="bottom" secondItem="vfa-Sn-Rg3" secondAttribute="bottom" constant="13" id="Hua-eK-W46"/>
+                    <constraint firstItem="gz4-rN-3rm" firstAttribute="leading" secondItem="vfa-Sn-Rg3" secondAttribute="trailing" constant="9" id="KXy-PL-ekI"/>
+                    <constraint firstItem="Wy9-n7-OBV" firstAttribute="leading" secondItem="gz4-rN-3rm" secondAttribute="leading" id="KYY-9P-OER"/>
+                    <constraint firstItem="gz4-rN-3rm" firstAttribute="top" secondItem="vfa-Sn-Rg3" secondAttribute="top" constant="2" id="VuU-Gl-zl7"/>
+                    <constraint firstItem="oAw-2o-QnB" firstAttribute="centerX" secondItem="vfa-Sn-Rg3" secondAttribute="centerX" id="bQH-wW-4nA"/>
+                    <constraint firstItem="vfa-Sn-Rg3" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="q8b-K4-v5S"/>
+                    <constraint firstItem="oAw-2o-QnB" firstAttribute="centerY" secondItem="vfa-Sn-Rg3" secondAttribute="centerY" id="qAr-1K-KAt"/>
+                    <constraint firstAttribute="trailing" secondItem="gz4-rN-3rm" secondAttribute="trailing" constant="10" id="xdY-iR-sxd"/>
+                </constraints>
+                <userDefinedRuntimeAttributes>
+                    <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+                </userDefinedRuntimeAttributes>
+            </tableViewCellContentView>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <userDefinedRuntimeAttributes>
+                <userDefinedRuntimeAttribute type="boolean" keyPath="isSkeletonable" value="YES"/>
+            </userDefinedRuntimeAttributes>
+            <connections>
+                <outlet property="activityLoader" destination="oAw-2o-QnB" id="T34-3t-u2Z"/>
+                <outlet property="descriptionLabel" destination="Wy9-n7-OBV" id="1MY-ET-qkN"/>
+                <outlet property="photoImageView" destination="vfa-Sn-Rg3" id="l9x-aQ-2wB"/>
+                <outlet property="titleLabel" destination="gz4-rN-3rm" id="yFL-Ll-wTV"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="121.875"/>
+        </tableViewCell>
+    </objects>
+</document>
